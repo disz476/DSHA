@@ -1,0 +1,506 @@
+{
+  "tool_name": "灰雾织机 GreyLoom",
+  "author": "JF",
+  "statement": "本作为《诡秘之主》同人非商业作品。世界观与设定版权归原作者爱潜水的乌贼所有；程序、美术再绘与玩法实现由 FS 使用灰雾织机（GreyLoom）完成。",
+  "difficulties": [
+    {
+      "id": "casual",
+      "name": "休闲",
+      "sub": "雾里散步",
+      "desc": "敌人更弱、伤害更低、理智流失更慢，拥有 5 次复活机会。适合看剧情与逛城市。",
+      "enemy": 0.8,
+      "dealt": 1.15,
+      "taken": 0.7,
+      "sanity": 0.7,
+      "loot": 1.0,
+      "money": 1.0,
+      "xp": 0.9,
+      "unlock": "",
+      "counts_clear": false,
+      "revives": 5
+    },
+    {
+      "id": "normal",
+      "name": "常规",
+      "sub": "值夜者的日常",
+      "desc": "标准数值。死亡会消耗一次复活机会，复活次数耗尽即永久删档。",
+      "enemy": 1.0,
+      "dealt": 1.0,
+      "taken": 1.0,
+      "sanity": 1.0,
+      "loot": 1.0,
+      "money": 1.0,
+      "xp": 1.0,
+      "unlock": "",
+      "counts_clear": true,
+      "revives": 3
+    },
+    {
+      "id": "nightmare",
+      "name": "噩梦",
+      "sub": "失控边缘",
+      "desc": "敌人更硬更痛，疯狂累积更快；掉落与经验提高。",
+      "enemy": 1.35,
+      "dealt": 0.95,
+      "taken": 1.25,
+      "sanity": 1.2,
+      "loot": 1.15,
+      "money": 1.2,
+      "xp": 1.2,
+      "unlock": "normal",
+      "counts_clear": true,
+      "revives": 2
+    },
+    {
+      "id": "angel",
+      "name": "天使",
+      "sub": "神话形态",
+      "desc": "为熟悉系统的玩家准备：敌人拥有额外阶段，容错极低。",
+      "enemy": 1.8,
+      "dealt": 0.9,
+      "taken": 1.5,
+      "sanity": 1.4,
+      "loot": 1.3,
+      "money": 1.4,
+      "xp": 1.4,
+      "unlock": "nightmare",
+      "counts_clear": true,
+      "revives": 1
+    },
+    {
+      "id": "transmigrator",
+      "name": "穿越者模式",
+      "sub": "知晓剧本的人",
+      "desc": "最高难度通关后解锁。初始知晓全部配方，灵性上限 +30%，额外 3 点自由属性；敌人最强。",
+      "enemy": 2.2,
+      "dealt": 1.1,
+      "taken": 1.6,
+      "sanity": 1.3,
+      "loot": 1.5,
+      "money": 1.6,
+      "xp": 1.6,
+      "unlock": "angel",
+      "counts_clear": true,
+      "all_recipes": true,
+      "spirit_bonus": 0.3,
+      "free_points": 3,
+      "revives": 1
+    }
+  ],
+  "talents": [
+    {
+      "id": "talent_spirit",
+      "name": "灵性充沛",
+      "desc": "灵性上限 +25，灵性回复更快。",
+      "mods": {
+        "spirit": 25,
+        "spirit_regen": 0.25
+      }
+    },
+    {
+      "id": "talent_body",
+      "name": "强健体魄",
+      "desc": "生命上限 +30，力量 +2。",
+      "mods": {
+        "hp": 30,
+        "str": 2
+      }
+    },
+    {
+      "id": "talent_luck",
+      "name": "厄运之友",
+      "desc": "幸运 +3，暴击率 +8%，但疯狂累积 +10%。",
+      "mods": {
+        "luck": 3,
+        "crit": 0.08,
+        "madness": 0.1
+      }
+    },
+    {
+      "id": "talent_mind",
+      "name": "冷静头脑",
+      "desc": "理智上限 +25，精神类抗性 +20%。",
+      "mods": {
+        "sanity": 25,
+        "mind_resist": 0.2
+      }
+    },
+    {
+      "id": "talent_scholar",
+      "name": "博览群书",
+      "desc": "智力 +2，初始多掌握 2 份随机配方。",
+      "mods": {
+        "int": 2,
+        "recipes": 2
+      }
+    },
+    {
+      "id": "talent_noble",
+      "name": "没落贵族",
+      "desc": "初始便士 +180，教会与上层NPC好感 +10。",
+      "mods": {
+        "money": 180,
+        "noble_rep": 10
+      }
+    },
+    {
+      "id": "talent_street",
+      "name": "街头长大",
+      "desc": "敏捷 +2，商店价格 -8%，偷窃成功率 +10%。",
+      "mods": {
+        "agi": 2,
+        "shop_discount": 0.08,
+        "steal": 0.1
+      }
+    },
+    {
+      "id": "talent_occult",
+      "name": "神秘学爱好者",
+      "desc": "初始获得 1 件随机 2 级封印物，图鉴多解锁 3 条。",
+      "mods": {
+        "artifact": 1,
+        "lore": 3
+      }
+    }
+  ],
+  "backgrounds": [
+    {
+      "id": "bg_clerk",
+      "name": "廷根银行职员",
+      "region": "loen",
+      "money": 40,
+      "attrs": {
+        "int": 1
+      },
+      "desc": "你熟悉账本、利息与体面的谎言。"
+    },
+    {
+      "id": "bg_docker",
+      "name": "码头工人",
+      "region": "loen",
+      "money": 18,
+      "attrs": {
+        "str": 2
+      },
+      "desc": "你扛过货，也见过雾里不该有的东西。"
+    },
+    {
+      "id": "bg_noble",
+      "name": "破产贵族",
+      "region": "loen",
+      "money": 120,
+      "attrs": {
+        "will": 1
+      },
+      "desc": "头衔还在，宅邸已经抵押。"
+    },
+    {
+      "id": "bg_medical",
+      "name": "医学院学生",
+      "region": "loen",
+      "money": 35,
+      "attrs": {
+        "int": 1,
+        "will": 1
+      },
+      "desc": "你解剖过尸体，也解剖过不是尸体的东西。"
+    },
+    {
+      "id": "bg_police",
+      "name": "见习巡警",
+      "region": "loen",
+      "money": 30,
+      "attrs": {
+        "str": 1,
+        "agi": 1
+      },
+      "desc": "你熟悉街区，也熟悉哪些案子不该查。"
+    },
+    {
+      "id": "bg_wanderer",
+      "name": "流浪者",
+      "region": "loen",
+      "money": 6,
+      "attrs": {
+        "agi": 2
+      },
+      "desc": "你没有家，所以不怕失去。"
+    },
+    {
+      "id": "bg_merchant",
+      "name": "小商人",
+      "region": "loen",
+      "money": 80,
+      "attrs": {
+        "int": 1,
+        "luck": 1
+      },
+      "desc": "你知道每一种货的进价与谎言。"
+    },
+    {
+      "id": "bg_seminary",
+      "name": "神学院学生",
+      "region": "loen",
+      "money": 25,
+      "attrs": {
+        "will": 2
+      },
+      "desc": "你背诵过赞美诗，也怀疑过神。"
+    }
+  ],
+  "portraits": [
+    {
+      "id": "p_m_gent",
+      "name": "绅士·男",
+      "texture": "player",
+      "desc": "黑礼帽与长风衣，体面而危险。"
+    },
+    {
+      "id": "p_f_lady",
+      "name": "淑女·女",
+      "texture": "npc_female",
+      "desc": "深色长裙，举止从容。"
+    },
+    {
+      "id": "p_m_worker",
+      "name": "码头工人·男",
+      "texture": "p_m_worker",
+      "desc": "粗布与撬棍，从底层往上爬。"
+    },
+    {
+      "id": "p_f_scholar",
+      "name": "女学者·女",
+      "texture": "p_f_scholar",
+      "desc": "书本与单片眼镜，理性先行。"
+    },
+    {
+      "id": "p_f_rebel",
+      "name": "街头反抗者·女",
+      "texture": "p_f_rebel",
+      "desc": "皮夹克与短刀，不信秩序。"
+    },
+    {
+      "id": "p_m_priest",
+      "name": "牧师·男",
+      "texture": "p_m_priest",
+      "desc": "圣徽与手杖，替神行走。"
+    },
+    {
+      "id": "p_m_nightwatch",
+      "name": "值夜者·男",
+      "gender": "男",
+      "texture": "p_m_nightwatch",
+      "desc": "黑风衣、左轮与提灯，把夜晚当班表。"
+    },
+    {
+      "id": "p_f_nightwatch",
+      "name": "值夜者·女",
+      "gender": "女",
+      "texture": "p_f_nightwatch",
+      "desc": "长外套、银剑与煤气灯，冷静地走进雾里。"
+    },
+    {
+      "id": "p_f_noble",
+      "name": "贵族小姐·女",
+      "gender": "女",
+      "texture": "pc_f_noble",
+      "desc": "丝绸长裙与羽饰礼帽，体面之下是更深的算计。"
+    },
+    {
+      "id": "p_m_detective",
+      "name": "私家侦探·男",
+      "gender": "男",
+      "texture": "pc_m_detective",
+      "desc": "猎鹿帽、烟斗与提灯，靠观察而不是靠运气。"
+    },
+    {
+      "id": "p_m_sailor",
+      "name": "水手·男",
+      "gender": "男",
+      "texture": "pc_m_sailor",
+      "desc": "跑过半个世界的航线，见过不该见的东西。"
+    },
+    {
+      "id": "p_f_worker",
+      "name": "工厂女工·女",
+      "gender": "女",
+      "texture": "pc_f_worker",
+      "desc": "粗布裙与扳手，从蒸汽与煤灰里挣命。"
+    }
+  ],
+  "stocks": [
+    {
+      "id": "stock_bsc",
+      "name": "贝克兰德蒸汽机公司",
+      "code": "BSC",
+      "price": 48,
+      "vol": 0.06,
+      "sector": "工业"
+    },
+    {
+      "id": "stock_rrc",
+      "name": "鲁恩铁路联合",
+      "code": "RRC",
+      "price": 72,
+      "vol": 0.045,
+      "sector": "交通"
+    },
+    {
+      "id": "stock_tct",
+      "name": "廷根棉纺",
+      "code": "TCT",
+      "price": 19,
+      "vol": 0.08,
+      "sector": "轻工"
+    },
+    {
+      "id": "stock_pps",
+      "name": "普利兹港航运",
+      "code": "PPS",
+      "price": 36,
+      "vol": 0.07,
+      "sector": "航运"
+    },
+    {
+      "id": "stock_imm",
+      "name": "因蒂斯机械制造",
+      "code": "IMM",
+      "price": 58,
+      "vol": 0.055,
+      "sector": "军工"
+    },
+    {
+      "id": "stock_sst",
+      "name": "南大陆香料贸易",
+      "code": "SST",
+      "price": 27,
+      "vol": 0.09,
+      "sector": "贸易"
+    },
+    {
+      "id": "stock_gas",
+      "name": "贝克兰德煤气公用",
+      "code": "GAS",
+      "price": 36,
+      "vol": 0.035,
+      "sector": "公用事业",
+      "desc": "煤气路灯与千家万户壁炉管网，现金流稳定的市政宠儿。"
+    },
+    {
+      "id": "stock_iron",
+      "name": "北方联合钢铁",
+      "code": "NIS",
+      "price": 64,
+      "vol": 0.07,
+      "sector": "钢铁",
+      "desc": "军需与铁轨订单推动下，炉温与股价一起起伏。"
+    },
+    {
+      "id": "stock_ins",
+      "name": "皇家海运保险",
+      "code": "RMU",
+      "price": 92,
+      "vol": 0.05,
+      "sector": "金融",
+      "desc": "承保苏尼亚海货轮与飓风风险，风暴季保费水涨船高。"
+    },
+    {
+      "id": "stock_prec",
+      "name": "罗塞尔精密仪器",
+      "code": "RPI",
+      "price": 115,
+      "vol": 0.095,
+      "sector": "机械",
+      "desc": "继承罗塞尔大帝差分机与蒸汽科技遗产的精密工坊。"
+    }
+  ],
+  "banks": [
+    {
+      "id": "bank_backlund",
+      "name": "贝克兰德银行",
+      "rate": 0.007,
+      "desc": "鲁恩最大的清算银行，柜台后总有一双盯着你的眼睛。"
+    },
+    {
+      "id": "bank_tingen",
+      "name": "廷根储蓄所",
+      "rate": 0.006,
+      "desc": "小职员、老柜台、慢吞吞的印章。"
+    },
+    {
+      "id": "bank_trier",
+      "name": "因蒂斯信贷银行",
+      "rate": 0.009,
+      "desc": "利率更高，也更愿意问你钱的来路。"
+    }
+  ],
+  "auction_lots": [
+    {
+      "id": "lot_antique_clock",
+      "name": "第四纪黄铜座钟",
+      "item": "gear_watch",
+      "base": 180,
+      "house": "贝克兰德拍卖行",
+      "desc": "钟摆停在 3:17，据说是某位天使陨落的时刻。"
+    },
+    {
+      "id": "lot_formula_spectator",
+      "name": "观众途径序列 8 配方残页",
+      "item": "recipe_scroll_spectator8",
+      "base": 240,
+      "house": "贝克兰德拍卖行",
+      "desc": "边缘烧焦，仍能辨出主要材料。"
+    },
+    {
+      "id": "lot_silver_rapier",
+      "name": "银制细剑",
+      "item": "gear_silver_rapier",
+      "base": 150,
+      "house": "廷根拍卖行",
+      "desc": "剑身刻着风暴教会的旧徽。"
+    },
+    {
+      "id": "lot_artifact_fragment",
+      "name": "封印物 2-105 碎片",
+      "item": "artifact_fragment",
+      "base": 320,
+      "house": "地下拍卖行",
+      "desc": "装着它的盒子一直在轻轻震动。"
+    },
+    {
+      "id": "lot_painting",
+      "name": "无名者的肖像",
+      "item": "collectible_painting",
+      "base": 90,
+      "house": "廷根拍卖行",
+      "desc": "画中人每天换一个姿势。"
+    },
+    {
+      "id": "lot_jewel",
+      "name": "深海蓝宝石",
+      "item": "collectible_gem",
+      "base": 260,
+      "house": "贝克兰德拍卖行",
+      "desc": "宝石内部有潮汐的声音。"
+    },
+    {
+      "id": "lot_grimoire",
+      "name": "安提哥努斯家族笔记（抄本）",
+      "item": "mat_book",
+      "base": 300,
+      "house": "地下拍卖行",
+      "desc": "抄本，但页边批注是新的。"
+    },
+    {
+      "id": "lot_mineral",
+      "name": "星水晶原矿",
+      "item": "mat_ff07ea5844",
+      "base": 120,
+      "house": "贝克兰德拍卖行",
+      "desc": "在暗处会自行发亮。"
+    }
+  ],
+  "authority_salt": "GreyLoom.FS.Sovereign.v1:",
+  "authority_phrase_sha256": "40521d3f26c0e3c5a29f78a68fadab640d03d89fec5120c02e7f06515a5c30c3",
+  "authority_server_url": ""
+}

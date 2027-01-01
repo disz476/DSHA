@@ -1,0 +1,1279 @@
+{
+  "id": "pathway_chained",
+  "short": "chained",
+  "name": "被缚者途径",
+  "common_name": "囚犯途径",
+  "tarot": "被缚者",
+  "group": "desire",
+  "group_name": "欲望母树",
+  "sefirah": "暗影世界",
+  "sefirah_confidence": "高",
+  "god": "被缚者（欲望母树）",
+  "adjacent": [
+    "pathway_abyss"
+  ],
+  "theme": "束缚、痛苦与畸变。以承受痛苦换取力量，最终成为束缚本身。",
+  "combat_style": "残血爆发 + 变身。血量越低越强，靠变形与诅咒硬换，怕被风筝。",
+  "profile": {
+    "hp": 1.3,
+    "atk": 1.2,
+    "spirit": 0.85,
+    "def": 1.2
+  },
+  "source": "原著序列名 + 游戏化演绎",
+  "confidence": "高",
+  "sequences": [
+    {
+      "seq": 9,
+      "name": "囚犯",
+      "tier": "低序列",
+      "effects": "身体强壮，耐受力惊人，熟悉犯罪与越狱的门道。",
+      "abilities": [
+        {
+          "name": "强壮",
+          "kind": "buff",
+          "type": "active",
+          "desc": "主动激发：身体强壮、知觉敏锐，同时拥有沉默的外表与疯狂的内心。",
+          "cooldown": 18.0,
+          "cost": 10.0,
+          "params": {},
+          "id": "chained_s9_00",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "shadow",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "原著设定集 / 小说正文及诡秘 Wiki 能力条目（官方设定集未单列编号）（原著身体/感知特质做成可主动激发）",
+          "origin_seq": 9
+        },
+        {
+          "name": "犯罪技巧",
+          "kind": "utility",
+          "type": "active",
+          "desc": "掌握诸多犯罪技巧，擅长用随手得到的任何物品杀人。",
+          "cooldown": 14.5,
+          "cost": 8.0,
+          "params": {},
+          "id": "chained_s9_01",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "shadow",
+          "radius": 0.0,
+          "fx": "utility",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 9
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "stealth",
+            "desc": "越狱、躲避追捕",
+            "weight": 1.2
+          },
+          {
+            "tag": "fight",
+            "desc": "在压迫下反抗",
+            "weight": 1.1
+          },
+          {
+            "tag": "train",
+            "desc": "在狭小空间里锻炼",
+            "weight": 0.7
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你在密闭空间里反而安心。开阔的地方让你害怕。",
+      "recipe": {
+        "main": [
+          "囚犯的镣铐",
+          "磨断的锁链"
+        ],
+        "aux": [
+          "铁粉",
+          "皮革",
+          "白蜡"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 0,
+        "atk": 2,
+        "spirit": 4,
+        "def": 1
+      },
+      "potion": {
+        "name": "囚犯魔药",
+        "main": [
+          "囚犯的镣铐",
+          "磨断的锁链"
+        ],
+        "aux": [
+          "铁粉",
+          "皮革",
+          "白蜡"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 10
+      },
+      "id": "chained_s9",
+      "pathway": "pathway_chained"
+    },
+    {
+      "seq": 8,
+      "name": "疯子",
+      "tier": "低序列",
+      "effects": "能主动牺牲理智换取力量，越疯越强。",
+      "abilities": [
+        {
+          "name": "牺牲理智",
+          "kind": "buff",
+          "type": "active",
+          "desc": "主动牺牲理智爆发欲望，换取力量与全方面提高。",
+          "cooldown": 18.0,
+          "cost": 12.0,
+          "params": {},
+          "id": "chained_s8_00",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "shadow",
+          "radius": 0.0,
+          "fx": "buff",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 8
+        },
+        {
+          "name": "精神抗性",
+          "kind": "passive",
+          "type": "passive",
+          "desc": "对干扰思绪、影响精神的非凡能力有强大抵抗力。",
+          "cooldown": 0.0,
+          "cost": 0.0,
+          "params": {},
+          "id": "chained_s8_01",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "shadow",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 8
+        },
+        {
+          "name": "强壮",
+          "kind": "buff",
+          "type": "active",
+          "desc": "序列8层面强化：主动激发：身体强壮、知觉敏锐，同时拥有沉默的外表与疯狂的内心。",
+          "cooldown": 18.0,
+          "cost": 10.0,
+          "params": {},
+          "id": "chained_s8_02",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "shadow",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "原著规则：晋升后原能力随序列层面增强（本序列层面强化）",
+          "tier_boost": true,
+          "origin_seq": 9
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "fight",
+            "desc": "以命换命地战斗",
+            "weight": 1.3
+          },
+          {
+            "tag": "train",
+            "desc": "在痛苦中磨炼",
+            "weight": 1.0
+          },
+          {
+            "tag": "intimidate",
+            "desc": "用疯狂吓退别人",
+            "weight": 0.8
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你笑起来的时候，别人会后退。你开始享受这种后退。",
+      "recipe": {
+        "main": [
+          "疯子的绷带",
+          "断裂的理智"
+        ],
+        "aux": [
+          "铁粉",
+          "苦艾",
+          "黑蜡烛"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 13,
+        "atk": 5,
+        "spirit": 7,
+        "def": 2
+      },
+      "potion": {
+        "name": "疯子魔药",
+        "main": [
+          "疯子的绷带",
+          "断裂的理智"
+        ],
+        "aux": [
+          "铁粉",
+          "苦艾",
+          "黑蜡烛"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 12
+      },
+      "id": "chained_s8",
+      "pathway": "pathway_chained"
+    },
+    {
+      "seq": 7,
+      "name": "狼人",
+      "tier": "中序列",
+      "effects": "能在月夜化为狼人，获得野兽的力量与速度。",
+      "abilities": [
+        {
+          "name": "自愈",
+          "kind": "heal",
+          "type": "active",
+          "desc": "拥有超强的自愈能力。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "chained_s7_00",
+          "tags": [],
+          "icon": "ab_heal",
+          "element": "shadow",
+          "radius": 0.0,
+          "fx": "heal",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "狼爪毒牙",
+          "kind": "damage",
+          "type": "active",
+          "desc": "手爪与牙齿不比非凡武器差，并自带毒性。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "chained_s7_01",
+          "tags": [],
+          "icon": "ab_poison",
+          "element": "poison",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 7.6,
+          "power": 1.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "转化下属",
+          "kind": "curse",
+          "type": "active",
+          "desc": "控制被毒性浸入的目标并将其转化为狼人怪物。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "chained_s7_02",
+          "tags": [],
+          "icon": "ab_curse",
+          "element": "shadow",
+          "radius": 2.0,
+          "fx": "curse",
+          "range": 7.6,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "满月诅咒",
+          "kind": "passive",
+          "type": "passive",
+          "desc": "红月变圆时失去大部分理智，杀戮欲望达到顶点。",
+          "cooldown": 0.0,
+          "cost": 0.0,
+          "params": {},
+          "id": "chained_s7_03",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "shadow",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "hunt",
+            "desc": "在月夜狩猎",
+            "weight": 1.3
+          },
+          {
+            "tag": "transform",
+            "desc": "释放野兽的一面",
+            "weight": 1.1
+          },
+          {
+            "tag": "fight",
+            "desc": "以野兽的方式战斗",
+            "weight": 1.0
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "月亮一出来，你的牙就发痒。你开始害怕满月。",
+      "recipe": {
+        "main": [
+          "狼人的牙",
+          "月下的皮毛"
+        ],
+        "aux": [
+          "皮革",
+          "银粉",
+          "血"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 32,
+        "atk": 10,
+        "spirit": 13,
+        "def": 6
+      },
+      "potion": {
+        "name": "狼人魔药",
+        "main": [
+          "狼人的牙",
+          "月下的皮毛"
+        ],
+        "aux": [
+          "皮革",
+          "银粉",
+          "血"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 14
+      },
+      "id": "chained_s7",
+      "pathway": "pathway_chained"
+    },
+    {
+      "seq": 6,
+      "name": "活尸",
+      "tier": "中序列",
+      "effects": "半死半活。身体僵硬却不知疼痛，能传播尸毒。",
+      "abilities": [
+        {
+          "name": "钢铁之躯",
+          "kind": "shield",
+          "type": "active",
+          "desc": "身体像钢铁一样坚硬，能硬挡子弹与炮弹。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "chained_s6_00",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "shadow",
+          "radius": 0.0,
+          "fx": "shield",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "活尸力量",
+          "kind": "damage",
+          "type": "active",
+          "desc": "力量强大，能做出狂暴攻击直接撕裂对手。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "chained_s6_01",
+          "tags": [],
+          "icon": "ab_shadow",
+          "element": "shadow",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 8.4,
+          "power": 1.5,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "腐烂之力",
+          "kind": "dot",
+          "type": "active",
+          "desc": "熟练运用腐烂类超凡之力，使周围生物枯萎。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "chained_s6_02",
+          "tags": [],
+          "icon": "ab_poison",
+          "element": "poison",
+          "radius": 1.0,
+          "fx": "dot",
+          "range": 8.4,
+          "power": 1.5,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "冰的掌控",
+          "kind": "control",
+          "type": "active",
+          "desc": "白霜蔓延、飘雪降温，接触可冻住敌人。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "chained_s6_03",
+          "tags": [],
+          "icon": "ab_chains",
+          "element": "ice",
+          "radius": 1.5,
+          "fx": "control",
+          "range": 8.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "操纵活尸",
+          "kind": "summon",
+          "type": "active",
+          "desc": "轻松唤醒死尸、培养傀儡、控制幽魂。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "chained_s6_04",
+          "tags": [],
+          "icon": "ab_summon",
+          "element": "shadow",
+          "radius": 1.0,
+          "fx": "summon",
+          "range": 8.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "gather",
+            "desc": "与尸体相处",
+            "weight": 1.2
+          },
+          {
+            "tag": "fight",
+            "desc": "以不知疼痛的方式战斗",
+            "weight": 1.1
+          },
+          {
+            "tag": "ritual",
+            "desc": "举行活尸仪式",
+            "weight": 0.8
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你的体温越来越低。你开始不觉得冷了。",
+      "recipe": {
+        "main": [
+          "活尸的心脏",
+          "尸毒"
+        ],
+        "aux": [
+          "血",
+          "苦艾",
+          "黑蜡烛"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 65,
+        "atk": 17,
+        "spirit": 24,
+        "def": 12
+      },
+      "potion": {
+        "name": "活尸魔药",
+        "main": [
+          "活尸的心脏",
+          "尸毒"
+        ],
+        "aux": [
+          "血",
+          "苦艾",
+          "黑蜡烛"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 16
+      },
+      "id": "chained_s6",
+      "pathway": "pathway_chained"
+    },
+    {
+      "seq": 5,
+      "name": "怨魂",
+      "tier": "中序列",
+      "effects": "以灵体形态存在，能附身活人、散播怨念。",
+      "abilities": [
+        {
+          "name": "幽影化",
+          "kind": "stealth",
+          "type": "active",
+          "desc": "身体转化为真正的幽影，可穿墙、藏身镜子、直接攻击灵魂。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "chained_s5_00",
+          "tags": [],
+          "icon": "ab_shadow",
+          "element": "shadow",
+          "radius": 0.0,
+          "fx": "stealth",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "怨魂附身",
+          "kind": "puppeteer",
+          "type": "active",
+          "desc": "隔空附身目标，被附身者瞳孔浮现自身身影。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "chained_s5_01",
+          "tags": [],
+          "icon": "ab_puppet",
+          "element": "shadow",
+          "radius": 1.5,
+          "fx": "puppeteer",
+          "range": 9.2,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "怨魂尖啸",
+          "kind": "damage",
+          "type": "active",
+          "desc": "发出刺破耳膜、伤害灵体的尖啸。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "chained_s5_02",
+          "tags": [],
+          "icon": "ab_bone",
+          "element": "death",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 9.2,
+          "power": 1.8,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "镜面闪现",
+          "kind": "teleport",
+          "type": "active",
+          "desc": "在能反射影像的地方跳跃，最远三百米。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "chained_s5_03",
+          "tags": [],
+          "icon": "ab_portal",
+          "element": "shadow",
+          "radius": 0.0,
+          "fx": "teleport",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "冰晶细箭",
+          "kind": "damage",
+          "type": "active",
+          "desc": "序列5层次的冰之掌控，凝聚冰晶细箭。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "chained_s5_04",
+          "tags": [],
+          "icon": "ab_ice",
+          "element": "ice",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 9.2,
+          "power": 1.8,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "haunt",
+            "desc": "在夜间游荡、制造怨念",
+            "weight": 1.3
+          },
+          {
+            "tag": "ritual",
+            "desc": "举行附身仪式",
+            "weight": 1.1
+          },
+          {
+            "tag": "observe",
+            "desc": "观察生者的恐惧",
+            "weight": 0.9
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你已经不太确定自己还有没有身体。摸东西的时候没有触感。",
+      "recipe": {
+        "main": [
+          "怨魂的锁",
+          "附身的影"
+        ],
+        "aux": [
+          "血",
+          "黑蜡烛",
+          "灰雾结晶",
+          "苦艾"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 117,
+        "atk": 26,
+        "spirit": 38,
+        "def": 22
+      },
+      "potion": {
+        "name": "怨魂魔药",
+        "main": [
+          "怨魂的锁",
+          "附身的影"
+        ],
+        "aux": [
+          "血",
+          "黑蜡烛",
+          "灰雾结晶",
+          "苦艾"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 18
+      },
+      "id": "chained_s5",
+      "pathway": "pathway_chained"
+    },
+    {
+      "seq": 4,
+      "name": "木偶",
+      "tier": "圣者",
+      "effects": "身体被改造成木偶般的构造：不痛、不累、不怕。",
+      "abilities": [
+        {
+          "name": "操纵物品",
+          "kind": "control",
+          "type": "active",
+          "desc": "能操纵一定范围内的全部无生命物品。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "chained_s4_00",
+          "tags": [],
+          "icon": "ab_chains",
+          "element": "shadow",
+          "radius": 2.1,
+          "fx": "control",
+          "range": 10.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "诅咒之源",
+          "kind": "curse",
+          "type": "active",
+          "desc": "变成秘术木偶或纸人，通过联系诅咒目标，伤害会反应在自身。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "chained_s4_01",
+          "tags": [],
+          "icon": "ab_curse",
+          "element": "shadow",
+          "radius": 2.8,
+          "fx": "curse",
+          "range": 10.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "craft",
+            "desc": "修补、改造自己的身体",
+            "weight": 1.3
+          },
+          {
+            "tag": "control",
+            "desc": "操控他人",
+            "weight": 1.1
+          },
+          {
+            "tag": "observe",
+            "desc": "观察人的动作细节",
+            "weight": 0.9
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你的关节会响。你开始用油保养自己。",
+      "recipe": {
+        "main": [
+          "木偶的关节",
+          "操纵的丝"
+        ],
+        "aux": [
+          "木头",
+          "铁粉",
+          "白蜡",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 208,
+        "atk": 46,
+        "spirit": 68,
+        "def": 38
+      },
+      "potion": {
+        "name": "木偶魔药",
+        "main": [
+          "木偶的关节",
+          "操纵的丝"
+        ],
+        "aux": [
+          "木头",
+          "铁粉",
+          "白蜡",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 20
+      },
+      "id": "chained_s4",
+      "pathway": "pathway_chained"
+    },
+    {
+      "seq": 3,
+      "name": "沉默门徒",
+      "tier": "圣者",
+      "effects": "沉默的门徒。能让一切声音与能力失效。",
+      "abilities": [
+        {
+          "name": "附身物体",
+          "kind": "stealth",
+          "type": "active",
+          "desc": "古称诅咒之物：能附身在物体上。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "chained_s3_00",
+          "tags": [],
+          "icon": "ab_shadow",
+          "element": "shadow",
+          "radius": 0.0,
+          "fx": "stealth",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 3
+        },
+        {
+          "name": "变形诅咒",
+          "kind": "transform",
+          "type": "active",
+          "desc": "无声尖啸使目标变成其他生物，并失去绝大部分特质与非凡能力。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "chained_s3_01",
+          "tags": [],
+          "icon": "ab_transform",
+          "element": "shadow",
+          "radius": 0.0,
+          "fx": "transform",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 3
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "study",
+            "desc": "研读禁忌的知识",
+            "weight": 1.4
+          },
+          {
+            "tag": "ritual",
+            "desc": "举行沉默的仪式",
+            "weight": 1.3
+          },
+          {
+            "tag": "observe",
+            "desc": "在沉默中观察",
+            "weight": 1.0
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你习惯了不说话。开口的时候，声音像别人的。",
+      "recipe": {
+        "main": [
+          "沉默门徒的封蜡",
+          "诅咒之物"
+        ],
+        "aux": [
+          "黑蜡烛",
+          "灰雾结晶",
+          "银粉",
+          "无影之灯"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 338,
+        "atk": 72,
+        "spirit": 110,
+        "def": 66
+      },
+      "potion": {
+        "name": "沉默门徒魔药",
+        "main": [
+          "沉默门徒的封蜡",
+          "诅咒之物"
+        ],
+        "aux": [
+          "黑蜡烛",
+          "灰雾结晶",
+          "银粉",
+          "无影之灯"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 22
+      },
+      "id": "chained_s3",
+      "pathway": "pathway_chained"
+    },
+    {
+      "seq": 2,
+      "name": "古代邪物",
+      "tier": "天使",
+      "effects": "变成一种古老的、不属于人类的存在。",
+      "abilities": [
+        {
+          "name": "变形诅咒",
+          "kind": "transform",
+          "type": "active",
+          "desc": "天使层次：被映在眼眸内的目标变成其他生物，几乎没有上限。",
+          "cooldown": 50.0,
+          "cost": 55.0,
+          "params": {},
+          "id": "chained_s2_00",
+          "tags": [],
+          "icon": "ab_transform",
+          "element": "shadow",
+          "radius": 0.0,
+          "fx": "transform",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 3
+        },
+        {
+          "name": "古代邪物",
+          "kind": "buff",
+          "type": "active",
+          "desc": "化为古代邪物，全属性大幅提升。",
+          "cooldown": 50.0,
+          "cost": 55.0,
+          "params": {},
+          "id": "chained_s2_01",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "shadow",
+          "radius": 0.0,
+          "fx": "buff",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 2
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "transform",
+            "desc": "以邪物的形态存在",
+            "weight": 1.4
+          },
+          {
+            "tag": "corrupt",
+            "desc": "腐化周围的一切",
+            "weight": 1.2
+          },
+          {
+            "tag": "ritual",
+            "desc": "举行邪物仪式",
+            "weight": 1.1
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你不再是人。你也不再想成为人。",
+      "recipe": {
+        "main": [
+          "古代邪物的核心",
+          "腐化的触"
+        ],
+        "aux": [
+          "血",
+          "硫磺",
+          "黑蜡烛",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 546,
+        "atk": 114,
+        "spirit": 178,
+        "def": 108
+      },
+      "potion": {
+        "name": "古代邪物魔药",
+        "main": [
+          "古代邪物的核心",
+          "腐化的触"
+        ],
+        "aux": [
+          "血",
+          "硫磺",
+          "黑蜡烛",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 24
+      },
+      "id": "chained_s2",
+      "pathway": "pathway_chained"
+    },
+    {
+      "seq": 1,
+      "name": "神孽",
+      "tier": "天使",
+      "effects": "神孽。神性与罪孽的混合体，不死的怪物。",
+      "abilities": [
+        {
+          "name": "神孽嘶吼",
+          "kind": "mind",
+          "type": "active",
+          "desc": "嘶吼令周围生物脑海空白，短暂失去所有思绪。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "chained_s1_00",
+          "tags": [],
+          "icon": "ab_mind",
+          "element": "shadow",
+          "radius": 3.28,
+          "fx": "mind",
+          "range": 12.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 1
+        },
+        {
+          "name": "侵蚀诅咒",
+          "kind": "curse",
+          "type": "active",
+          "desc": "让敌人身体与灵魂契合度下降，动作越来越僵硬。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "chained_s1_01",
+          "tags": [],
+          "icon": "ab_curse",
+          "element": "shadow",
+          "radius": 3.28,
+          "fx": "curse",
+          "range": 12.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 1
+        },
+        {
+          "name": "神孽状态",
+          "kind": "buff",
+          "type": "active",
+          "desc": "手臂变长并长出骷髅与眼珠，使周围干裂、他人意识沾染疯狂。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "chained_s1_02",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "shadow",
+          "radius": 0.0,
+          "fx": "buff",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 1
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "transform",
+            "desc": "以神孽的形态存在",
+            "weight": 1.5
+          },
+          {
+            "tag": "corrupt",
+            "desc": "亵渎一切",
+            "weight": 1.3
+          },
+          {
+            "tag": "ritual",
+            "desc": "举行亵渎的仪式",
+            "weight": 1.2
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你已经不能算活着。但你也死不了。",
+      "recipe": {
+        "main": [
+          "神孽的骨",
+          "亵渎的种"
+        ],
+        "aux": [
+          "血",
+          "硫磺",
+          "无影之灯",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 910,
+        "atk": 180,
+        "spirit": 289,
+        "def": 180
+      },
+      "potion": {
+        "name": "神孽魔药",
+        "main": [
+          "神孽的骨",
+          "亵渎的种"
+        ],
+        "aux": [
+          "血",
+          "硫磺",
+          "无影之灯",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 26
+      },
+      "id": "chained_s1",
+      "pathway": "pathway_chained"
+    },
+    {
+      "seq": 0,
+      "name": "被缚者",
+      "tier": "真神",
+      "effects": "被缚者。束缚、痛苦与畸变的本源。",
+      "abilities": [
+        {
+          "name": "束缚权柄",
+          "kind": "control",
+          "type": "active",
+          "desc": "束缚领域内一切存在，连思想都无法挣脱。",
+          "cooldown": 180.0,
+          "cost": 160.0,
+          "params": {},
+          "id": "chained_s0_00",
+          "tags": [],
+          "icon": "ab_chains",
+          "element": "shadow",
+          "radius": 2.58,
+          "fx": "control",
+          "range": 13.2,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 0
+        },
+        {
+          "name": "永恒囚笼",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "创造一座无法逃脱的囚笼。",
+          "cooldown": 180.0,
+          "cost": 160.0,
+          "params": {},
+          "id": "chained_s0_01",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "shadow",
+          "radius": 6.02,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 0
+        },
+        {
+          "name": "神孽状态",
+          "kind": "buff",
+          "type": "active",
+          "desc": "序列0层次：完整的神孽形态。",
+          "cooldown": 180.0,
+          "cost": 160.0,
+          "params": {},
+          "id": "chained_s0_02",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "shadow",
+          "radius": 0.0,
+          "fx": "buff",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 1
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "control",
+            "desc": "束缚他人",
+            "weight": 1.5
+          },
+          {
+            "tag": "ritual",
+            "desc": "主持束缚的仪式",
+            "weight": 1.4
+          },
+          {
+            "tag": "transform",
+            "desc": "成为束缚本身",
+            "weight": 1.3
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你成了束缚。所有想挣脱的东西，最终都会回到你这里。",
+      "recipe": {
+        "main": [
+          "被缚者的唯一性",
+          "永恒的锁链"
+        ],
+        "aux": [
+          "源堡的尘埃",
+          "铁粉",
+          "无影之灯",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全",
+      "combat_profile": {
+        "hp": 1560,
+        "atk": 312,
+        "spirit": 510,
+        "def": 312
+      },
+      "potion": {
+        "name": "被缚者魔药",
+        "main": [
+          "被缚者的唯一性",
+          "永恒的锁链"
+        ],
+        "aux": [
+          "源堡的尘埃",
+          "铁粉",
+          "无影之灯",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 28
+      },
+      "id": "chained_s0",
+      "pathway": "pathway_chained"
+    }
+  ],
+  "uniqueness": {
+    "id": "item_unique_chained",
+    "name": "被缚者途径的唯一性",
+    "desc": "一段永远解不开的锁链。它捆住的东西，正是它自己。",
+    "note": "原著未逐条给出唯一性的外形与能力细节，此处为游戏化呈现。"
+  }
+}

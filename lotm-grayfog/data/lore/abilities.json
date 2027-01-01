@@ -1,0 +1,4725 @@
+{
+ "_note": "本文件只收录《诡秘之主》原著（起点官方设定集）明确写出的序列能力，由 tools/apply_lore.py 写入 data/pathways/*.json。",
+ "entries": [
+  {
+   "pathway": "pathway_abyss",
+   "seq": 9,
+   "abilities": [
+    {
+     "name": "恶欲统治",
+     "kind": "passive",
+     "desc": "身心都处于恶欲统治之下，良知尚未彻底泯灭。"
+    },
+    {
+     "name": "犯罪能力",
+     "kind": "passive",
+     "desc": "敏锐的知觉与各种犯罪能力，武器熟练上手。"
+    },
+    {
+     "name": "强壮身体",
+     "kind": "passive",
+     "desc": "同样有着强壮的身体。"
+    },
+    {
+     "name": "凶器上手",
+     "kind": "damage",
+     "desc": "序列9层次：任何随手得到的物品都能成为致命凶器。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_abyss",
+   "seq": 8,
+   "abilities": [
+    {
+     "name": "毒火",
+     "kind": "damage",
+     "desc": "得到些恶魔的类法术能力，可制造毒火。",
+     "element": "poison"
+    },
+    {
+     "name": "恶语伤人",
+     "kind": "curse",
+     "desc": "弱小的诅咒类法术。"
+    },
+    {
+     "name": "失去良知",
+     "kind": "passive",
+     "desc": "从此失去良知，身体更加非人。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_abyss",
+   "seq": 7,
+   "abilities": [
+    {
+     "name": "恶魔投影",
+     "kind": "summon",
+     "desc": "时间充足时能从深渊召唤来恶魔的投影。"
+    },
+    {
+     "name": "干扰占卜",
+     "kind": "stealth",
+     "desc": "能对占卜和通灵进行有效干扰。"
+    },
+    {
+     "name": "连环仪式",
+     "kind": "ritual",
+     "desc": "掌握崇拜恶魔的诸多知识和仪式。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_abyss",
+   "seq": 6,
+   "abilities": [
+    {
+     "name": "恶魔化",
+     "kind": "buff",
+     "desc": "巨大化到接近三米，头顶山羊角、背生蝙蝠翼，免疫绝大部分毒素。"
+    },
+    {
+     "name": "恶意感知",
+     "kind": "divination",
+     "desc": "预知危险：感应到即将到来的致命危害及其来源。"
+    },
+    {
+     "name": "岩浆之剑",
+     "kind": "damage",
+     "desc": "制造火焰巨剑，一击斩断粗大石柱。",
+     "element": "fire"
+    },
+    {
+     "name": "硫磺火球",
+     "kind": "damage",
+     "desc": "发射淡蓝色火球并爆炸，使沾染者中毒。",
+     "element": "fire"
+    },
+    {
+     "name": "火焰囚笼",
+     "kind": "control",
+     "desc": "掌心燃起淡蓝火焰，使子弹凝固在囚笼中。",
+     "element": "fire"
+    },
+    {
+     "name": "污秽之语",
+     "kind": "curse",
+     "desc": "说出源于深渊的恶魔语单词，发挥相应能力。"
+    },
+    {
+     "name": "死",
+     "kind": "damage",
+     "desc": "直接让一个敌人死亡或濒死。",
+     "element": "death"
+    },
+    {
+     "name": "缓慢",
+     "kind": "control",
+     "desc": "让七八米内所有目标动作瞬间僵硬两秒。"
+    },
+    {
+     "name": "堕落",
+     "kind": "terrain",
+     "desc": "范围攻击：让目标和区域出现深渊化倾向。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_abyss",
+   "seq": 5,
+   "abilities": [
+    {
+     "name": "掌控欲望",
+     "kind": "mind",
+     "desc": "利用和操纵每个人的情绪与欲望，诱使堕落。"
+    },
+    {
+     "name": "精神冲击",
+     "kind": "mind",
+     "desc": "燃烧恶魔角强行冲击敌人精神。"
+    },
+    {
+     "name": "欲望化身",
+     "kind": "transform",
+     "desc": "把身体转化为由情绪与欲望凝成的黑色液体，规避伤害并污染敌人。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_abyss",
+   "seq": 4,
+   "abilities": [
+    {
+     "name": "神话部位",
+     "kind": "buff",
+     "desc": "让自身某个部分呈现神话生物特性并长期保持。"
+    },
+    {
+     "name": "迷幻",
+     "kind": "mind",
+     "desc": "通过声音、眼神、动作让目标陷入迷幻，情绪欲望飞快膨胀。"
+    },
+    {
+     "name": "恶意感知·魔鬼",
+     "kind": "divination",
+     "desc": "序列4层次：更强的恶意感知。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_abyss",
+   "seq": 3,
+   "abilities": [
+    {
+     "name": "呓语",
+     "kind": "curse",
+     "desc": "每一个单词都能让非凡者失控、重创或精神混乱。"
+    },
+    {
+     "name": "远距离低语",
+     "kind": "mind",
+     "desc": "把声音传递到极远处的目标耳中，使其暴毙于安全所在。"
+    },
+    {
+     "name": "反向影响",
+     "kind": "dispel",
+     "desc": "预知危险来源后，当场反向施加影响。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_abyss",
+   "seq": 2,
+   "abilities": [
+    {
+     "name": "鲜血大公",
+     "kind": "terrain",
+     "desc": "与鲜血、体液、恐惧等有关的领域。"
+    },
+    {
+     "name": "血魔法",
+     "kind": "drain",
+     "desc": "序列2层次：操控大范围血液，造成伤害并治疗自身。",
+     "element": "blood"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_abyss",
+   "seq": 1,
+   "abilities": [
+    {
+     "name": "污秽君王",
+     "kind": "terrain",
+     "desc": "掌握污秽、腐蚀与污染等权柄。"
+    },
+    {
+     "name": "污秽之触",
+     "kind": "damage",
+     "desc": "序列1层次：触碰使目标迅速腐烂。",
+     "element": "poison"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_abyss",
+   "seq": 0,
+   "abilities": [
+    {
+     "name": "深渊权柄",
+     "kind": "terrain",
+     "desc": "掌握堕落、诅咒与异类等权柄。"
+    },
+    {
+     "name": "吞噬",
+     "kind": "damage",
+     "desc": "序列0层次：打开深渊之口吞噬目标的存在。",
+     "element": "chaos"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_chained",
+   "seq": 9,
+   "abilities": [
+    {
+     "name": "强壮",
+     "kind": "passive",
+     "desc": "身体强壮、知觉敏锐，同时拥有沉默的外表与疯狂的内心。"
+    },
+    {
+     "name": "犯罪技巧",
+     "kind": "utility",
+     "desc": "掌握诸多犯罪技巧，擅长用随手得到的任何物品杀人。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_chained",
+   "seq": 8,
+   "abilities": [
+    {
+     "name": "牺牲理智",
+     "kind": "buff",
+     "desc": "主动牺牲理智爆发欲望，换取力量与全方面提高。"
+    },
+    {
+     "name": "精神抗性",
+     "kind": "passive",
+     "desc": "对干扰思绪、影响精神的非凡能力有强大抵抗力。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_chained",
+   "seq": 7,
+   "abilities": [
+    {
+     "name": "自愈",
+     "kind": "heal",
+     "desc": "拥有超强的自愈能力。"
+    },
+    {
+     "name": "狼爪毒牙",
+     "kind": "damage",
+     "desc": "手爪与牙齿不比非凡武器差，并自带毒性。",
+     "element": "poison"
+    },
+    {
+     "name": "转化下属",
+     "kind": "curse",
+     "desc": "控制被毒性浸入的目标并将其转化为狼人怪物。"
+    },
+    {
+     "name": "满月诅咒",
+     "kind": "passive",
+     "desc": "红月变圆时失去大部分理智，杀戮欲望达到顶点。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_chained",
+   "seq": 6,
+   "abilities": [
+    {
+     "name": "钢铁之躯",
+     "kind": "shield",
+     "desc": "身体像钢铁一样坚硬，能硬挡子弹与炮弹。"
+    },
+    {
+     "name": "活尸力量",
+     "kind": "damage",
+     "desc": "力量强大，能做出狂暴攻击直接撕裂对手。"
+    },
+    {
+     "name": "腐烂之力",
+     "kind": "dot",
+     "desc": "熟练运用腐烂类超凡之力，使周围生物枯萎。",
+     "element": "poison"
+    },
+    {
+     "name": "冰的掌控",
+     "kind": "control",
+     "desc": "白霜蔓延、飘雪降温，接触可冻住敌人。",
+     "element": "ice"
+    },
+    {
+     "name": "操纵活尸",
+     "kind": "summon",
+     "desc": "轻松唤醒死尸、培养傀儡、控制幽魂。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_chained",
+   "seq": 5,
+   "abilities": [
+    {
+     "name": "幽影化",
+     "kind": "stealth",
+     "desc": "身体转化为真正的幽影，可穿墙、藏身镜子、直接攻击灵魂。"
+    },
+    {
+     "name": "怨魂附身",
+     "kind": "puppeteer",
+     "desc": "隔空附身目标，被附身者瞳孔浮现自身身影。"
+    },
+    {
+     "name": "怨魂尖啸",
+     "kind": "damage",
+     "desc": "发出刺破耳膜、伤害灵体的尖啸。",
+     "element": "death"
+    },
+    {
+     "name": "镜面闪现",
+     "kind": "teleport",
+     "desc": "在能反射影像的地方跳跃，最远三百米。"
+    },
+    {
+     "name": "冰晶细箭",
+     "kind": "damage",
+     "desc": "序列5层次的冰之掌控，凝聚冰晶细箭。",
+     "element": "ice"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_chained",
+   "seq": 4,
+   "abilities": [
+    {
+     "name": "操纵物品",
+     "kind": "control",
+     "desc": "能操纵一定范围内的全部无生命物品。"
+    },
+    {
+     "name": "诅咒之源",
+     "kind": "curse",
+     "desc": "变成秘术木偶或纸人，通过联系诅咒目标，伤害会反应在自身。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_chained",
+   "seq": 3,
+   "abilities": [
+    {
+     "name": "附身物体",
+     "kind": "stealth",
+     "desc": "古称诅咒之物：能附身在物体上。"
+    },
+    {
+     "name": "变形诅咒",
+     "kind": "transform",
+     "desc": "无声尖啸使目标变成其他生物，并失去绝大部分特质与非凡能力。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_chained",
+   "seq": 2,
+   "abilities": [
+    {
+     "name": "变形诅咒·邪物",
+     "kind": "transform",
+     "desc": "天使层次：被映在眼眸内的目标变成其他生物，几乎没有上限。"
+    },
+    {
+     "name": "古代邪物",
+     "kind": "buff",
+     "desc": "化为古代邪物，全属性大幅提升。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_chained",
+   "seq": 1,
+   "abilities": [
+    {
+     "name": "神孽嘶吼",
+     "kind": "mind",
+     "desc": "嘶吼令周围生物脑海空白，短暂失去所有思绪。"
+    },
+    {
+     "name": "侵蚀诅咒",
+     "kind": "curse",
+     "desc": "让敌人身体与灵魂契合度下降，动作越来越僵硬。"
+    },
+    {
+     "name": "神孽状态",
+     "kind": "buff",
+     "desc": "手臂变长并长出骷髅与眼珠，使周围干裂、他人意识沾染疯狂。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_chained",
+   "seq": 0,
+   "abilities": [
+    {
+     "name": "束缚权柄",
+     "kind": "control",
+     "desc": "束缚领域内一切存在，连思想都无法挣脱。"
+    },
+    {
+     "name": "永恒囚笼",
+     "kind": "terrain",
+     "desc": "创造一座无法逃脱的囚笼。"
+    },
+    {
+     "name": "神孽状态·被缚者",
+     "kind": "buff",
+     "desc": "序列0层次：完整的神孽形态。"
+    }
+   ],
+   "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全"
+  },
+  {
+   "pathway": "pathway_darkness",
+   "seq": 9,
+   "abilities": [
+    {
+     "name": "黑夜眷者",
+     "kind": "passive",
+     "desc": "夜越深，力量、敏捷、思维与灵感越超越常人，每天只需三四个小时休息。"
+    },
+    {
+     "name": "黑暗视力",
+     "kind": "divination",
+     "desc": "没有光照也具备卓越视力，能察觉黑暗里隐藏的危险与存在。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_darkness",
+   "seq": 8,
+   "abilities": [
+    {
+     "name": "暴力诗人",
+     "kind": "mind",
+     "desc": "用不同风格的诗篇对周围生灵造成不同影响。"
+    },
+    {
+     "name": "格斗射击",
+     "kind": "passive",
+     "desc": "擅长格斗、射击、攀爬和感应。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_darkness",
+   "seq": 7,
+   "abilities": [
+    {
+     "name": "梦魇",
+     "kind": "dream",
+     "desc": "能自由出入极大范围内每一位熟睡者的梦里。"
+    },
+    {
+     "name": "强制拉人入梦",
+     "kind": "control",
+     "desc": "百米距离内把其他人强行拉入梦境，需要时间与过程。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_darkness",
+   "seq": 6,
+   "abilities": [
+    {
+     "name": "安魂",
+     "kind": "heal",
+     "desc": "灵体安眠：安抚灵魂，抹平对手的欲望和情绪。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_darkness",
+   "seq": 5,
+   "abilities": [
+    {
+     "name": "灵巫",
+     "kind": "summon",
+     "desc": "擅长驱使自然灵，可把自然灵与怨魂封印于牙齿并释放。"
+    },
+    {
+     "name": "一心多用",
+     "kind": "utility",
+     "desc": "敲动牙齿释放灵体，完成一心两用甚至三用的配合。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_darkness",
+   "seq": 4,
+   "abilities": [
+    {
+     "name": "守夜人",
+     "kind": "curse",
+     "desc": "可以一定程度上给予别人厄运。"
+    },
+    {
+     "name": "灵体克星",
+     "kind": "passive",
+     "desc": "非常擅长对付灵体类生物。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_darkness",
+   "seq": 3,
+   "abilities": [
+    {
+     "name": "黑暗潮水",
+     "kind": "damage",
+     "desc": "让黑暗如同潮水淹没目标，使其被感染而消融。",
+     "element": "shadow"
+    },
+    {
+     "name": "无声毁灭",
+     "kind": "terrain",
+     "desc": "象征黑暗里的危险与无声无息的毁灭。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_darkness",
+   "seq": 2,
+   "abilities": [
+    {
+     "name": "隐秘化",
+     "kind": "stealth",
+     "desc": "让目标进入不会被外界感应到的隐秘状态。"
+    },
+    {
+     "name": "逆隐秘化",
+     "kind": "dispel",
+     "desc": "解除隐秘状态，可提取没有精神烙印的非凡特性。"
+    },
+    {
+     "name": "隐秘封印",
+     "kind": "control",
+     "desc": "把目标送入隐秘世界封印，像被橡皮擦擦掉一样。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_darkness",
+   "seq": 1,
+   "abilities": [
+    {
+     "name": "厄难骑士",
+     "kind": "curse",
+     "desc": "执掌厄难权柄，厄运随行。"
+    },
+    {
+     "name": "黑暗潮水·骑士",
+     "kind": "damage",
+     "desc": "序列1层次的黑暗潮水，可吞没半神。",
+     "element": "shadow"
+    }
+   ],
+   "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全"
+  },
+  {
+   "pathway": "pathway_darkness",
+   "seq": 0,
+   "abilities": [
+    {
+     "name": "黑暗权柄",
+     "kind": "terrain",
+     "desc": "比星空更崇高的黑夜：隐秘、厄难、恐惧与安眠的权柄。"
+    },
+    {
+     "name": "永夜",
+     "kind": "terrain",
+     "desc": "让整片区域坠入永夜，一切隐秘其中。"
+    }
+   ],
+   "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全"
+  },
+  {
+   "pathway": "pathway_death",
+   "seq": 9,
+   "abilities": [
+    {
+     "name": "尸体特质",
+     "kind": "passive",
+     "desc": "体温较低、显得阴森，避免被无智慧的亡灵袭击。"
+    },
+    {
+     "name": "灵视",
+     "kind": "divination",
+     "desc": "天然具备灵视，能直接看见部分恶灵。"
+    },
+    {
+     "name": "不死生物知识",
+     "kind": "passive",
+     "desc": "了解诸多不死生物的特点和弱处，能承受腐烂与死亡气息侵蚀。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_death",
+   "seq": 8,
+   "abilities": [
+    {
+     "name": "沟通灵",
+     "kind": "divination",
+     "desc": "灵视更强，能初步沟通附近少量的灵。"
+    },
+    {
+     "name": "死亡之眼",
+     "kind": "divination",
+     "desc": "从更高层次俯视敌人，很快找出不死生物与灵界生物的弱点。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_death",
+   "seq": 7,
+   "abilities": [
+    {
+     "name": "通灵",
+     "kind": "divination",
+     "desc": "掌握各种与灵相关的神秘学仪式，能与自然灵和亡魂沟通。"
+    },
+    {
+     "name": "借灵施法",
+     "kind": "ritual",
+     "desc": "借助不同的灵实现各种魔法，制造各种超自然现象。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_death",
+   "seq": 6,
+   "abilities": [
+    {
+     "name": "招募信使",
+     "kind": "summon",
+     "desc": "涉足灵界，能自行招募信使并获得某些灵界生物的帮助。"
+    },
+    {
+     "name": "唤起亡者",
+     "kind": "summon",
+     "desc": "唤起活尸和骷髅，这种「复活」不具有意志和生命力。"
+    },
+    {
+     "name": "亡者之语",
+     "kind": "control",
+     "desc": "绕过血肉之躯保护，把针对灵体的沟通上升为驱使甚至奴役。"
+    }
+   ]
+  },
+  {
+   "pathway": "pathway_death",
+   "seq": 5,
+   "abilities": [
+    {
+     "name": "冥界之门",
+     "kind": "terrain",
+     "desc": "感应冥界入口并有限度利用生与死之间的那扇神秘大门。"
+    },
+    {
+     "name": "身体囚笼",
+     "kind": "summon",
+     "desc": "以身体为囚笼容纳魂体、亡者与自然灵，借此获得各种独特能力。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_death",
+   "seq": 4,
+   "abilities": [
+    {
+     "name": "不死",
+     "kind": "revive",
+     "desc": "每隔六十年死去一次并复活，遗忘绝大部分记忆后重新开始。"
+    },
+    {
+     "name": "亡者之语·不死者",
+     "kind": "control",
+     "desc": "序列4层次：可奴役半神层次的亡者。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_death",
+   "seq": 3,
+   "abilities": [
+    {
+     "name": "死亡凝视",
+     "kind": "damage",
+     "desc": "与其对视的生灵直接死亡；被纳入眼中的目标也将缓慢凋零。",
+     "element": "death"
+    },
+    {
+     "name": "净化免疫",
+     "kind": "passive",
+     "desc": "净化之外的大部分攻击都对其无效。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_death",
+   "seq": 2,
+   "abilities": [
+    {
+     "name": "死亡执政",
+     "kind": "terrain",
+     "desc": "执掌死亡领域，统御亡者与冥界。"
+    },
+    {
+     "name": "死亡凝视·执政",
+     "kind": "damage",
+     "desc": "序列2层次：凝视可重创天使。",
+     "element": "death"
+    }
+   ],
+   "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全"
+  },
+  {
+   "pathway": "pathway_death",
+   "seq": 1,
+   "abilities": [
+    {
+     "name": "苍白皇帝",
+     "kind": "buff",
+     "desc": "极为尊贵，缺少生者气息，如同高踞无数亡灵之上的虚幻神灵。"
+    },
+    {
+     "name": "亡灵奴隶",
+     "kind": "curse",
+     "desc": "能让人一点点死去，成为自己的奴隶。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_death",
+   "seq": 0,
+   "abilities": [
+    {
+     "name": "死神权柄",
+     "kind": "terrain",
+     "desc": "掌握死亡、永眠与终点的权柄。"
+    },
+    {
+     "name": "冥界降临",
+     "kind": "damage",
+     "desc": "序列0层次：让整片区域化作冥界。",
+     "element": "death"
+    }
+   ],
+   "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全"
+  },
+  {
+   "pathway": "pathway_demoness",
+   "seq": 9,
+   "abilities": [
+    {
+     "name": "羽毛轻盈",
+     "kind": "movement",
+     "desc": "短时间内改变身体，获得羽毛般的轻盈。"
+    },
+    {
+     "name": "鹰视",
+     "kind": "divination",
+     "desc": "固化鹰的视力与黑暗视觉。"
+    },
+    {
+     "name": "一击爆发",
+     "kind": "damage",
+     "desc": "把全部力量爆发在一击之内。"
+    },
+    {
+     "name": "阴影躲藏",
+     "kind": "stealth",
+     "desc": "擅于躲藏在阴影里，步伐灵巧。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_demoness",
+   "seq": 8,
+   "abilities": [
+    {
+     "name": "教唆",
+     "kind": "mind",
+     "desc": "诱发每个人心底的恶欲，激化矛盾、挑起冲突。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_demoness",
+   "seq": 7,
+   "abilities": [
+    {
+     "name": "隐形",
+     "kind": "stealth",
+     "desc": "拥有隐形的能力。"
+    },
+    {
+     "name": "黑焰",
+     "kind": "damage",
+     "desc": "在身边盘绕黑焰并如子弹般射出，只影响有生命或灵性的事物。",
+     "element": "shadow"
+    },
+    {
+     "name": "冰霜长枪",
+     "kind": "damage",
+     "desc": "凝聚透明冰霜长枪，击中处被冰霜蔓延冻结。",
+     "element": "ice"
+    },
+    {
+     "name": "诅咒术",
+     "kind": "curse",
+     "desc": "通过血液等媒介施加诅咒，擅长干扰别人的占卜。"
+    },
+    {
+     "name": "镜子替身",
+     "kind": "clone",
+     "desc": "以镜子作为替身。"
+    },
+    {
+     "name": "魔杖替身",
+     "kind": "clone",
+     "desc": "以魔杖作为替身。"
+    },
+    {
+     "name": "魅力提升",
+     "kind": "passive",
+     "desc": "变成真正的女性，容貌与魅力极大提升。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_demoness",
+   "seq": 6,
+   "abilities": [
+    {
+     "name": "无形丝线",
+     "kind": "control",
+     "desc": "像蜘蛛一样制造无形丝线控制敌人，但蛛丝怕火。"
+    },
+    {
+     "name": "欢愉",
+     "kind": "mind",
+     "desc": "擅长魅惑，在欢爱里给予无法忘怀的快乐。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_demoness",
+   "seq": 5,
+   "abilities": [
+    {
+     "name": "疾病",
+     "kind": "dot",
+     "desc": "覆盖近五十米的疾病，从皮肤过敏逐步恶化到重症乃至心梗脑梗。",
+     "element": "poison"
+    },
+    {
+     "name": "魅惑",
+     "kind": "passive",
+     "desc": "相当强的魅惑力，并一定程度上调整外貌。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_demoness",
+   "seq": 4,
+   "abilities": [
+    {
+     "name": "瘟疫",
+     "kind": "dot",
+     "desc": "制造神秘学病毒与细菌，传播大范围瘟疫。",
+     "element": "poison"
+    },
+    {
+     "name": "镜面幻术",
+     "kind": "clone",
+     "desc": "能用镜子作为物品的替身。"
+    },
+    {
+     "name": "人造灾难",
+     "kind": "terrain",
+     "desc": "以绝望为核心制造各种人造灾难。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_demoness",
+   "seq": 3,
+   "abilities": [
+    {
+     "name": "青春永驻",
+     "kind": "passive",
+     "desc": "青春永驻，诡异难杀，擅长复活与重生。"
+    },
+    {
+     "name": "石化",
+     "kind": "control",
+     "desc": "能使事物石化。",
+     "element": "physical"
+    },
+    {
+     "name": "镜中传递",
+     "kind": "utility",
+     "desc": "通过镜中世界传递力量。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_demoness",
+   "seq": 2,
+   "abilities": [
+    {
+     "name": "灾难魔女",
+     "kind": "terrain",
+     "desc": "暴雪、洪水、海啸与地震都在她的领域内。"
+    },
+    {
+     "name": "瘟疫·灾难",
+     "kind": "dot",
+     "desc": "序列2层次的瘟疫，可笼罩一座城市。",
+     "element": "poison"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_demoness",
+   "seq": 1,
+   "abilities": [
+    {
+     "name": "末日",
+     "kind": "terrain",
+     "desc": "序列1层次：让末日般的灾难提前降临。"
+    },
+    {
+     "name": "石化·末日",
+     "kind": "control",
+     "desc": "序列1层次的石化，可石化半神。",
+     "element": "physical"
+    }
+   ],
+   "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全"
+  },
+  {
+   "pathway": "pathway_demoness",
+   "seq": 0,
+   "abilities": [
+    {
+     "name": "石化触手",
+     "kind": "damage",
+     "desc": "蟒蛇般的黑色触手，凡被看到的事物瞬间变成灰白石头。",
+     "element": "physical"
+    },
+    {
+     "name": "扭曲造物",
+     "kind": "curse",
+     "desc": "被触手碰到的东西扭曲成人形，化为女性。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_door",
+   "seq": 9,
+   "abilities": [
+    {
+     "name": "开门",
+     "kind": "utility",
+     "desc": "借助灵界的特殊，墙壁与大门都无法阻止其通过。"
+    },
+    {
+     "name": "法师流派",
+     "kind": "passive",
+     "desc": "追寻自由足迹的法师流派初始，神秘学基础扎实。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_door",
+   "seq": 8,
+   "abilities": [
+    {
+     "name": "造雾",
+     "kind": "terrain",
+     "desc": "掌握各种奇怪但不强的法术：造雾。"
+    },
+    {
+     "name": "刮风",
+     "kind": "damage",
+     "desc": "操纵气流刮起狂风。",
+     "element": "nature"
+    },
+    {
+     "name": "闪光",
+     "kind": "damage",
+     "desc": "制造刺目闪光干扰敌人。"
+    },
+    {
+     "name": "冰冻",
+     "kind": "control",
+     "desc": "制造寒冷冻结目标。",
+     "element": "ice"
+    },
+    {
+     "name": "电击",
+     "kind": "damage",
+     "desc": "释放电击。",
+     "element": "lightning"
+    },
+    {
+     "name": "摔倒术",
+     "kind": "control",
+     "desc": "让人脚下打滑摔倒。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_door",
+   "seq": 7,
+   "abilities": [
+    {
+     "name": "危险预感",
+     "kind": "passive",
+     "desc": "拥有较强灵性直觉，会出现危险预感。"
+    },
+    {
+     "name": "占星术",
+     "kind": "divination",
+     "desc": "使用占星术进行占卜，并拥有干扰能力。"
+    }
+   ]
+  },
+  {
+   "pathway": "pathway_door",
+   "seq": 6,
+   "abilities": [
+    {
+     "name": "记录",
+     "kind": "craft",
+     "desc": "我来到，我看见，我记录：以精神为笔、灵体为纸，记录并存储目标使用的非凡能力。"
+    }
+   ]
+  },
+  {
+   "pathway": "pathway_door",
+   "seq": 5,
+   "abilities": [
+    {
+     "name": "旅行家之门",
+     "kind": "teleport",
+     "desc": "灵界穿梭，传送距离与效果随灵体强度提升。"
+    },
+    {
+     "name": "闪现",
+     "kind": "movement",
+     "desc": "于短距离内不断闪现，一个人制造出围攻的效果。"
+    },
+    {
+     "name": "无形之手",
+     "kind": "utility",
+     "desc": "可于远处摄取物体。"
+    },
+    {
+     "name": "记录·半神",
+     "kind": "craft",
+     "desc": "可记录的半神层次非凡能力提升到四种，效果接近序列4。"
+    }
+   ]
+  },
+  {
+   "pathway": "pathway_door",
+   "seq": 4,
+   "abilities": [
+    {
+     "name": "守秘",
+     "kind": "stealth",
+     "desc": "保守秘密，屏蔽感应。"
+    },
+    {
+     "name": "空间隐藏",
+     "kind": "terrain",
+     "desc": "把一片空间扭曲割开并隐藏其中一部分，只能通过门或解除隐藏出来。"
+    },
+    {
+     "name": "幻化",
+     "kind": "teleport",
+     "desc": "变成虚幻之门，本体出现在「门」的后方，与攻击处于两个世界。"
+    },
+    {
+     "name": "放逐·时空乱流",
+     "kind": "control",
+     "desc": "生成虚幻之门，把目标丢入时空乱流二十秒，危险与机遇并存。"
+    },
+    {
+     "name": "闪现·星之虫",
+     "kind": "movement",
+     "desc": "通过一条条星之虫分别发挥作用，更快地使用非凡能力。"
+    }
+   ]
+  },
+  {
+   "pathway": "pathway_door",
+   "seq": 3,
+   "abilities": [
+    {
+     "name": "漫游",
+     "kind": "teleport",
+     "desc": "灵界无法再困住漫游者，可进入星空、遨游星界、前往不同的星球。"
+    }
+   ]
+  },
+  {
+   "pathway": "pathway_door",
+   "seq": 2,
+   "abilities": [
+    {
+     "name": "旅法师·象征化",
+     "kind": "transform",
+     "desc": "转化为象征符号，有效利用星界前往不同星球、不同世界。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_door",
+   "seq": 1,
+   "abilities": [
+    {
+     "name": "定位权柄",
+     "kind": "divination",
+     "desc": "拥有定位的权柄。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_door",
+   "seq": 0,
+   "abilities": [
+    {
+     "name": "门之权柄",
+     "kind": "control",
+     "desc": "打开或关上整个世界所有与「门」这个概念相关的事物。"
+    },
+    {
+     "name": "空间牢笼",
+     "kind": "control",
+     "desc": "凭空制造空间牢笼。"
+    },
+    {
+     "name": "空间坍塌",
+     "kind": "damage",
+     "element": "spatial",
+     "desc": "令空间退化与毁灭，目标随周围虚空坍塌并被幽黑吞没。"
+    },
+    {
+     "name": "概念化",
+     "kind": "transform",
+     "desc": "化作星门、漫游、星界通道、钥匙与门等象征的集合体。"
+    }
+   ]
+  },
+  {
+   "pathway": "pathway_emperor",
+   "seq": 9,
+   "abilities": [
+    {
+     "name": "规则漏洞",
+     "kind": "utility",
+     "desc": "擅长发现并利用规则漏洞与对手薄弱之处，靠秩序打击对手。"
+    },
+    {
+     "name": "说服",
+     "kind": "mind",
+     "desc": "具备口才与说服的非凡能力，扭曲或引导目标思维。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_emperor",
+   "seq": 8,
+   "abilities": [
+    {
+     "name": "野蛮力量",
+     "kind": "damage",
+     "desc": "可怕的力量与很强的体魄，不能靠法律的就用力量解决。"
+    },
+    {
+     "name": "精神抵抗",
+     "kind": "passive",
+     "desc": "出类拔萃的精神方面抵抗能力。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_emperor",
+   "seq": 7,
+   "abilities": [
+    {
+     "name": "贿赂·削弱",
+     "kind": "debuff",
+     "desc": "象征性给予事物后，大幅削弱目标针对自身的攻击、防御或控制。"
+    },
+    {
+     "name": "贿赂·魅惑",
+     "kind": "mind",
+     "desc": "让目标产生强烈好感，难以涌现敌对意图。"
+    },
+    {
+     "name": "贿赂·狂妄",
+     "kind": "debuff",
+     "desc": "让目标骄傲狂妄、心智降低、出现错判。"
+    },
+    {
+     "name": "贿赂·关联",
+     "kind": "utility",
+     "desc": "让双方之间产生关联，建立起联系。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_emperor",
+   "seq": 6,
+   "abilities": [
+    {
+     "name": "扭曲",
+     "kind": "control",
+     "desc": "扭曲目标的语言、行动与意图的含义，也能扭曲攻击的方向与目标。"
+    },
+    {
+     "name": "腐蚀",
+     "kind": "curse",
+     "desc": "让周围十米内的人心灵变得阴暗贪婪，容易做出不理智的选择。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_emperor",
+   "seq": 5,
+   "abilities": [
+    {
+     "name": "混乱",
+     "kind": "control",
+     "desc": "使目标或区域出现混乱，让攻击难以落到自己身上。"
+    },
+    {
+     "name": "扭曲·分担",
+     "kind": "shield",
+     "desc": "序列5层次：扭曲自身与目标的概念，使双方对半承担伤害、诅咒与疾病。"
+    },
+    {
+     "name": "威严",
+     "kind": "buff",
+     "desc": "提升威严与体质，让周围生灵不自觉放低身段想要臣服。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_emperor",
+   "seq": 4,
+   "abilities": [
+    {
+     "name": "赠予",
+     "kind": "debuff",
+     "desc": "把某种负面状态直接赠予目标，让他消极怠工或丧失斗志。"
+    },
+    {
+     "name": "利用",
+     "kind": "buff",
+     "desc": "让某种状态保持更长时间或提前结束，让规则更有利于自己。"
+    },
+    {
+     "name": "放大",
+     "kind": "buff",
+     "desc": "增强自身某些行为的效果，可让普通一击变成处决，一次只能放大一个。"
+    },
+    {
+     "name": "混乱·尺度",
+     "kind": "terrain",
+     "desc": "序列4层次：影响事物结构、尺度标准与攻击精度。"
+    },
+    {
+     "name": "扭曲·效果",
+     "kind": "control",
+     "desc": "序列4层次：让致命创伤变成重伤，让打击变成推开。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_emperor",
+   "seq": 3,
+   "abilities": [
+    {
+     "name": "狂乱",
+     "kind": "curse",
+     "desc": "序列3层次：让区域内的一切规则陷入狂乱。"
+    },
+    {
+     "name": "篡改规则",
+     "kind": "terrain",
+     "desc": "序列3层次：篡改、增加或利用一定规则，营造有利于自己的战斗环境。"
+    }
+   ],
+   "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全"
+  },
+  {
+   "pathway": "pathway_emperor",
+   "seq": 2,
+   "abilities": [
+    {
+     "name": "熵之公爵",
+     "kind": "terrain",
+     "desc": "序列2层次：让秩序与规则加速崩解，熵增笼罩战场。"
+    },
+    {
+     "name": "放大·公爵",
+     "kind": "buff",
+     "desc": "序列2层次的放大，可放大天使级能力的效果。"
+    }
+   ],
+   "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全"
+  },
+  {
+   "pathway": "pathway_emperor",
+   "seq": 1,
+   "abilities": [
+    {
+     "name": "弑序",
+     "kind": "dispel",
+     "desc": "序列1层次：弑杀秩序，剥夺目标的规则与权柄。"
+    },
+    {
+     "name": "扭曲·亲王",
+     "kind": "control",
+     "desc": "序列1层次的扭曲，可扭曲半神的攻击与概念。"
+    }
+   ],
+   "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全"
+  },
+  {
+   "pathway": "pathway_emperor",
+   "seq": 0,
+   "abilities": [
+    {
+     "name": "黑皇帝",
+     "kind": "terrain",
+     "desc": "九座秘密陵寝被全部摧毁前不会真正死去，可从陵寝内苏醒归来。"
+    },
+    {
+     "name": "秩序残存",
+     "kind": "revive",
+     "desc": "即使陵寝全毁，只要其建立的秩序仍有残存，就可能诡异复生。"
+    },
+    {
+     "name": "皇帝规则",
+     "kind": "terrain",
+     "desc": "建立严密复杂却有违常理的规则，领域内一切皆须遵守。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_error",
+   "seq": 9,
+   "abilities": [
+    {
+     "name": "窃取",
+     "kind": "steal",
+     "params": {
+      "copy": true
+     },
+     "desc": "轻松窃取走目标口袋内的物品而不被发现。"
+    },
+    {
+     "name": "敏捷之手",
+     "kind": "passive",
+     "desc": "提升手腕和指头的稳定性与灵活度，以速度快、敏捷高著称。"
+    }
+   ]
+  },
+  {
+   "pathway": "pathway_error",
+   "seq": 8,
+   "abilities": [
+    {
+     "name": "欺诈",
+     "kind": "mind",
+     "desc": "以欺诈别人为乐，用谎言误导目标的判断。"
+    }
+   ]
+  },
+  {
+   "pathway": "pathway_error",
+   "seq": 7,
+   "abilities": [
+    {
+     "name": "神秘学解析",
+     "kind": "divination",
+     "desc": "从蛛丝马迹还原神秘学事件的真相，或预见事情的发展。"
+    },
+    {
+     "name": "解析梦境",
+     "kind": "divination",
+     "desc": "解析梦境、幻象等诸多谜团。"
+    },
+    {
+     "name": "解析寻踪",
+     "kind": "divination",
+     "desc": "通过解析找出敌人的方位。"
+    },
+    {
+     "name": "灵性直觉",
+     "kind": "passive",
+     "desc": "灵性直觉增强，观察、联想与推导能力提升。"
+    }
+   ]
+  },
+  {
+   "pathway": "pathway_error",
+   "seq": 6,
+   "abilities": [
+    {
+     "name": "窃取非凡能力",
+     "kind": "steal",
+     "params": {
+      "copy": true
+     },
+     "desc": "窃取五十米内某个目标的一项非凡能力，十分钟内被窃取者失去该能力。"
+    },
+    {
+     "name": "窃取精神污染",
+     "kind": "dispel",
+     "desc": "把神奇物品中的精神污染视作非凡能力的一种而窃取。"
+    }
+   ]
+  },
+  {
+   "pathway": "pathway_error",
+   "seq": 5,
+   "abilities": [
+    {
+     "name": "窃取梦境",
+     "kind": "steal",
+     "desc": "拿走别人的理想和梦境。"
+    },
+    {
+     "name": "窃取记忆",
+     "kind": "steal",
+     "desc": "偷走别人的记忆。"
+    },
+    {
+     "name": "偷走想法",
+     "kind": "control",
+     "desc": "偷掉对方正要付诸实践的想法，使其出现短暂的呆滞。"
+    }
+   ]
+  },
+  {
+   "pathway": "pathway_error",
+   "seq": 4,
+   "abilities": [
+    {
+     "name": "初步寄生",
+     "kind": "stealth",
+     "desc": "寄生于宿主体内隐藏自身并恢复伤势，能看见、听见宿主所见所闻。"
+    },
+    {
+     "name": "深层寄生",
+     "kind": "puppeteer",
+     "desc": "与宿主灵体近乎融合，监听其想法并主动接管身体。"
+    },
+    {
+     "name": "窃取概念",
+     "kind": "steal",
+     "desc": "窃取位置、距离等概念上的东西，在战斗中达到匪夷所思的效果。"
+    }
+   ]
+  },
+  {
+   "pathway": "pathway_error",
+   "seq": 3,
+   "abilities": [
+    {
+     "name": "欺瞒",
+     "kind": "mind",
+     "desc": "误导敌人使其判断出错，甚至能够对自然规则进行欺诈。"
+    }
+   ]
+  },
+  {
+   "pathway": "pathway_error",
+   "seq": 2,
+   "abilities": [
+    {
+     "name": "命运嫁接",
+     "kind": "steal",
+     "desc": "把目标之后一段时间的命运嫁接到自己身上，并把自己的未来嫁接给对方。"
+    },
+    {
+     "name": "窃取身份",
+     "kind": "steal",
+     "desc": "窃取他人命运，顶替别人身份出现。"
+    },
+    {
+     "name": "无运者",
+     "kind": "curse",
+     "desc": "使目标与现实世界的一切失去关联，一点点死去。"
+    }
+   ]
+  },
+  {
+   "pathway": "pathway_error",
+   "seq": 1,
+   "abilities": [
+    {
+     "name": "窃取时间",
+     "kind": "steal",
+     "desc": "短暂窃取时间、锚与权柄。"
+    },
+    {
+     "name": "时间缓速",
+     "kind": "debuff",
+     "desc": "让物体的时间变得缓慢或加速流逝。"
+    },
+    {
+     "name": "衰老",
+     "kind": "debuff",
+     "desc": "让目标流逝大量生命，进入衰老状态。"
+    }
+   ]
+  },
+  {
+   "pathway": "pathway_error",
+   "seq": 0,
+   "abilities": [
+    {
+     "name": "错误权柄",
+     "kind": "curse",
+     "desc": "所有错误的化身：逻辑矛盾、规则漏洞与相似性皆可被利用。"
+    },
+    {
+     "name": "顶替成神",
+     "kind": "ritual",
+     "desc": "在别人的成神仪式上，顶替祂的位置。"
+    },
+    {
+     "name": "错误神国",
+     "kind": "terrain",
+     "desc": "以神国形式构筑一个充满「错误」的环境。"
+    }
+   ]
+  },
+  {
+   "pathway": "pathway_fate",
+   "seq": 9,
+   "abilities": [
+    {
+     "name": "灵感",
+     "kind": "divination",
+     "desc": "灵感超高的类型，能看见别人看不到的事物。"
+    },
+    {
+     "name": "预知画面",
+     "kind": "divination",
+     "desc": "偶尔能窥见未来的画面，对危险有敏锐直觉预感。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_fate",
+   "seq": 8,
+   "abilities": [
+    {
+     "name": "计算",
+     "kind": "divination",
+     "desc": "恐怖的计算能力和精准的控制力。"
+    },
+    {
+     "name": "格斗射击天赋",
+     "kind": "passive",
+     "desc": "成为格斗、射击等领域的天赋者。"
+    },
+    {
+     "name": "占卜与反占卜",
+     "kind": "divination",
+     "desc": "拥有占卜和反占卜的能力。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_fate",
+   "seq": 7,
+   "abilities": [
+    {
+     "name": "幸运者",
+     "kind": "passive",
+     "desc": "生活中经常遇上捡钱、人体描边等好事，但无法控制且有起伏。"
+    },
+    {
+     "name": "幸运一闪",
+     "kind": "luck",
+     "desc": "原著中属被动且无法控制：只能顺势引导，让积蓄的幸运在关键时刻以戏剧性方式生效。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_fate",
+   "seq": 6,
+   "abilities": [
+    {
+     "name": "灾祸",
+     "kind": "terrain",
+     "desc": "被动遭遇各种灾祸，但可以预见并提前做好准备。"
+    },
+    {
+     "name": "引来灾祸",
+     "kind": "curse",
+     "desc": "主动引来不同程度的灾祸波及目标，自身依靠幸运规避。"
+    },
+    {
+     "name": "精神风暴",
+     "kind": "mind",
+     "desc": "以高于其他途径的灵性影响对方精神体，带来眩晕或心智迷失。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_fate",
+   "seq": 5,
+   "abilities": [
+    {
+     "name": "掌控幸运",
+     "kind": "luck",
+     "desc": "在某种程度上掌控住自身的幸运，可积累幸运化解致命危机。"
+    },
+    {
+     "name": "厄运",
+     "kind": "debuff",
+     "desc": "有限度地给予敌人厄运，让目标变得较为倒霉。"
+    },
+    {
+     "name": "预感",
+     "kind": "divination",
+     "desc": "预感超强，占卜与反占卜都是神秘学专家。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_fate",
+   "seq": 4,
+   "abilities": [
+    {
+     "name": "厄运领域",
+     "kind": "terrain",
+     "desc": "目标进入一定领域后将会染上厄运。"
+    },
+    {
+     "name": "厄运叠加",
+     "kind": "curse",
+     "desc": "序列4层次：让厄运层层叠加直至吞没目标。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_fate",
+   "seq": 3,
+   "abilities": [
+    {
+     "name": "混乱行者",
+     "kind": "terrain",
+     "desc": "序列3层次：让一片区域的命运与概率陷入混乱。"
+    },
+    {
+     "name": "概率扭曲",
+     "kind": "debuff",
+     "desc": "序列3层次：扭曲事件发生的概率，使敌人的攻击大概率落空。"
+    }
+   ],
+   "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全"
+  },
+  {
+   "pathway": "pathway_fate",
+   "seq": 2,
+   "abilities": [
+    {
+     "name": "先知",
+     "kind": "divination",
+     "desc": "序列2层次：预见未来，洞悉命运长河。"
+    },
+    {
+     "name": "命运揭示",
+     "kind": "divination",
+     "desc": "序列2层次：揭示目标的命运轨迹并加以干涉。"
+    }
+   ],
+   "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全"
+  },
+  {
+   "pathway": "pathway_fate",
+   "seq": 1,
+   "abilities": [
+    {
+     "name": "命运循环",
+     "kind": "control",
+     "desc": "让人陷入时间流动却固定在某个范围的循环往复状态。"
+    },
+    {
+     "name": "重启",
+     "kind": "revive",
+     "desc": "万物之重启：重启一定区域内的状态或发生的事情。"
+    },
+    {
+     "name": "逆转胚胎",
+     "kind": "revive",
+     "desc": "遇到难以摆脱的危险时重启循环、逆转为胚胎。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_fate",
+   "seq": 0,
+   "abilities": [
+    {
+     "name": "命运之轮",
+     "kind": "terrain",
+     "desc": "在命运的洪流里找到正确的契机，执掌命运权柄。"
+    },
+    {
+     "name": "命运洪流",
+     "kind": "damage",
+     "desc": "序列0层次：让命运洪流碾过敌人。",
+     "element": "chaos"
+    }
+   ],
+   "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全"
+  },
+  {
+   "pathway": "pathway_fool",
+   "seq": 9,
+   "abilities": [
+    {
+     "name": "灵视",
+     "kind": "divination",
+     "desc": "开启灵视，看见灵体与残留的灵性痕迹。"
+    },
+    {
+     "name": "占卜",
+     "kind": "divination",
+     "desc": "卡牌、灵摆、占星与卜杖寻物，获得方向性启示。"
+    },
+    {
+     "name": "仪式魔法",
+     "kind": "ritual",
+     "desc": "布置仪式向隐秘存在祈求力量；准备时间长，不适合遭遇战。"
+    },
+    {
+     "name": "神秘学博学",
+     "kind": "passive",
+     "desc": "神秘学知识比同层次非凡者更专业、更博学。"
+    }
+   ]
+  },
+  {
+   "pathway": "pathway_fool",
+   "seq": 8,
+   "abilities": [
+    {
+     "name": "直觉预感",
+     "kind": "divination",
+     "desc": "于脑海内形成画面，预判目标下一步的行为。"
+    },
+    {
+     "name": "化纸张为飞刀",
+     "kind": "damage",
+     "desc": "把柔软的纸张化作飞刀飞出，属于类法术。"
+    },
+    {
+     "name": "技巧性格斗",
+     "kind": "passive",
+     "desc": "超强的身体协调、平衡与控制能力，擅长技巧性格斗。"
+    },
+    {
+     "name": "表情掌控",
+     "kind": "utility",
+     "desc": "有效掌控面部表情与肢体语言，谎言更容易让人确信。"
+    }
+   ]
+  },
+  {
+   "pathway": "pathway_fool",
+   "seq": 7,
+   "abilities": [
+    {
+     "name": "伤害转移",
+     "kind": "heal",
+     "desc": "未直接死亡且双手能动时，把要害处的伤口转移至手臂等部位。"
+    },
+    {
+     "name": "火焰跳跃",
+     "kind": "teleport",
+     "desc": "三十米内，在自身留下的火种与已有的火焰之间闪现。"
+    },
+    {
+     "name": "空气弹",
+     "kind": "damage",
+     "desc": "打响指制造威力堪比左轮子弹的空气弹。"
+    },
+    {
+     "name": "纸人替身",
+     "kind": "clone",
+     "desc": "把携带的纸人变成自己并与本体换位，挡下致命一击。"
+    },
+    {
+     "name": "操纵火焰",
+     "kind": "damage",
+     "element": "fire",
+     "desc": "操纵三十米范围内的火焰，或点燃范围内的物品。"
+    },
+    {
+     "name": "制造幻觉",
+     "kind": "mind",
+     "desc": "营造带色彩、声音与气味的近乎真实的幻觉，以假乱真。"
+    },
+    {
+     "name": "抽纸为兵",
+     "kind": "damage",
+     "desc": "把纸张化成锋利物品，或短暂变成棍棒、砖头等武器。"
+    },
+    {
+     "name": "骨骼软化",
+     "kind": "utility",
+     "desc": "挣脱手铐、绳索以及箱子的束缚。"
+    }
+   ]
+  },
+  {
+   "pathway": "pathway_fool",
+   "seq": 6,
+   "abilities": [
+    {
+     "name": "无面",
+     "kind": "transform",
+     "desc": "永久变化成不同容貌的人，能模拟听过的声音；体型差距有限。"
+    },
+    {
+     "name": "火焰跳跃·强化",
+     "kind": "teleport",
+     "desc": "序列6层次的火焰跳跃，范围与效果增强约三成。"
+    },
+    {
+     "name": "空气弹·步枪级",
+     "kind": "damage",
+     "desc": "威力翻倍，堪比最新型的步枪。"
+    },
+    {
+     "name": "纸人替身·多次",
+     "kind": "clone",
+     "desc": "灵性增长后可使用的次数相对变多。"
+    },
+    {
+     "name": "伤害转移·多次",
+     "kind": "heal",
+     "desc": "可使用的次数随灵性增长而变多。"
+    }
+   ]
+  },
+  {
+   "pathway": "pathway_fool",
+   "seq": 5,
+   "abilities": [
+    {
+     "name": "灵体之线",
+     "kind": "puppeteer",
+     "desc": "操纵目标灵体之线，令其思维迟缓、身体僵硬、动作滞涩。"
+    },
+    {
+     "name": "转化为秘偶",
+     "kind": "puppeteer",
+     "desc": "掌控加深后把目标彻底变成秘偶，秘偶能使用原本的非凡能力。"
+    },
+    {
+     "name": "灵体之线探查",
+     "kind": "divination",
+     "desc": "借灵体之线找出隐藏的目标，克制隐身与阴影躲藏。"
+    },
+    {
+     "name": "空气弹·蒸汽步枪级",
+     "kind": "damage",
+     "desc": "威力极大提升，堪比蒸汽步枪射出的子弹。"
+    }
+   ]
+  },
+  {
+   "pathway": "pathway_fool",
+   "seq": 4,
+   "abilities": [
+    {
+     "name": "灵体之线·傀儡",
+     "kind": "puppeteer",
+     "desc": "三秒完成初步控制，十五秒内把目标彻底化为傀儡，操纵范围一百五十米。"
+    },
+    {
+     "name": "秘偶换位",
+     "kind": "teleport",
+     "desc": "一千米有效范围内，自由地与秘偶调换位置。"
+    },
+    {
+     "name": "秘偶代施",
+     "kind": "summon",
+     "desc": "利用交互的灵体之线，让秘偶使用本体全部的非凡能力。"
+    },
+    {
+     "name": "空气弹·岸防炮级",
+     "kind": "damage",
+     "desc": "序列4层次的空气弹，威力逼近岸防炮。"
+    }
+   ]
+  },
+  {
+   "pathway": "pathway_fool",
+   "seq": 3,
+   "abilities": [
+    {
+     "name": "历史投影",
+     "kind": "summon",
+     "desc": "从历史孔隙召唤影像，了解越详细越真实，同时最多维持三个。"
+    },
+    {
+     "name": "灵体之线·五百米",
+     "kind": "puppeteer",
+     "desc": "序列3层次：两秒初步控制、十秒化为傀儡，操纵范围五百米。"
+    },
+    {
+     "name": "纸人替身·部位",
+     "kind": "clone",
+     "desc": "序列3层次：可把纸人的某个部位转移给目标，在他发现是假的之前像真的一样运行。"
+    },
+    {
+     "name": "火焰跳跃·五公里",
+     "kind": "teleport",
+     "desc": "序列3层次：跳跃距离五公里，可把身上物品转移到秘偶或本体处。"
+    },
+    {
+     "name": "空气炮弹",
+     "kind": "damage",
+     "desc": "序列3层次：威力可自由控制，最高相当于岸防炮。"
+    },
+    {
+     "name": "无面·生物",
+     "kind": "transform",
+     "desc": "序列3层次：可变形成体型差距不超过一定限度的生物。"
+    },
+    {
+     "name": "制造雾气",
+     "kind": "terrain",
+     "desc": "非核心能力：制造雾气并降低温度。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_fool",
+   "seq": 2,
+   "abilities": [
+    {
+     "name": "历史投影·场景",
+     "kind": "summon",
+     "desc": "序列2层次：可召唤熟悉的场景，物品加场景总量九个，天使层次仍为三个。"
+    },
+    {
+     "name": "愿望",
+     "kind": "luck",
+     "desc": "只有先满足别人的愿望才能满足自身的愿望，积累后才能在战斗时向自己许愿。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_fool",
+   "seq": 1,
+   "abilities": [
+    {
+     "name": "再生",
+     "kind": "puppeteer",
+     "desc": "唤起物品材料的灵体之线，让物品成为秘偶，并使与之深联的生灵也转变为秘偶。"
+    },
+    {
+     "name": "重组",
+     "kind": "terrain",
+     "desc": "也叫篡改：把实体事物或抽象概念重新组合，篡改定义、逻辑、指向或规则。"
+    },
+    {
+     "name": "诡秘之境",
+     "kind": "terrain",
+     "desc": "创造神国雏形，并带来一定的隐秘效果。"
+    },
+    {
+     "name": "复活重置",
+     "kind": "revive",
+     "desc": "侍奉诡秘的天使，复活次数被重置为四次。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_fool",
+   "seq": 0,
+   "abilities": [
+    {
+     "name": "愚弄",
+     "kind": "mind",
+     "desc": "降低敌人智商；可愚弄时间使能力滞后，可愚弄历史分割前后一秒的自己。"
+    },
+    {
+     "name": "重组·恒星",
+     "kind": "damage",
+     "desc": "将自己与星空之中某颗恒星的概念嫁接在一起。",
+     "element": "arcane"
+    },
+    {
+     "name": "诡秘之境·神国",
+     "kind": "terrain",
+     "desc": "真正的、完整的神国。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_giant",
+   "seq": 9,
+   "abilities": [
+    {
+     "name": "超凡战士",
+     "kind": "passive",
+     "desc": "超越常人的力量与敏捷，各种武器防具精通，各种格斗术掌握。"
+    },
+    {
+     "name": "格斗连击",
+     "kind": "damage",
+     "desc": "序列9层次：把掌握的格斗术倾泻在一次连击里。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_giant",
+   "seq": 8,
+   "abilities": [
+    {
+     "name": "格斗专家",
+     "kind": "damage",
+     "desc": "格斗方面的专家，能凭身体减弱某些超自然力量的影响。"
+    },
+    {
+     "name": "角斗士",
+     "kind": "passive",
+     "desc": "古称角斗士：身体素质与战斗本能全面提升。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_giant",
+   "seq": 7,
+   "abilities": [
+    {
+     "name": "武器大师",
+     "kind": "buff",
+     "desc": "任何武器到手都能以大师级水准使用，包括封印物，并降低负面影响。"
+    },
+    {
+     "name": "钢铁体魄",
+     "kind": "passive",
+     "desc": "超强的力量、体质与敏捷。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_giant",
+   "seq": 6,
+   "abilities": [
+    {
+     "name": "黎明铠甲",
+     "kind": "shield",
+     "desc": "凝聚于体表的精炼全身盔甲，被破坏后需要时间恢复。"
+    },
+    {
+     "name": "晨曦之剑",
+     "kind": "damage",
+     "desc": "凝聚双手巨剑，每一击都有净化效果。",
+     "element": "holy"
+    },
+    {
+     "name": "光之风暴",
+     "kind": "damage",
+     "desc": "席卷周围，可摧毁人体、消灭怨魂、创伤恶灵。",
+     "element": "holy"
+    },
+    {
+     "name": "晨曦",
+     "kind": "terrain",
+     "desc": "让周围布满明净圣洁的晨曦，可破除幻觉、驱散怨魂幽影。",
+     "element": "holy"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_giant",
+   "seq": 5,
+   "abilities": [
+    {
+     "name": "守护",
+     "kind": "shield",
+     "desc": "转入守护状态后高序列以下很少有人能打破防御，能硬扛蒸汽步枪子弹。"
+    },
+    {
+     "name": "对怪物特攻",
+     "kind": "damage",
+     "desc": "凭借非凡能力对任何类型的怪物都能造成伤害，且不被幻觉迷惑。"
+    },
+    {
+     "name": "晨曦之剑·守护者",
+     "kind": "damage",
+     "desc": "序列5层次的晨曦之剑。",
+     "element": "holy"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_giant",
+   "seq": 4,
+   "abilities": [
+    {
+     "name": "猎魔之墙",
+     "kind": "shield",
+     "desc": "在周围制造无形而坚固的防御之墙，与大地相连时难以撼动。"
+    },
+    {
+     "name": "猎魔之眼",
+     "kind": "divination",
+     "desc": "辨识目标性质、弱点、状态以及是否被污染或附身。"
+    },
+    {
+     "name": "魔药调配",
+     "kind": "craft",
+     "desc": "在冥想模式下用怪物与草药部位调配药剂、圣膏、精油与特殊印记。"
+    },
+    {
+     "name": "掩盖意图",
+     "kind": "stealth",
+     "desc": "掩盖自身行动与意图，干扰占卜和预言，是恶魔的克星。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_giant",
+   "seq": 3,
+   "abilities": [
+    {
+     "name": "水银化",
+     "kind": "transform",
+     "desc": "整个人融化成水银液体飞快移动躲避攻击，也能淹没敌人。"
+    },
+    {
+     "name": "晨曦之剑·银骑士",
+     "kind": "damage",
+     "desc": "序列3层次：可作常规武器，一击撕裂小丘。",
+     "element": "holy"
+    },
+    {
+     "name": "银白细剑",
+     "kind": "damage",
+     "desc": "拥有传送闪现能力，可绕过屏障从目标体内爆发。"
+    },
+    {
+     "name": "借光隐藏",
+     "kind": "stealth",
+     "desc": "借光躲藏，隐藏身影。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_giant",
+   "seq": 2,
+   "abilities": [
+    {
+     "name": "荣耀者",
+     "kind": "buff",
+     "desc": "天使位格：荣耀化作实质的银色全身盔甲与守护之力。"
+    },
+    {
+     "name": "晨曦之剑·荣耀",
+     "kind": "damage",
+     "desc": "序列2层次的晨曦之剑。",
+     "element": "holy"
+    }
+   ],
+   "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全"
+  },
+  {
+   "pathway": "pathway_giant",
+   "seq": 1,
+   "abilities": [
+    {
+     "name": "神明之手",
+     "kind": "damage",
+     "desc": "巨人的神性之手，一击可崩碎山丘。"
+    },
+    {
+     "name": "黄昏之力",
+     "kind": "debuff",
+     "desc": "让物质与意志开始衰败。"
+    }
+   ],
+   "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全"
+  },
+  {
+   "pathway": "pathway_giant",
+   "seq": 0,
+   "abilities": [
+    {
+     "name": "黄昏巨人权柄",
+     "kind": "terrain",
+     "desc": "能让物质与意志衰败、崩溃、消亡。"
+    },
+    {
+     "name": "衰败",
+     "kind": "damage",
+     "desc": "序列0层次：让一片区域的一切衰败消亡。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_hanged",
+   "seq": 9,
+   "abilities": [
+    {
+     "name": "灵感",
+     "kind": "divination",
+     "desc": "灵感高，能察觉某些神秘恐怖的存在。"
+    },
+    {
+     "name": "祭祀知识",
+     "kind": "ritual",
+     "desc": "掌握一定的祭祀知识和少量仪式魔法。"
+    },
+    {
+     "name": "认知扭曲",
+     "kind": "passive",
+     "desc": "或多或少的认知观点扭曲，且容易失控。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_hanged",
+   "seq": 8,
+   "abilities": [
+    {
+     "name": "倾听耳语",
+     "kind": "divination",
+     "desc": "能直接听到对应隐秘存在的耳语，获得强大而扭曲的能力。"
+    },
+    {
+     "name": "隐藏的疯子",
+     "kind": "passive",
+     "desc": "所有倾听者都是疯子，哪怕平时表现正常。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_hanged",
+   "seq": 7,
+   "abilities": [
+    {
+     "name": "藏入阴影",
+     "kind": "stealth",
+     "desc": "可以躲藏在阴影中，运用阴影力量。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_hanged",
+   "seq": 6,
+   "abilities": [
+    {
+     "name": "血肉魔法",
+     "kind": "transform",
+     "desc": "血肉魔法专家：能诡异地躲到其他人体内规避侦查。"
+    },
+    {
+     "name": "血肉炸弹",
+     "kind": "damage",
+     "desc": "自身膨胀炸开，血肉化作风暴席卷周围。",
+     "element": "blood"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_hanged",
+   "seq": 5,
+   "abilities": [
+    {
+     "name": "放牧",
+     "kind": "summon",
+     "desc": "吞噬别人的灵魂并驱使，最多放牧七个，可选取三种能力使用。"
+    },
+    {
+     "name": "切换灵魂",
+     "kind": "utility",
+     "desc": "一次只能驱使一个灵魂，可瞬间改变被驱使的灵魂。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_hanged",
+   "seq": 4,
+   "abilities": [
+    {
+     "name": "黑骑士",
+     "kind": "buff",
+     "desc": "化身两米三四的黑暗骑士，手持幽深大剑。"
+    },
+    {
+     "name": "灵肉之刃",
+     "kind": "damage",
+     "desc": "核心能力：腐蚀血肉、泯灭灵魂、斩破屏障，令有堕落意念者防御失效。"
+    },
+    {
+     "name": "堕落之影",
+     "kind": "summon",
+     "desc": "把内心堕落意念与影子结合成独立生物，崩解成幽黑腐蚀敌人。"
+    },
+    {
+     "name": "统御阴影",
+     "kind": "control",
+     "desc": "控制敌人的影子纠缠敌人。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_hanged",
+   "seq": 3,
+   "abilities": [
+    {
+     "name": "三首",
+     "kind": "clone",
+     "desc": "两侧肩头各长出一个头颅，可同时驱使三个灵魂。"
+    },
+    {
+     "name": "血肉魔法·三首",
+     "kind": "transform",
+     "desc": "每个头颅都能带走三分之一躯体并瞬间变得完整。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_hanged",
+   "seq": 2,
+   "abilities": [
+    {
+     "name": "秽语",
+     "kind": "curse",
+     "desc": "带着强烈堕落感的声音，使敌人生命难以遏制地流逝。"
+    },
+    {
+     "name": "堕落之影·长老",
+     "kind": "summon",
+     "desc": "序列2层次的堕落之影，可覆盖整片战场。"
+    }
+   ],
+   "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全"
+  },
+  {
+   "pathway": "pathway_hanged",
+   "seq": 1,
+   "abilities": [
+    {
+     "name": "堕落之海",
+     "kind": "terrain",
+     "desc": "变出漆黑粘稠、满是堕落气息的海洋，吞噬敌人的攻击。"
+    },
+    {
+     "name": "循环重启",
+     "kind": "revive",
+     "desc": "命运之循环，万物之重启。"
+    },
+    {
+     "name": "秽语·暗天使",
+     "kind": "curse",
+     "desc": "序列1层次的秽语，使半神也迅速衰亡。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_hanged",
+   "seq": 0,
+   "abilities": [
+    {
+     "name": "倒吊人权柄",
+     "kind": "terrain",
+     "desc": "执掌阴影、黑暗、堕落、污秽、异变等领域的部分权柄。"
+    },
+    {
+     "name": "黑暗中造物",
+     "kind": "summon",
+     "desc": "其神力能在黑暗中凭空制造怪物。"
+    },
+    {
+     "name": "堕落复活",
+     "kind": "revive",
+     "desc": "本身具备复活的特殊性。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_hermit",
+   "seq": 9,
+   "abilities": [
+    {
+     "name": "神秘学通识",
+     "kind": "passive",
+     "desc": "在魔法、巫术、占星术等神秘知识上有全面但初步的掌握。"
+    },
+    {
+     "name": "仪式魔法",
+     "kind": "ritual",
+     "desc": "懂得不少仪式魔法，但很容易感知到隐藏于事物背后的存在。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_hermit",
+   "seq": 8,
+   "abilities": [
+    {
+     "name": "格斗学者",
+     "kind": "damage",
+     "desc": "寻求事物背后的秘密，格斗也属于事物的一种。"
+    },
+    {
+     "name": "事物之秘",
+     "kind": "divination",
+     "desc": "从格斗等事物中窥见其背后的秘密。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_hermit",
+   "seq": 7,
+   "abilities": [
+    {
+     "name": "巫师",
+     "kind": "damage",
+     "desc": "序列7层次：把神秘学知识化为可实战的巫术。"
+    },
+    {
+     "name": "元素巫术",
+     "kind": "damage",
+     "desc": "序列7层次：可使用冰、火、电等元素巫术。",
+     "element": "arcane"
+    }
+   ],
+   "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全"
+  },
+  {
+   "pathway": "pathway_hermit",
+   "seq": 6,
+   "abilities": [
+    {
+     "name": "制作卷轴",
+     "kind": "craft",
+     "desc": "制作卷轴，念出咒文后卷轴燃烧并释放其中能力。"
+    },
+    {
+     "name": "冰冻",
+     "kind": "control",
+     "desc": "流光落下，把目标冻结于冰棱之中。"
+    },
+    {
+     "name": "麻痹",
+     "kind": "control",
+     "desc": "激射出浅绿色的光华，麻痹目标。"
+    }
+   ]
+  },
+  {
+   "pathway": "pathway_hermit",
+   "seq": 5,
+   "abilities": [
+    {
+     "name": "星光溶解",
+     "kind": "damage",
+     "element": "arcane",
+     "desc": "星沙化作恢宏光之巨柱笼罩区域，使目标被星光溶解、崩溃消散。"
+    },
+    {
+     "name": "星光囚笼",
+     "kind": "control",
+     "desc": "星芒凝缩成巨大的透明琥珀，把目标包裹并限制在原位。"
+    },
+    {
+     "name": "窥秘之眼",
+     "kind": "divination",
+     "desc": "几十米范围内的一切无遮蔽地呈现于视界，并看见帷幕后的注视。"
+    },
+    {
+     "name": "借星光飞跃",
+     "kind": "movement",
+     "desc": "让船只借星光飞跃，或以星辉构筑长桥。"
+    }
+   ]
+  },
+  {
+   "pathway": "pathway_hermit",
+   "seq": 4,
+   "abilities": [
+    {
+     "name": "窥秘之眼·放置",
+     "kind": "divination",
+     "desc": "可自由开关并放置他人身上，它看见的就等于使用者看见的。"
+    },
+    {
+     "name": "短暂的幸运",
+     "kind": "luck",
+     "desc": "解析命运之蛇血液所得，能在短时间内提升幸运概率。"
+    },
+    {
+     "name": "神秘再现",
+     "kind": "ritual",
+     "desc": "从掌握的神秘学知识里汲取力量创造魔法，知识越少人知道越强大。"
+    },
+    {
+     "name": "卖火柴的小女孩",
+     "kind": "mind",
+     "desc": "凝聚出燃着的火柴，让敌人陷入幻觉。"
+    },
+    {
+     "name": "灰姑娘",
+     "kind": "transform",
+     "desc": "改变自身的容貌、形象和气质。"
+    },
+    {
+     "name": "背叛之宴",
+     "kind": "curse",
+     "desc": "短暂唤醒或赋予目标手中物品灵智，让它们做出背叛。"
+    },
+    {
+     "name": "神奇的号角",
+     "kind": "damage",
+     "desc": "吹响深色古号角，音波叠加之下粉碎敌人和空间。"
+    },
+    {
+     "name": "丑小鸭",
+     "kind": "buff",
+     "desc": "背部凝出虚幻白羽，展露不完整神话生物形态，每天一次十秒。"
+    },
+    {
+     "name": "朗基努斯之枪",
+     "kind": "damage",
+     "element": "blood",
+     "desc": "凝聚燃着血色暗红火焰的古老长枪，攻击力极强。"
+    },
+    {
+     "name": "皇帝的新衣",
+     "kind": "stealth",
+     "desc": "变成根本不存在的东西而不会遭受创伤。"
+    },
+    {
+     "name": "白雪公主",
+     "kind": "divination",
+     "desc": "凝聚虚幻古镜，接近预言术，提升预言成功率与准确性。"
+    },
+    {
+     "name": "睡美人",
+     "kind": "control",
+     "desc": "使敌人极度疲惫并想要睡着。"
+    },
+    {
+     "name": "桃花的源头",
+     "kind": "terrain",
+     "desc": "创造一片与外界隔绝、很难连通的结界。"
+    },
+    {
+     "name": "岁月的棋局",
+     "kind": "debuff",
+     "desc": "让目标的行动变得缓慢，如同进入时间流速不同的区域。"
+    },
+    {
+     "name": "阿里阿德涅之线",
+     "kind": "utility",
+     "desc": "制造一个可以指引方向的毛线团。"
+    },
+    {
+     "name": "杰克与豌豆",
+     "kind": "summon",
+     "desc": "制造一根巨大的豌豆藤。"
+    },
+    {
+     "name": "哈迪斯的隐身帽",
+     "kind": "stealth",
+     "desc": "凝出一顶能让人隐身的帽子。"
+    }
+   ]
+  },
+  {
+   "pathway": "pathway_hermit",
+   "seq": 3,
+   "abilities": [
+    {
+     "name": "预言",
+     "kind": "divination",
+     "desc": "预言：窥探命运的秘密。"
+    },
+    {
+     "name": "星之预言",
+     "kind": "divination",
+     "desc": "序列3层次：以星象与灵界信息推演未来。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_hermit",
+   "seq": 2,
+   "abilities": [
+    {
+     "name": "贤者",
+     "kind": "transform",
+     "desc": "将身体虚化，分解成庞杂的知识，变成纯粹的信息流生物。"
+    },
+    {
+     "name": "信息洪流",
+     "kind": "damage",
+     "desc": "以庞杂的信息洪流冲刷敌人。",
+     "element": "arcane"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_hermit",
+   "seq": 1,
+   "abilities": [
+    {
+     "name": "知识赋能",
+     "kind": "buff",
+     "desc": "能将实质的力量赋予抽象的知识。"
+    },
+    {
+     "name": "知识灌注",
+     "kind": "mind",
+     "desc": "在眼眸内凝聚符号，把大量无用知识灌入目标脑海撑爆其脑袋。"
+    },
+    {
+     "name": "伪造信息",
+     "kind": "mind",
+     "desc": "伪造正常的信息，沿着灵体之线传播。"
+    },
+    {
+     "name": "信息光球",
+     "kind": "damage",
+     "desc": "把周围的信息吸聚到掌心，凝成一团虚幻的光球。",
+     "element": "arcane"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_hermit",
+   "seq": 0,
+   "abilities": [
+    {
+     "name": "信息洪流·隐者",
+     "kind": "damage",
+     "desc": "化身成由庞杂信息组成的虚幻洪流，淹没一切。",
+     "element": "arcane"
+    },
+    {
+     "name": "全知之秘",
+     "kind": "divination",
+     "desc": "洞悉一切知识与秘密。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_justiciar",
+   "seq": 9,
+   "abilities": [
+    {
+     "name": "仲裁人",
+     "kind": "buff",
+     "desc": "拥有让人信服的魅力和足够的权威。"
+    },
+    {
+     "name": "出色格斗",
+     "kind": "passive",
+     "desc": "应对意外的出色格斗能力。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_justiciar",
+   "seq": 8,
+   "abilities": [
+    {
+     "name": "过目不忘",
+     "kind": "divination",
+     "desc": "见过真人、照片或素描就能牢牢记住目标样子，并获得超凡感应。"
+    },
+    {
+     "name": "辖区",
+     "kind": "passive",
+     "desc": "与辖区联系在一起，越熟悉的地方越能发挥。"
+    },
+    {
+     "name": "监控直觉",
+     "kind": "divination",
+     "desc": "在监控和被监控方面有着敏锐直觉，能侦察邪恶、混乱与疯狂。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_justiciar",
+   "seq": 7,
+   "abilities": [
+    {
+     "name": "精神刺穿",
+     "kind": "damage",
+     "desc": "直接攻击精神体，凝聚精神穿刺目标灵体。"
+    },
+    {
+     "name": "痛苦之鞭",
+     "kind": "dot",
+     "desc": "让目标精神内似有带刺鞭子不断抽打灵魂，又痛又麻。"
+    },
+    {
+     "name": "爆破专家",
+     "kind": "passive",
+     "desc": "精通各种武器使用，成为爆破专家，体质提升。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_justiciar",
+   "seq": 6,
+   "abilities": [
+    {
+     "name": "禁止",
+     "kind": "control",
+     "desc": "用古赫密斯语制定禁止某种行为或非凡能力的规则，强迫范围内所有人遵守。"
+    },
+    {
+     "name": "囚禁",
+     "kind": "control",
+     "desc": "制造层层透明墙壁与粘稠液体，把目标凝固在原地。"
+    },
+    {
+     "name": "鞭打",
+     "kind": "damage",
+     "desc": "使目标似被无形软鞭抽中，皮肉绽开。"
+    },
+    {
+     "name": "流放·法官",
+     "kind": "control",
+     "desc": "制造无形磅礴力量，连灵体也能吹飞。"
+    },
+    {
+     "name": "死亡",
+     "kind": "damage",
+     "desc": "宣判目标死亡，拳头以无法抵抗的姿态命中头部。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_justiciar",
+   "seq": 5,
+   "abilities": [
+    {
+     "name": "惩戒",
+     "kind": "buff",
+     "desc": "制定惩戒目标后体表浮现晨曦般光华，增强对惩戒对象的攻击威力。"
+    },
+    {
+     "name": "必定命中",
+     "kind": "passive",
+     "desc": "对违背规则者的攻击受未知力量加强，且必定命中。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_justiciar",
+   "seq": 4,
+   "abilities": [
+    {
+     "name": "剥夺",
+     "kind": "dispel",
+     "desc": "剥夺目标的某种非凡能力。"
+    },
+    {
+     "name": "禁锢",
+     "kind": "control",
+     "desc": "左手虚握，能禁锢目标。"
+    },
+    {
+     "name": "震慑",
+     "kind": "control",
+     "desc": "将目标震慑在原地。"
+    },
+    {
+     "name": "流放",
+     "kind": "teleport",
+     "desc": "将目标丢入虚空，不知扔向了哪里。"
+    },
+    {
+     "name": "处决",
+     "kind": "damage",
+     "params": {
+      "eye_kill": true
+     },
+     "desc": "右手握成拳头猛地下挥，能杀死目标。"
+    },
+    {
+     "name": "律令·现实增强",
+     "kind": "terrain",
+     "desc": "神秘减弱、现实增强：极大削弱区域内所有非凡与神秘。"
+    }
+   ]
+  },
+  {
+   "pathway": "pathway_justiciar",
+   "seq": 3,
+   "abilities": [
+    {
+     "name": "剥夺·猎手",
+     "kind": "dispel",
+     "desc": "序列3层次：能够剥夺的非凡能力数量极大提升。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_justiciar",
+   "seq": 2,
+   "abilities": [
+    {
+     "name": "平衡者",
+     "kind": "divination",
+     "desc": "能感应周围区域的不平衡，发现处在隐秘状态的目标。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_justiciar",
+   "seq": 1,
+   "abilities": [
+    {
+     "name": "秩序之手",
+     "kind": "terrain",
+     "desc": "中止混乱奇异，把战斗的己方分割在不同战场。"
+    },
+    {
+     "name": "感应秩序",
+     "kind": "divination",
+     "desc": "本身处于独立位置，控制着影响，能感应秩序的变化。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_justiciar",
+   "seq": 0,
+   "abilities": [
+    {
+     "name": "修改规则",
+     "kind": "terrain",
+     "desc": "能在一定程度上修改世界底层的规则。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_moon",
+   "seq": 9,
+   "abilities": [
+    {
+     "name": "调配药剂",
+     "kind": "craft",
+     "desc": "擅长调配药剂，给人治病。"
+    },
+    {
+     "name": "驯化植物",
+     "kind": "craft",
+     "desc": "驯化并使用植物和失去生命的动物某部分。"
+    },
+    {
+     "name": "毒素抗性",
+     "kind": "passive",
+     "desc": "对毒素的抗性比较强。"
+    },
+    {
+     "name": "健康灵视",
+     "kind": "divination",
+     "desc": "偏健康领域的灵视，对终末期绝症只能缓解症状。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_moon",
+   "seq": 8,
+   "abilities": [
+    {
+     "name": "驯化动物",
+     "kind": "control",
+     "desc": "驯化并使用活着的动物，包括超凡生物。"
+    },
+    {
+     "name": "魔药辅助",
+     "kind": "craft",
+     "desc": "能辅助动物承受魔药成为超凡生物。"
+    },
+    {
+     "name": "动物感官",
+     "kind": "divination",
+     "desc": "读懂野兽的想法，沟通驱使并分享它们的感官。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_moon",
+   "seq": 7,
+   "abilities": [
+    {
+     "name": "血族体质",
+     "kind": "passive",
+     "desc": "生命提升可活三百岁，速度与敏捷超强，拥有超强自愈。"
+    },
+    {
+     "name": "深渊枷锁",
+     "kind": "control",
+     "desc": "让黑暗或阴影凝成虚幻枷锁，限制或控制敌人。",
+     "element": "shadow"
+    },
+    {
+     "name": "黑暗之翼",
+     "kind": "movement",
+     "desc": "背后形成虚幻蝙蝠翅膀，获得速度提升与短暂飞行。"
+    },
+    {
+     "name": "吸血蝙蝠群",
+     "kind": "damage",
+     "desc": "化为一群虚幻吸血蝙蝠攻击敌人。",
+     "element": "blood"
+    },
+    {
+     "name": "腐蚀之爪",
+     "kind": "damage",
+     "desc": "指甲长出带符号的额外一截，锐利可划破钢铁并自带腐蚀。",
+     "element": "poison"
+    },
+    {
+     "name": "血仆转化",
+     "kind": "summon",
+     "desc": "把人转化为无法违背命令的血仆。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_moon",
+   "seq": 6,
+   "abilities": [
+    {
+     "name": "魔药调配",
+     "kind": "craft",
+     "desc": "能分辨灵性材料，调配带超凡效果的各种药剂和香水。"
+    },
+    {
+     "name": "隐身药剂",
+     "kind": "stealth",
+     "desc": "预先服食隐身药剂、无味香水等难以应付。"
+    },
+    {
+     "name": "火龙吐息",
+     "kind": "damage",
+     "desc": "以药剂形式喷吐火焰。",
+     "element": "fire"
+    },
+    {
+     "name": "血族男爵",
+     "kind": "passive",
+     "desc": "寿命、速度、敏捷和力量都有一定提升。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_moon",
+   "seq": 5,
+   "abilities": [
+    {
+     "name": "满月",
+     "kind": "terrain",
+     "desc": "让一定范围内的区域处于满月状态，灵性滋生、灵感增强。"
+    },
+    {
+     "name": "闪现",
+     "kind": "teleport",
+     "desc": "在月光照耀的一定范围内获得瞬移闪现能力。"
+    },
+    {
+     "name": "月光化",
+     "kind": "transform",
+     "desc": "身体虚化染上淡红，化为朦胧月光躲避攻击。",
+     "element": "moon"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_moon",
+   "seq": 4,
+   "abilities": [
+    {
+     "name": "巫王",
+     "kind": "buff",
+     "desc": "掌控黑暗、月亮与诡异领域，寿命可达一千岁。"
+    },
+    {
+     "name": "月亮纸人",
+     "kind": "clone",
+     "desc": "以绯红月光凝聚的纸人充当替身。"
+    },
+    {
+     "name": "黑暗凝视",
+     "kind": "curse",
+     "desc": "目标映入眼球后，握住眼球等于遮挡目标，捏碎等于重创。"
+    },
+    {
+     "name": "吸血蝙蝠化",
+     "kind": "transform",
+     "desc": "分解成介于真实与虚幻之间的蝙蝠群，杀光才能重组。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_moon",
+   "seq": 3,
+   "abilities": [
+    {
+     "name": "召唤大师",
+     "kind": "summon",
+     "desc": "借助月亮对灵界的影响，从灵界深处召唤强大生物帮助自己。"
+    },
+    {
+     "name": "召唤之门",
+     "kind": "terrain",
+     "desc": "拉伸出一扇虚幻的门，让灵界生物来到现实并签订协议。"
+    },
+    {
+     "name": "月亮黑暗法术",
+     "kind": "damage",
+     "desc": "序列3层次：精通月亮与黑暗领域的各种法术。",
+     "element": "moon"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_moon",
+   "seq": 2,
+   "abilities": [
+    {
+     "name": "创生",
+     "kind": "heal",
+     "desc": "掌握创造之力，让周围生命感受到万物滋长、新生降临的喜悦。"
+    },
+    {
+     "name": "创造之力",
+     "kind": "summon",
+     "desc": "序列2层次：凭空创造生命与造物。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_moon",
+   "seq": 1,
+   "abilities": [
+    {
+     "name": "美神",
+     "kind": "buff",
+     "desc": "序列1层次：执掌美与魅惑的权柄，容貌即是最强武器。"
+    },
+    {
+     "name": "魅惑领域",
+     "kind": "mind",
+     "desc": "序列1层次：范围内一切生灵皆为其倾倒。"
+    }
+   ],
+   "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全"
+  },
+  {
+   "pathway": "pathway_moon",
+   "seq": 0,
+   "abilities": [
+    {
+     "name": "月亮权柄",
+     "kind": "terrain",
+     "desc": "执掌月亮、黑暗与生命创造的权柄。"
+    },
+    {
+     "name": "红月降临",
+     "kind": "damage",
+     "desc": "序列0层次：让绯红之月降临，笼罩大地。",
+     "element": "moon"
+    }
+   ],
+   "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全"
+  },
+  {
+   "pathway": "pathway_mother",
+   "seq": 9,
+   "abilities": [
+    {
+     "name": "分辨种子",
+     "kind": "utility",
+     "desc": "能分辨不同种子。"
+    },
+    {
+     "name": "力量",
+     "kind": "passive",
+     "desc": "拥有很高的力量。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_mother",
+   "seq": 8,
+   "abilities": [
+    {
+     "name": "分辨天时",
+     "kind": "divination",
+     "desc": "预测天气。"
+    },
+    {
+     "name": "治疗恶疾",
+     "kind": "heal",
+     "desc": "治疗恶疾。"
+    },
+    {
+     "name": "缝合灵魂",
+     "kind": "heal",
+     "desc": "缝合灵魂的损伤。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_mother",
+   "seq": 7,
+   "abilities": [
+    {
+     "name": "催化生长",
+     "kind": "buff",
+     "desc": "能催化生物的生长与繁衍。"
+    },
+    {
+     "name": "变异植物",
+     "kind": "damage",
+     "desc": "通过疯狂滋长的变异植物刺破大地对付敌人。",
+     "element": "nature"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_mother",
+   "seq": 6,
+   "abilities": [
+    {
+     "name": "生物杂交",
+     "kind": "craft",
+     "desc": "能杂交各种生物，产生奇奇怪怪的产物。"
+    },
+    {
+     "name": "生物特性",
+     "kind": "passive",
+     "desc": "对生物的特性都有深刻的了解。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_mother",
+   "seq": 5,
+   "abilities": [
+    {
+     "name": "地底潜行",
+     "kind": "movement",
+     "desc": "脚下大地软化成沼泽，身体飞快沉入地底。"
+    },
+    {
+     "name": "化身巨熊",
+     "kind": "transform",
+     "desc": "能化身为巨熊，汲取泥土里的养分和空气。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_mother",
+   "seq": 4,
+   "abilities": [
+    {
+     "name": "驱使生物",
+     "kind": "control",
+     "desc": "能驱使智慧不高的超凡生物，短时间内降低它们的疯狂程度。"
+    },
+    {
+     "name": "生命炼成",
+     "kind": "craft",
+     "desc": "以残缺的灵和材料完成极致的生命炼成，创造长久存在的人类与魔像。"
+    },
+    {
+     "name": "魔像",
+     "kind": "summon",
+     "desc": "制造石魔像、土魔像与钢铁魔像用于战斗。"
+    },
+    {
+     "name": "疯狂异变",
+     "kind": "curse",
+     "desc": "让被攻击者的疯狂与失控倾向增加，身体有概率异变。"
+    },
+    {
+     "name": "治愈之触",
+     "kind": "heal",
+     "desc": "触碰的生灵无论伤势多重都能痊愈，已失控的除外。"
+    },
+    {
+     "name": "生命领域",
+     "kind": "terrain",
+     "desc": "让周围充满生命力，植物与动物蓬勃生长。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_mother",
+   "seq": 3,
+   "abilities": [
+    {
+     "name": "抬棺人",
+     "kind": "summon",
+     "desc": "序列3层次：与死亡相邻，抬棺送葬，执掌生与死的界限。"
+    },
+    {
+     "name": "生命炼成·抬棺",
+     "kind": "craft",
+     "desc": "序列3层次：创造更完美持久的生命造物。"
+    }
+   ],
+   "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全"
+  },
+  {
+   "pathway": "pathway_mother",
+   "seq": 2,
+   "abilities": [
+    {
+     "name": "荒芜主母",
+     "kind": "terrain",
+     "desc": "序列2层次：让大地荒芜、生命凋零的领域。"
+    },
+    {
+     "name": "生命凋零",
+     "kind": "dot",
+     "desc": "序列2层次：抽干范围内的生命。",
+     "element": "nature"
+    }
+   ],
+   "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全"
+  },
+  {
+   "pathway": "pathway_mother",
+   "seq": 1,
+   "abilities": [
+    {
+     "name": "自然行者",
+     "kind": "transform",
+     "desc": "序列1层次：与自然合一，行走于万物之中。"
+    },
+    {
+     "name": "自然屏障",
+     "kind": "shield",
+     "desc": "序列1层次：植物疯长形成屏障。"
+    }
+   ],
+   "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全"
+  },
+  {
+   "pathway": "pathway_mother",
+   "seq": 0,
+   "abilities": [
+    {
+     "name": "自然屏障·母亲",
+     "kind": "shield",
+     "desc": "能令植物疯长，形成能够隔绝真神攻击的自然屏障。"
+    },
+    {
+     "name": "回归母亲",
+     "kind": "damage",
+     "desc": "能将敌人变成植物同时凋零，回归母亲的怀抱。",
+     "element": "nature"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_paragon",
+   "seq": 9,
+   "abilities": [
+    {
+     "name": "唤醒记忆",
+     "kind": "utility",
+     "desc": "核心能力：能记起自己看过的所有知识。"
+    },
+    {
+     "name": "博学",
+     "kind": "passive",
+     "desc": "记忆、学习和实践能力非凡化，似乎什么都懂。"
+    },
+    {
+     "name": "炼金精通",
+     "kind": "craft",
+     "desc": "对王水、硝酸甘油和复杂齿轮装置等更加精通。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_paragon",
+   "seq": 8,
+   "abilities": [
+    {
+     "name": "历史知识",
+     "kind": "passive",
+     "desc": "拥有足够的历史知识、野外生存知识与遗迹禁忌知识。"
+    },
+    {
+     "name": "强健体魄",
+     "kind": "passive",
+     "desc": "有足够强壮的体魄和能力面对遗迹中的一切。"
+    },
+    {
+     "name": "仪式魔法",
+     "kind": "ritual",
+     "desc": "仅勉强能应用一些仪式魔法。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_paragon",
+   "seq": 7,
+   "abilities": [
+    {
+     "name": "鉴定",
+     "kind": "divination",
+     "desc": "可以快速鉴定神奇物品，直觉把握其能力与问题。"
+    },
+    {
+     "name": "规避危险",
+     "kind": "passive",
+     "desc": "能尽量规避危险地使用超凡物品。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_paragon",
+   "seq": 6,
+   "abilities": [
+    {
+     "name": "机械奇物",
+     "kind": "craft",
+     "desc": "古称工匠：可以制造机械奇物和不算强的非凡物品。"
+    },
+    {
+     "name": "制造大师",
+     "kind": "passive",
+     "desc": "经其手成形的超凡物品负面影响低、效果更好。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_paragon",
+   "seq": 5,
+   "abilities": [
+    {
+     "name": "星术",
+     "kind": "damage",
+     "desc": "古称星术师：拥有实战型的非凡能力。",
+     "element": "arcane"
+    },
+    {
+     "name": "星辉投射",
+     "kind": "damage",
+     "desc": "序列5层次：引动星辉远程攻击敌人。",
+     "element": "arcane"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_paragon",
+   "seq": 4,
+   "abilities": [
+    {
+     "name": "注入灵魂",
+     "kind": "craft",
+     "desc": "能为自己制造的物品注入灵魂，给予一定的生命。"
+    },
+    {
+     "name": "生命炼成",
+     "kind": "craft",
+     "desc": "生命炼成：让造物拥有一定灵性，次于母亲的古代炼金师。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_paragon",
+   "seq": 3,
+   "abilities": [
+    {
+     "name": "奥秘学者",
+     "kind": "divination",
+     "desc": "序列3层次：掌握大量深奥知识，能看穿造物与机械的奥秘。"
+    },
+    {
+     "name": "机械军团",
+     "kind": "summon",
+     "desc": "序列3层次：制造并统御成规模的机械造物。"
+    }
+   ],
+   "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全"
+  },
+  {
+   "pathway": "pathway_paragon",
+   "seq": 2,
+   "abilities": [
+    {
+     "name": "改变物理规律",
+     "kind": "terrain",
+     "desc": "古称大师：能对物理规律进行一定程度的改变。"
+    },
+    {
+     "name": "知识导师",
+     "kind": "buff",
+     "desc": "把知识直接赋予造物或生灵，使其瞬间掌握技艺。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_paragon",
+   "seq": 1,
+   "abilities": [
+    {
+     "name": "文明启蒙",
+     "kind": "buff",
+     "desc": "序列1层次：启蒙文明，让凡人也能掌握非凡知识。"
+    },
+    {
+     "name": "机械神国",
+     "kind": "summon",
+     "desc": "序列1层次：造物成军，机械化作神国。"
+    }
+   ],
+   "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全"
+  },
+  {
+   "pathway": "pathway_paragon",
+   "seq": 0,
+   "abilities": [
+    {
+     "name": "完美造物",
+     "kind": "craft",
+     "desc": "序列0层次：缔造完美的造物，近乎赋予真正的生命。"
+    },
+    {
+     "name": "文明之光",
+     "kind": "terrain",
+     "desc": "蒸汽与机械的文明之光笼罩大地，一切造物听其号令。"
+    }
+   ],
+   "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全"
+  },
+  {
+   "pathway": "pathway_priest",
+   "seq": 9,
+   "abilities": [
+    {
+     "name": "追踪",
+     "kind": "divination",
+     "desc": "优秀的追踪者，能发现猎物的痕迹。"
+    },
+    {
+     "name": "陷阱专家",
+     "kind": "craft",
+     "desc": "杰出的陷阱专家，擅长布置猎杀陷阱。"
+    },
+    {
+     "name": "猎杀者",
+     "kind": "damage",
+     "desc": "出色的猎杀者，身体素质明显增强，格斗相关提高更多。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_priest",
+   "seq": 8,
+   "abilities": [
+    {
+     "name": "挑衅",
+     "kind": "mind",
+     "desc": "用不经意的话语和动作激怒对方，使其失去理智。"
+    },
+    {
+     "name": "憎恶散发",
+     "kind": "curse",
+     "desc": "主动散发让野兽、怪物与失控者憎恶的感觉。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_priest",
+   "seq": 7,
+   "abilities": [
+    {
+     "name": "赤红火球",
+     "kind": "damage",
+     "desc": "掌心凝聚赤红凝缩的火球并投掷爆炸。",
+     "element": "fire"
+    },
+    {
+     "name": "火焰化身",
+     "kind": "movement",
+     "desc": "体表覆盖炽白火焰，化身为火焰射击敌人。",
+     "element": "fire"
+    },
+    {
+     "name": "火焰长枪",
+     "kind": "damage",
+     "desc": "凝聚炽白火焰长枪投掷。",
+     "element": "fire"
+    },
+    {
+     "name": "火焰长鞭",
+     "kind": "damage",
+     "desc": "抖出一条火焰长鞭。",
+     "element": "fire"
+    },
+    {
+     "name": "火鸦",
+     "kind": "damage",
+     "desc": "凝聚成一只只火鸦。",
+     "element": "fire"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_priest",
+   "seq": 6,
+   "abilities": [
+    {
+     "name": "智商提升",
+     "kind": "passive",
+     "desc": "能提升智商，在细节问题上极具洞察力。"
+    },
+    {
+     "name": "阴谋策划",
+     "kind": "mind",
+     "desc": "编造理由说服他人的能力增强，擅长策划阴谋。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_priest",
+   "seq": 5,
+   "abilities": [
+    {
+     "name": "弱点攻击",
+     "kind": "damage",
+     "desc": "从神秘学角度发现目标弱点，造成超越正常的可怕伤害。"
+    },
+    {
+     "name": "致命攻击",
+     "kind": "damage",
+     "desc": "命中真正弱点时可一击致命，擅长防御者三击内解决。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_priest",
+   "seq": 4,
+   "abilities": [
+    {
+     "name": "钢铁化",
+     "kind": "buff",
+     "desc": "自身钢铁化，拥有堪比钢铁的勇气，可操纵多种火焰。"
+    },
+    {
+     "name": "军阵联系",
+     "kind": "buff",
+     "desc": "与军队建立潜藏联系，把整个舰队的力量集中在自己身上并分摊伤害。"
+    },
+    {
+     "name": "共享视野",
+     "kind": "divination",
+     "desc": "共享军队成员的视野。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_priest",
+   "seq": 3,
+   "abilities": [
+    {
+     "name": "心灵沟通",
+     "kind": "buff",
+     "desc": "与战友心灵相通形如一体，可集聚他们的力量。"
+    },
+    {
+     "name": "力量传递",
+     "kind": "utility",
+     "desc": "把自己的力量传递给战友。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_priest",
+   "seq": 2,
+   "abilities": [
+    {
+     "name": "天气术士",
+     "kind": "terrain",
+     "desc": "序列2层次：掌控一片区域的天气，风暴、暴雪与雷暴随行。"
+    },
+    {
+     "name": "火鸦·天气",
+     "kind": "damage",
+     "desc": "序列2层次的火焰，范围与威力大幅提升。",
+     "element": "fire"
+    }
+   ],
+   "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全"
+  },
+  {
+   "pathway": "pathway_priest",
+   "seq": 1,
+   "abilities": [
+    {
+     "name": "征服者",
+     "kind": "buff",
+     "desc": "序列1层次：征服的权柄，敌人越弱越无法反抗。"
+    },
+    {
+     "name": "致命攻击·征服",
+     "kind": "damage",
+     "desc": "序列1层次的致命攻击，可一击斩落半神。"
+    }
+   ],
+   "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全"
+  },
+  {
+   "pathway": "pathway_priest",
+   "seq": 0,
+   "abilities": [
+    {
+     "name": "红祭司",
+     "kind": "terrain",
+     "desc": "战争之红：掀起席卷大陆的战争并获得胜利。"
+    },
+    {
+     "name": "战争祭祀",
+     "kind": "buff",
+     "desc": "力量本质的祭祀者，把整支军队的牺牲化作自身伟力。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_spectator",
+   "seq": 9,
+   "abilities": [
+    {
+     "name": "旁观者",
+     "kind": "divination",
+     "desc": "出众的精神与敏锐观察力，从表情举止窥见他人真实想法。"
+    },
+    {
+     "name": "暗中引导",
+     "kind": "mind",
+     "desc": "巧妙影响、暗中引导，让事情往自己希望的方向发展。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_spectator",
+   "seq": 8,
+   "abilities": [
+    {
+     "name": "读心",
+     "kind": "divination",
+     "desc": "观察深入气场与以太体，异常准确地掌握人心。"
+    },
+    {
+     "name": "情绪颜色",
+     "kind": "divination",
+     "desc": "直接看到目标的气场与情绪颜色，读取浅层次想法。"
+    },
+    {
+     "name": "思维模拟",
+     "kind": "mind",
+     "desc": "初步模拟别人的思维。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_spectator",
+   "seq": 7,
+   "abilities": [
+    {
+     "name": "震慑",
+     "kind": "mind",
+     "desc": "让目标像面对巨龙般瞬间惊慌混乱，可单体可群体。"
+    },
+    {
+     "name": "狂乱",
+     "kind": "mind",
+     "desc": "引爆目标情绪或心理状态，造成精神伤害甚至使其失控。"
+    },
+    {
+     "name": "心理暗示",
+     "kind": "mind",
+     "desc": "通过动作、语言或媒介暗示目标，使其不知不觉遵循安排。"
+    },
+    {
+     "name": "安抚",
+     "kind": "heal",
+     "desc": "精神分析：让处于失控边缘的非凡者找回理智。"
+    },
+    {
+     "name": "读心·半催眠",
+     "kind": "divination",
+     "desc": "借烛火、纯露等媒介让目标半催眠，直接与其心智体交流。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_spectator",
+   "seq": 6,
+   "abilities": [
+    {
+     "name": "龙鳞",
+     "kind": "shield",
+     "desc": "皮肤表面制造一层鳞片，较大程度抵御和减弱伤害。"
+    },
+    {
+     "name": "心理暗示·催眠",
+     "kind": "mind",
+     "desc": "打开目标心智体之门，直接修改意识、影响潜意识。"
+    },
+    {
+     "name": "战斗催眠",
+     "kind": "control",
+     "desc": "强行催眠敌人做出反常举动，时间很短且不能令其自杀。"
+    },
+    {
+     "name": "心理学隐身",
+     "kind": "stealth",
+     "desc": "借对心智体的把握处于意识死角，达成类隐身。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_spectator",
+   "seq": 5,
+   "abilities": [
+    {
+     "name": "梦境引导",
+     "kind": "dream",
+     "desc": "以梦境变化一步步引导目标说出心底的秘密。"
+    },
+    {
+     "name": "梦境修改",
+     "kind": "mind",
+     "desc": "以梦境为切入点侵染精神体，日积月累改变目标。"
+    },
+    {
+     "name": "梦境穿梭",
+     "kind": "teleport",
+     "desc": "身体虚化藏入他人梦境，可在五百米内的梦境间跳跃。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_spectator",
+   "seq": 4,
+   "abilities": [
+    {
+     "name": "操纵",
+     "kind": "mind",
+     "desc": "核心能力：进入他人心灵岛屿，篡改潜意识并读取想法。"
+    },
+    {
+     "name": "虚拟人格",
+     "kind": "clone",
+     "desc": "虚拟出多个人格，拥有对应心智体，可对抗心灵影响并侵入目标意识。"
+    },
+    {
+     "name": "意识漫步",
+     "kind": "divination",
+     "desc": "意识与灵体于集体潜意识大海遨游。"
+    },
+    {
+     "name": "龙化",
+     "kind": "buff",
+     "desc": "使用不完整神话生物形态，力量与龙鳞防御大增，但会累积疯狂。"
+    },
+    {
+     "name": "心智剥夺",
+     "kind": "mind",
+     "desc": "质变的龙威：让范围内生物身体、心灵与精神皆难以自控。"
+    },
+    {
+     "name": "心灵风暴",
+     "kind": "mind",
+     "desc": "把念头化成心灵风暴拍打敌人意识岛屿，摧毁心灵屏障。"
+    },
+    {
+     "name": "精神瘟疫",
+     "kind": "curse",
+     "desc": "在目标心灵岛屿种下传染性疯狂的种子，并沿灵体之线传播。"
+    },
+    {
+     "name": "心灵吐息",
+     "kind": "mind",
+     "desc": "又称巨龙吐息：范围型精神刺穿，撕裂心智体与精神体。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_spectator",
+   "seq": 3,
+   "abilities": [
+    {
+     "name": "编织梦境",
+     "kind": "dream",
+     "desc": "能够编织出梦境，并将目标拉入。"
+    },
+    {
+     "name": "心灵攻击",
+     "kind": "mind",
+     "desc": "编织近乎真实的形象攻击敌人精神薄弱处，吓疯甚至吓死目标。"
+    },
+    {
+     "name": "心理学隐身·织梦",
+     "kind": "stealth",
+     "desc": "制造一个幻影掩盖本身存在。"
+    },
+    {
+     "name": "战斗催眠·织梦",
+     "kind": "mind",
+     "desc": "干扰借助灵体之线传递过来的意念，接近于意志干扰。"
+    },
+    {
+     "name": "瘟疫风暴",
+     "kind": "curse",
+     "desc": "结合心智剥夺和精神瘟疫，让被侵蚀的生物当场发疯。"
+    },
+    {
+     "name": "分离身份",
+     "kind": "clone",
+     "desc": "分离出曾经拥有过的身份变成活生生的人，死去也不会导致本体陨落。"
+    }
+   ]
+  },
+  {
+   "pathway": "pathway_spectator",
+   "seq": 2,
+   "abilities": [
+    {
+     "name": "梦境迷宫",
+     "kind": "dream",
+     "desc": "利用许多心灵拼凑起来的迷宫。"
+    },
+    {
+     "name": "洞察",
+     "kind": "divination",
+     "desc": "洞悉目标潜在的心灵漏洞，知道其最恐惧的是什么东西。"
+    }
+   ]
+  },
+  {
+   "pathway": "pathway_spectator",
+   "seq": 1,
+   "abilities": [
+    {
+     "name": "书写即现实",
+     "kind": "ritual",
+     "desc": "写下的故事会成为现实，书写者亦可能被写入自己的故事。"
+    }
+   ],
+   "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全"
+  },
+  {
+   "pathway": "pathway_spectator",
+   "seq": 0,
+   "abilities": [
+    {
+     "name": "空想具现",
+     "kind": "summon",
+     "desc": "祂所想象的物品必将具现而出。"
+    },
+    {
+     "name": "幻想国度",
+     "kind": "terrain",
+     "desc": "祂所幻想的国度必将降临于物质世界。"
+    },
+    {
+     "name": "宣称的未来",
+     "kind": "divination",
+     "desc": "祂所宣称的未来必将上演，成为现实。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_sun",
+   "seq": 9,
+   "abilities": [
+    {
+     "name": "赞美太阳",
+     "kind": "buff",
+     "desc": "用歌声带来勇气和力量，增强自己和同伴。"
+    }
+   ]
+  },
+  {
+   "pathway": "pathway_sun",
+   "seq": 8,
+   "abilities": [
+    {
+     "name": "太阳法术",
+     "kind": "damage",
+     "desc": "能施展太阳领域内的法术和仪式，非常克制死尸和鬼魂。",
+     "element": "holy"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_sun",
+   "seq": 7,
+   "abilities": [
+    {
+     "name": "召唤圣光",
+     "kind": "damage",
+     "element": "holy",
+     "params": {
+      "purify": true
+     },
+     "desc": "召唤从天而降的明净温暖光芒，净化死灵类生物并伤害其他目标。"
+    },
+    {
+     "name": "制造圣水",
+     "kind": "craft",
+     "desc": "制造少量太阳圣水，驱除邪灵、赶走寒冷、净化怨魂。"
+    },
+    {
+     "name": "光明之火",
+     "kind": "damage",
+     "element": "fire",
+     "desc": "凭空产生金色的虚幻火焰，密集时连成海洋。"
+    },
+    {
+     "name": "净化之斩",
+     "kind": "damage",
+     "element": "holy",
+     "params": {
+      "purify": true
+     },
+     "desc": "针对邪灵怨魂的有效打击，可以附加于武器上。"
+    },
+    {
+     "name": "免疫恐惧",
+     "kind": "buff",
+     "desc": "温暖的力量瞬间充满身体，自身不再感觉害怕。"
+    },
+    {
+     "name": "神圣誓约",
+     "kind": "buff",
+     "desc": "默念古赫密斯语单词，为自身或武器短暂增加力量与神圣伤害。"
+    },
+    {
+     "name": "太阳光环",
+     "kind": "aura",
+     "desc": "二十米范围内的同伴勇气提升，体内邪异力量被净化。"
+    }
+   ]
+  },
+  {
+   "pathway": "pathway_sun",
+   "seq": 6,
+   "abilities": [
+    {
+     "name": "公证",
+     "kind": "buff",
+     "desc": "对非凡知识的真实性做出公证：有效的能力短暂提升，无效的会被削弱或驱散。"
+    },
+    {
+     "name": "契约",
+     "kind": "ritual",
+     "desc": "擅于制作契约，一旦签名认可，序列5也无法违背。"
+    },
+    {
+     "name": "体质增强",
+     "kind": "passive",
+     "desc": "获得体质上的极大增强，但依旧偏辅助。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_sun",
+   "seq": 5,
+   "abilities": [
+    {
+     "name": "神圣之光",
+     "kind": "damage",
+     "element": "holy",
+     "desc": "天降恢弘纯净的炽烈光柱笼罩敌人，令其身体蒸发，并获得夜视。"
+    },
+    {
+     "name": "净化光环",
+     "kind": "aura",
+     "params": {
+      "purify": true
+     },
+     "desc": "金色光环层层扩散，温暖同伴并净化体内邪异。"
+    },
+    {
+     "name": "净化污秽",
+     "kind": "dispel",
+     "params": {
+      "purify": true
+     },
+     "desc": "净化一定范围内的死灵和污秽类生物。"
+    }
+   ]
+  },
+  {
+   "pathway": "pathway_sun",
+   "seq": 4,
+   "abilities": [
+    {
+     "name": "净化·无暗者",
+     "kind": "dispel",
+     "params": {
+      "purify": true
+     },
+     "desc": "核心能力：驱散堕落、污秽、腐蚀、黑暗、邪恶与疾病领域的力量。"
+    },
+    {
+     "name": "无暗之域",
+     "kind": "terrain",
+     "desc": "迸发纯净光芒照亮每个角落，不留一丝阴影与隐藏。"
+    },
+    {
+     "name": "无暗之枪",
+     "kind": "damage",
+     "element": "holy",
+     "desc": "凝聚纯净炽白的长枪投向敌人，膨胀成足以照亮城市的微缩太阳。"
+    },
+    {
+     "name": "纯白射线",
+     "kind": "damage",
+     "element": "holy",
+     "desc": "亮起光芒，凝聚成灼热刺眼的射线攻击。"
+    },
+    {
+     "name": "阳炎",
+     "kind": "damage",
+     "element": "fire",
+     "params": {
+      "burn_undead": true
+     },
+     "desc": "浮现缠绕神圣火焰的巨大光球，消融敌人并点燃其血肉。"
+    },
+    {
+     "name": "神圣盔甲",
+     "kind": "shield",
+     "desc": "纯净金黄光芒涌出，凝聚为光之盔甲覆盖体表。"
+    }
+   ]
+  },
+  {
+   "pathway": "pathway_sun",
+   "seq": 3,
+   "abilities": [
+    {
+     "name": "神圣之光·导师",
+     "kind": "damage",
+     "desc": "序列3层次的太阳神术，威力与范围大幅提升。",
+     "element": "holy"
+    },
+    {
+     "name": "净化光环·导师",
+     "kind": "aura",
+     "desc": "序列3层次的净化光环，可精准操纵。",
+     "element": "holy"
+    },
+    {
+     "name": "公证·导师",
+     "kind": "buff",
+     "desc": "序列3层次的公证，可同时公证复数能力。"
+    }
+   ],
+   "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全"
+  },
+  {
+   "pathway": "pathway_sun",
+   "seq": 2,
+   "abilities": [
+    {
+     "name": "无暗之域·逐光",
+     "kind": "terrain",
+     "desc": "序列2层次的无暗之域，光辉可覆盖整片战场。"
+    },
+    {
+     "name": "阳炎·逐光",
+     "kind": "damage",
+     "desc": "序列2层次的阳炎，范围与威力大幅提升。",
+     "element": "fire"
+    }
+   ],
+   "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全"
+  },
+  {
+   "pathway": "pathway_sun",
+   "seq": 1,
+   "abilities": [
+    {
+     "name": "纯白之翼",
+     "kind": "buff",
+     "desc": "天使位格：光之领域权柄，净化与神圣伤害大幅提升。"
+    },
+    {
+     "name": "神圣之光·天使",
+     "kind": "damage",
+     "desc": "序列1层次的神圣之光，可蒸发半神。",
+     "element": "holy"
+    }
+   ],
+   "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全"
+  },
+  {
+   "pathway": "pathway_sun",
+   "seq": 0,
+   "abilities": [
+    {
+     "name": "灼热光芒",
+     "kind": "aura",
+     "element": "holy",
+     "desc": "散发出可以照亮整个世界、整个星系的灼热光芒。"
+    },
+    {
+     "name": "超高温火焰",
+     "kind": "damage",
+     "element": "fire",
+     "desc": "挥洒能量，制造出超高温火焰。"
+    }
+   ]
+  },
+  {
+   "pathway": "pathway_tower",
+   "seq": 9,
+   "abilities": [
+    {
+     "name": "记忆提升",
+     "kind": "passive",
+     "desc": "记忆的提升和理解能力的增强。"
+    },
+    {
+     "name": "仪式魔法",
+     "kind": "ritual",
+     "desc": "能使用仪式魔法，大量阅读会有丰厚知识储备。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_tower",
+   "seq": 8,
+   "abilities": [
+    {
+     "name": "推理",
+     "kind": "divination",
+     "desc": "观察力提升，逻辑思维能力提升。"
+    },
+    {
+     "name": "仪式魔法专家",
+     "kind": "ritual",
+     "desc": "成为仪式魔法的专家。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_tower",
+   "seq": 7,
+   "abilities": [
+    {
+     "name": "解析还原",
+     "kind": "divination",
+     "desc": "借助非凡手段解析并还原一定区域内所发生过的事件。"
+    },
+    {
+     "name": "武器精通",
+     "kind": "buff",
+     "desc": "武器精通、格斗大师、推理大师。"
+    },
+    {
+     "name": "行动力",
+     "kind": "passive",
+     "desc": "行动力变强，附带不错的格斗和器械使用能力。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_tower",
+   "seq": 6,
+   "abilities": [
+    {
+     "name": "解析",
+     "kind": "divination",
+     "desc": "在具备前置知识时解析对手的非凡能力，辨识擅长与缺陷。"
+    },
+    {
+     "name": "模仿",
+     "kind": "copy",
+     "desc": "有几率模仿解析过的非凡能力，同序列时始终不如原版。"
+    },
+    {
+     "name": "博学",
+     "kind": "passive",
+     "desc": "知识越全面，解析与模拟的效果越好。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_tower",
+   "seq": 5,
+   "abilities": [
+    {
+     "name": "秘术",
+     "kind": "damage",
+     "desc": "掌握神奇多样、独特罕见的秘术。",
+     "element": "arcane"
+    },
+    {
+     "name": "自创秘术",
+     "kind": "craft",
+     "desc": "能自行发明创造属于自己的奇怪却有效的法术。"
+    },
+    {
+     "name": "延缓失控",
+     "kind": "heal",
+     "desc": "可以用秘术延缓非凡者自身的失控。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_tower",
+   "seq": 4,
+   "abilities": [
+    {
+     "name": "预言",
+     "kind": "divination",
+     "desc": "开始掌握命运领域较高层次的神秘学知识，获得预言能力。"
+    },
+    {
+     "name": "预言干涉",
+     "kind": "debuff",
+     "desc": "序列4层次：预言并干涉敌人的行动。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_tower",
+   "seq": 3,
+   "abilities": [
+    {
+     "name": "洞悉",
+     "kind": "divination",
+     "desc": "敌人在其面前很难有秘密可言，弱点与强项都暴露无遗。"
+    },
+    {
+     "name": "撬动杠杆",
+     "kind": "buff",
+     "desc": "掌握撬动世界撬动目标的杠杆，可用非常轻松的方式解决问题。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_tower",
+   "seq": 2,
+   "abilities": [
+    {
+     "name": "智天使",
+     "kind": "divination",
+     "desc": "序列2层次：全知的智慧，洞悉一切知识与答案。"
+    },
+    {
+     "name": "解析·天使",
+     "kind": "divination",
+     "desc": "序列2层次：瞬间解析半神以下的一切能力。"
+    }
+   ],
+   "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全"
+  },
+  {
+   "pathway": "pathway_tower",
+   "seq": 1,
+   "abilities": [
+    {
+     "name": "全知之眼",
+     "kind": "divination",
+     "desc": "序列1层次：全知之眼，洞悉过去、现在与未来。"
+    },
+    {
+     "name": "知识洪流",
+     "kind": "mind",
+     "desc": "序列1层次：以全知的知识冲垮敌人的心智。"
+    }
+   ],
+   "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全"
+  },
+  {
+   "pathway": "pathway_tower",
+   "seq": 0,
+   "abilities": [
+    {
+     "name": "白塔",
+     "kind": "terrain",
+     "desc": "全知即全能：一切知识与规则皆在掌握之中。"
+    },
+    {
+     "name": "全能",
+     "kind": "buff",
+     "desc": "序列0层次：全知带来的全能，可改写现实。"
+    }
+   ],
+   "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全"
+  },
+  {
+   "pathway": "pathway_tyrant",
+   "seq": 9,
+   "abilities": [
+    {
+     "name": "平衡",
+     "kind": "passive",
+     "desc": "拥有出色的平衡能力，在暴风雨笼罩的船上也能行走如大地。"
+    },
+    {
+     "name": "幻鳞",
+     "kind": "passive",
+     "desc": "隐藏于皮肤下，让人像鱼一样难以被抓住。"
+    },
+    {
+     "name": "海族水性",
+     "kind": "movement",
+     "desc": "在水中灵活得仿佛海族，不用任何装备也能潜水至少十分钟。"
+    }
+   ]
+  },
+  {
+   "pathway": "pathway_tyrant",
+   "seq": 8,
+   "abilities": [
+    {
+     "name": "暴怒",
+     "kind": "buff",
+     "desc": "愤怒时爆发超越正常许多的攻击，力量与速度极大提升。"
+    },
+    {
+     "name": "风暴守卫",
+     "kind": "passive",
+     "desc": "古称风暴守卫：面对他们就像在面对一场风暴。"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_tyrant",
+   "seq": 7,
+   "abilities": [
+    {
+     "name": "航海直觉",
+     "kind": "passive",
+     "desc": "对磁场、洋流、风向与云朵有直觉把握，船只在海上不会迷路。"
+    },
+    {
+     "name": "记忆与计算",
+     "kind": "passive",
+     "desc": "计算力、记忆力与对距离的判断力得到强化。"
+    },
+    {
+     "name": "海洋眷者",
+     "kind": "buff",
+     "desc": "在大海之上获得全方位提升，可在水下自由活动超过半小时。"
+    }
+   ]
+  },
+  {
+   "pathway": "pathway_tyrant",
+   "seq": 6,
+   "abilities": [
+    {
+     "name": "风压拍击",
+     "kind": "damage",
+     "element": "nature",
+     "desc": "自体内刮出狂风，以风压拍击敌人。"
+    },
+    {
+     "name": "风刃",
+     "kind": "damage",
+     "element": "nature",
+     "desc": "释放薄薄的风刃。"
+    },
+    {
+     "name": "滑翔",
+     "kind": "movement",
+     "desc": "驾驭狂风，在空中短距离滑翔。"
+    },
+    {
+     "name": "飞行",
+     "kind": "movement",
+     "desc": "短途飞行。"
+    }
+   ]
+  },
+  {
+   "pathway": "pathway_tyrant",
+   "seq": 5,
+   "abilities": [
+    {
+     "name": "歌唱",
+     "kind": "mind",
+     "desc": "用歌声干扰敌人灵体使其恍惚失神，或模拟雷鸣使人受到震慑。"
+    },
+    {
+     "name": "水幕",
+     "kind": "shield",
+     "desc": "召来水幕护住自身。"
+    },
+    {
+     "name": "风之束缚",
+     "kind": "control",
+     "desc": "以风束缚目标。"
+    },
+    {
+     "name": "雷电之矢",
+     "kind": "damage",
+     "element": "lightning",
+     "params": {
+      "storm": true
+     },
+     "desc": "发丝缠绕电光，射出银白箭矢并引落粗大闪电。"
+    }
+   ]
+  },
+  {
+   "pathway": "pathway_tyrant",
+   "seq": 4,
+   "abilities": [
+    {
+     "name": "龙卷风",
+     "kind": "damage",
+     "desc": "恐怖飓风拔地而起，把地上的东西卷上半空。",
+     "element": "nature"
+    },
+    {
+     "name": "海啸",
+     "kind": "damage",
+     "desc": "涌起接近十米的深黑海浪。",
+     "element": "ice"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_tyrant",
+   "seq": 3,
+   "abilities": [
+    {
+     "name": "海王",
+     "kind": "buff",
+     "desc": "在掌控的海域是强大的支配者，可行走海底、掀起海啸、支配海洋生物。"
+    },
+    {
+     "name": "闪电风暴",
+     "kind": "damage",
+     "desc": "银白电蛇密集劈向周围，笼罩几百米区域，不分敌我。",
+     "element": "lightning"
+    }
+   ],
+   "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目"
+  },
+  {
+   "pathway": "pathway_tyrant",
+   "seq": 2,
+   "abilities": [
+    {
+     "name": "天灾",
+     "kind": "terrain",
+     "desc": "序列2层次：地震、海啸与风暴同时降临的灾难领域。"
+    },
+    {
+     "name": "雷击·天灾",
+     "kind": "damage",
+     "desc": "序列2层次的雷电，范围与威力大幅提升。",
+     "element": "lightning"
+    }
+   ],
+   "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全"
+  },
+  {
+   "pathway": "pathway_tyrant",
+   "seq": 1,
+   "abilities": [
+    {
+     "name": "雷神",
+     "kind": "buff",
+     "desc": "掌控雷电权柄，举手投足皆是天罚。"
+    },
+    {
+     "name": "闪电风暴·雷神",
+     "kind": "damage",
+     "desc": "序列1层次的闪电风暴，可蒸发天使。",
+     "element": "lightning"
+    }
+   ],
+   "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全"
+  },
+  {
+   "pathway": "pathway_tyrant",
+   "seq": 0,
+   "abilities": [
+    {
+     "name": "暴君权柄",
+     "kind": "terrain",
+     "desc": "空之王、海之皇、天灾君主：风暴与海洋的绝对主宰。"
+    },
+    {
+     "name": "天灾·灭世",
+     "kind": "damage",
+     "desc": "序列0层次：席卷大陆的飓风、海啸与雷暴。",
+     "element": "lightning"
+    }
+   ],
+   "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全"
+  }
+ ]
+}

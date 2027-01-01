@@ -1,0 +1,1138 @@
+{
+  "id": "pathway_death",
+  "short": "death",
+  "name": "死神途径",
+  "common_name": "收尸人途径",
+  "tarot": "死神",
+  "group": "darkness",
+  "group_name": "永恒之暗",
+  "sefirah": "永暗之河",
+  "sefirah_confidence": "高",
+  "god": "死神（永恒之暗）",
+  "adjacent": [
+    "pathway_darkness",
+    "pathway_giant"
+  ],
+  "theme": "死亡、亡灵与轮回。与死者同行，最终成为死亡本身。",
+  "combat_style": "召唤亡灵 + 死亡伤害。靠尸体与灵魂滚雪球，拥有极强的续航与复活能力。",
+  "profile": {
+    "hp": 1.05,
+    "atk": 1.1,
+    "spirit": 1.2,
+    "def": 1.0
+  },
+  "source": "原著序列名 + 游戏化演绎",
+  "confidence": "高",
+  "sequences": [
+    {
+      "seq": 9,
+      "name": "收尸人",
+      "tier": "低序列",
+      "effects": "身体带有尸体的特质：不怕冷、不怕痛、难以被毒素影响。",
+      "abilities": [
+        {
+          "name": "尸体特质",
+          "kind": "buff",
+          "type": "active",
+          "desc": "主动激发：体温较低、显得阴森，避免被无智慧的亡灵袭击。",
+          "cooldown": 18.0,
+          "cost": 10.0,
+          "params": {},
+          "id": "death_s9_00",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "death",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "原著设定集 / 小说正文及诡秘 Wiki 能力条目（官方设定集未单列编号）（原著身体/感知特质做成可主动激发）",
+          "origin_seq": 9
+        },
+        {
+          "name": "灵视",
+          "kind": "divination",
+          "type": "active",
+          "desc": "天然具备灵视，能直接看见部分恶灵。",
+          "cooldown": 14.5,
+          "cost": 8.0,
+          "params": {},
+          "id": "death_s9_01",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "death",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 9
+        },
+        {
+          "name": "不死生物知识",
+          "kind": "passive",
+          "type": "passive",
+          "desc": "了解诸多不死生物的特点和弱处，能承受腐烂与死亡气息侵蚀。",
+          "cooldown": 0.0,
+          "cost": 0.0,
+          "params": {},
+          "id": "death_s9_02",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "death",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 9
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "gather",
+            "desc": "处理尸体、收集材料",
+            "weight": 1.2
+          },
+          {
+            "tag": "observe",
+            "desc": "观察死亡的过程",
+            "weight": 0.9
+          },
+          {
+            "tag": "study",
+            "desc": "学习解剖与病理",
+            "weight": 0.7
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你不怕死人。你怕的是有一天你开始更喜欢死人。",
+      "recipe": {
+        "main": [
+          "收尸人的手套",
+          "尸体的指骨"
+        ],
+        "aux": [
+          "白蜡",
+          "银粉",
+          "苦艾"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 0,
+        "atk": 2,
+        "spirit": 6,
+        "def": 1
+      },
+      "potion": {
+        "name": "收尸人魔药",
+        "main": [
+          "收尸人的手套",
+          "尸体的指骨"
+        ],
+        "aux": [
+          "白蜡",
+          "银粉",
+          "苦艾"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 10
+      },
+      "id": "death_s9",
+      "pathway": "pathway_death"
+    },
+    {
+      "seq": 8,
+      "name": "掘墓人",
+      "tier": "低序列",
+      "effects": "能掘开坟墓，与地下的亡者沟通，也能用铁锹战斗。",
+      "abilities": [
+        {
+          "name": "沟通灵",
+          "kind": "divination",
+          "type": "active",
+          "desc": "灵视更强，能初步沟通附近少量的灵。",
+          "cooldown": 18.0,
+          "cost": 12.0,
+          "params": {},
+          "id": "death_s8_00",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "death",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 8
+        },
+        {
+          "name": "死亡之眼",
+          "kind": "divination",
+          "type": "active",
+          "desc": "从更高层次俯视敌人，很快找出不死生物与灵界生物的弱点。",
+          "cooldown": 18.0,
+          "cost": 12.0,
+          "params": {},
+          "id": "death_s8_01",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "death",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 8
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "gather",
+            "desc": "挖掘、埋葬、整理墓地",
+            "weight": 1.3
+          },
+          {
+            "tag": "observe",
+            "desc": "倾听墓地里的声音",
+            "weight": 0.9
+          },
+          {
+            "tag": "ritual",
+            "desc": "为死者举行简单的葬礼",
+            "weight": 0.7
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你挖过的坑比走过的路还多。有时候你会想躺进去试试。",
+      "recipe": {
+        "main": [
+          "掘墓人的铁锹",
+          "墓土"
+        ],
+        "aux": [
+          "铁粉",
+          "白蜡",
+          "苦艾"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 10,
+        "atk": 4,
+        "spirit": 10,
+        "def": 2
+      },
+      "potion": {
+        "name": "掘墓人魔药",
+        "main": [
+          "掘墓人的铁锹",
+          "墓土"
+        ],
+        "aux": [
+          "铁粉",
+          "白蜡",
+          "苦艾"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 12
+      },
+      "id": "death_s8",
+      "pathway": "pathway_death"
+    },
+    {
+      "seq": 7,
+      "name": "通灵者",
+      "tier": "中序列",
+      "effects": "能看见并接触灵体，能让亡魂附身或短暂复活。",
+      "abilities": [
+        {
+          "name": "通灵",
+          "kind": "divination",
+          "type": "active",
+          "desc": "掌握各种与灵相关的神秘学仪式，能与自然灵和亡魂沟通。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "death_s7_00",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "death",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "借灵施法",
+          "kind": "ritual",
+          "type": "active",
+          "desc": "借助不同的灵实现各种魔法，制造各种超自然现象。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "death_s7_01",
+          "tags": [],
+          "icon": "ab_ritual",
+          "element": "death",
+          "radius": 0.0,
+          "fx": "ritual",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "ritual",
+            "desc": "与亡魂交流、举行降神会",
+            "weight": 1.4
+          },
+          {
+            "tag": "heal",
+            "desc": "安慰失去亲人的人",
+            "weight": 0.9
+          },
+          {
+            "tag": "observe",
+            "desc": "观察灵体的活动",
+            "weight": 0.8
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你能看见街上走过的死人。他们比活人还多。",
+      "recipe": {
+        "main": [
+          "通灵者的铃",
+          "亡魂的泪"
+        ],
+        "aux": [
+          "白蜡",
+          "银粉",
+          "苦艾",
+          "黑蜡烛"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 26,
+        "atk": 9,
+        "spirit": 18,
+        "def": 5
+      },
+      "potion": {
+        "name": "通灵者魔药",
+        "main": [
+          "通灵者的铃",
+          "亡魂的泪"
+        ],
+        "aux": [
+          "白蜡",
+          "银粉",
+          "苦艾",
+          "黑蜡烛"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 14
+      },
+      "id": "death_s7",
+      "pathway": "pathway_death"
+    },
+    {
+      "seq": 6,
+      "name": "死灵导师",
+      "tier": "中序列",
+      "effects": "能大规模召唤并指挥亡灵，也能让尸体爆炸。",
+      "abilities": [
+        {
+          "name": "招募信使",
+          "kind": "summon",
+          "type": "active",
+          "desc": "涉足灵界，能自行招募信使并获得某些灵界生物的帮助。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "death_s6_00",
+          "tags": [],
+          "icon": "ab_summon",
+          "element": "death",
+          "radius": 1.0,
+          "fx": "summon",
+          "range": 8.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "唤起亡者",
+          "kind": "summon",
+          "type": "active",
+          "desc": "唤起活尸和骷髅，这种「复活」不具有意志和生命力。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "death_s6_01",
+          "tags": [],
+          "icon": "ab_summon",
+          "element": "death",
+          "radius": 1.0,
+          "fx": "summon",
+          "range": 8.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "亡者之语",
+          "kind": "control",
+          "type": "active",
+          "desc": "绕过血肉之躯保护，把针对灵体的沟通上升为驱使甚至奴役。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "death_s6_02",
+          "tags": [],
+          "icon": "ab_chains",
+          "element": "death",
+          "radius": 1.5,
+          "fx": "control",
+          "range": 8.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "ritual",
+            "desc": "举行亡灵仪式",
+            "weight": 1.3
+          },
+          {
+            "tag": "gather",
+            "desc": "收集尸体与骨骼",
+            "weight": 1.0
+          },
+          {
+            "tag": "command",
+            "desc": "指挥亡灵",
+            "weight": 0.9
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你会对着空气下命令，然后真的有东西去执行。",
+      "recipe": {
+        "main": [
+          "死灵导师的法杖",
+          "亡灵的骨灰"
+        ],
+        "aux": [
+          "白蜡",
+          "苦艾",
+          "黑蜡烛",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 52,
+        "atk": 15,
+        "spirit": 34,
+        "def": 10
+      },
+      "potion": {
+        "name": "死灵导师魔药",
+        "main": [
+          "死灵导师的法杖",
+          "亡灵的骨灰"
+        ],
+        "aux": [
+          "白蜡",
+          "苦艾",
+          "黑蜡烛",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 16
+      },
+      "id": "death_s6",
+      "pathway": "pathway_death"
+    },
+    {
+      "seq": 5,
+      "name": "看门人",
+      "tier": "中序列",
+      "effects": "看守生死之门，能让将死之人多活一会儿，也能让活人提前死去。",
+      "abilities": [
+        {
+          "name": "冥界之门",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "感应冥界入口并有限度利用生与死之间的那扇神秘大门。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "death_s5_00",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "death",
+          "radius": 3.5,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "身体囚笼",
+          "kind": "summon",
+          "type": "active",
+          "desc": "以身体为囚笼容纳魂体、亡者与自然灵，借此获得各种独特能力。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "death_s5_01",
+          "tags": [],
+          "icon": "ab_summon",
+          "element": "death",
+          "radius": 1.0,
+          "fx": "summon",
+          "range": 9.2,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "ritual",
+            "desc": "看守生死之门",
+            "weight": 1.4
+          },
+          {
+            "tag": "mercy",
+            "desc": "让将死之人安详离去",
+            "weight": 1.0
+          },
+          {
+            "tag": "protect",
+            "desc": "替他人挡下死亡",
+            "weight": 0.9
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你能看见每个人身上的死气。浓的人，三天内就会死。",
+      "recipe": {
+        "main": [
+          "看门人的钥匙",
+          "生死的门槛"
+        ],
+        "aux": [
+          "白蜡",
+          "灰雾结晶",
+          "黑蜡烛",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 94,
+        "atk": 24,
+        "spirit": 54,
+        "def": 18
+      },
+      "potion": {
+        "name": "看门人魔药",
+        "main": [
+          "看门人的钥匙",
+          "生死的门槛"
+        ],
+        "aux": [
+          "白蜡",
+          "灰雾结晶",
+          "黑蜡烛",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 18
+      },
+      "id": "death_s5",
+      "pathway": "pathway_death"
+    },
+    {
+      "seq": 4,
+      "name": "不死者",
+      "tier": "圣者",
+      "effects": "死亡对你不再是终点。你可以在死后归来。",
+      "abilities": [
+        {
+          "name": "不死",
+          "kind": "revive",
+          "type": "active",
+          "desc": "每隔六十年死去一次并复活，遗忘绝大部分记忆后重新开始。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "death_s4_00",
+          "tags": [],
+          "icon": "ab_revive",
+          "element": "death",
+          "radius": 0.0,
+          "fx": "revive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "亡者之语",
+          "kind": "control",
+          "type": "active",
+          "desc": "序列4层次：可奴役半神层次的亡者。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "death_s4_01",
+          "tags": [],
+          "icon": "ab_chains",
+          "element": "death",
+          "radius": 2.1,
+          "fx": "control",
+          "range": 10.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "ritual",
+            "desc": "与死亡共处",
+            "weight": 1.4
+          },
+          {
+            "tag": "fight",
+            "desc": "一次次倒下又站起来",
+            "weight": 1.1
+          },
+          {
+            "tag": "gather",
+            "desc": "收集死亡的气息",
+            "weight": 0.9
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你死过一次。之后每次受伤，你都会想起那扇门后面的东西。",
+      "recipe": {
+        "main": [
+          "不死者的心脏",
+          "归来的路标"
+        ],
+        "aux": [
+          "白蜡",
+          "灰雾结晶",
+          "黑蜡烛",
+          "无影之灯"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 168,
+        "atk": 42,
+        "spirit": 96,
+        "def": 32
+      },
+      "potion": {
+        "name": "不死者魔药",
+        "main": [
+          "不死者的心脏",
+          "归来的路标"
+        ],
+        "aux": [
+          "白蜡",
+          "灰雾结晶",
+          "黑蜡烛",
+          "无影之灯"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 20
+      },
+      "id": "death_s4",
+      "pathway": "pathway_death"
+    },
+    {
+      "seq": 3,
+      "name": "摆渡人",
+      "tier": "圣者",
+      "effects": "冥河的摆渡人。能载着灵魂穿越生死，也能把敌人送过去。",
+      "abilities": [
+        {
+          "name": "死亡凝视",
+          "kind": "damage",
+          "type": "active",
+          "desc": "与其对视的生灵直接死亡；被纳入眼中的目标也将缓慢凋零。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "death_s3_00",
+          "tags": [],
+          "icon": "ab_bone",
+          "element": "death",
+          "radius": 1.48,
+          "fx": "damage",
+          "range": 10.8,
+          "power": 2.2,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 3
+        },
+        {
+          "name": "净化免疫",
+          "kind": "passive",
+          "type": "passive",
+          "desc": "净化之外的大部分攻击都对其无效。",
+          "cooldown": 0.0,
+          "cost": 0.0,
+          "params": {},
+          "id": "death_s3_01",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "death",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 3
+        },
+        {
+          "name": "不死",
+          "kind": "revive",
+          "type": "active",
+          "desc": "序列3层面强化：每隔六十年死去一次并复活，遗忘绝大部分记忆后重新开始。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "death_s3_02",
+          "tags": [],
+          "icon": "ab_revive",
+          "element": "death",
+          "radius": 0.0,
+          "fx": "revive",
+          "range": 0.0,
+          "source_note": "原著规则：晋升后原能力随序列层面增强（本序列层面强化）",
+          "tier_boost": true,
+          "origin_seq": 4
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "ritual",
+            "desc": "摆渡亡魂",
+            "weight": 1.4
+          },
+          {
+            "tag": "travel",
+            "desc": "在生死之间往返",
+            "weight": 1.2
+          },
+          {
+            "tag": "mercy",
+            "desc": "送亡者最后一程",
+            "weight": 1.0
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你开始分不清船上载的是活人还是死人。他们也分不清。",
+      "recipe": {
+        "main": [
+          "摆渡人的船桨",
+          "冥河的河水"
+        ],
+        "aux": [
+          "白蜡",
+          "灰雾结晶",
+          "无影之灯",
+          "苦艾"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 273,
+        "atk": 66,
+        "spirit": 156,
+        "def": 55
+      },
+      "potion": {
+        "name": "摆渡人魔药",
+        "main": [
+          "摆渡人的船桨",
+          "冥河的河水"
+        ],
+        "aux": [
+          "白蜡",
+          "灰雾结晶",
+          "无影之灯",
+          "苦艾"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 22
+      },
+      "id": "death_s3",
+      "pathway": "pathway_death"
+    },
+    {
+      "seq": 2,
+      "name": "死亡执政官",
+      "tier": "天使",
+      "effects": "死亡的执政官。能以敕令决定生死。",
+      "abilities": [
+        {
+          "name": "死亡执政",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "执掌死亡领域，统御亡者与冥界。",
+          "cooldown": 50.0,
+          "cost": 55.0,
+          "params": {},
+          "id": "death_s2_00",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "death",
+          "radius": 5.46,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 2
+        },
+        {
+          "name": "死亡凝视",
+          "kind": "damage",
+          "type": "active",
+          "desc": "序列2层次：凝视可重创天使。",
+          "cooldown": 50.0,
+          "cost": 55.0,
+          "params": {},
+          "id": "death_s2_01",
+          "tags": [],
+          "icon": "ab_bone",
+          "element": "death",
+          "radius": 1.56,
+          "fx": "damage",
+          "range": 11.6,
+          "power": 2.6,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 3
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "ritual",
+            "desc": "主持死亡的仪式",
+            "weight": 1.5
+          },
+          {
+            "tag": "command",
+            "desc": "统御亡灵",
+            "weight": 1.3
+          },
+          {
+            "tag": "mercy",
+            "desc": "决定谁生谁死",
+            "weight": 1.0
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你看人时会先看见他们的死期。这让你很难交朋友。",
+      "recipe": {
+        "main": [
+          "死亡执政官的印",
+          "灵魂的天平"
+        ],
+        "aux": [
+          "白蜡",
+          "灰雾结晶",
+          "无影之灯",
+          "黑蜡烛"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全",
+      "combat_profile": {
+        "hp": 441,
+        "atk": 105,
+        "spirit": 252,
+        "def": 90
+      },
+      "potion": {
+        "name": "死亡执政官魔药",
+        "main": [
+          "死亡执政官的印",
+          "灵魂的天平"
+        ],
+        "aux": [
+          "白蜡",
+          "灰雾结晶",
+          "无影之灯",
+          "黑蜡烛"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 24
+      },
+      "id": "death_s2",
+      "pathway": "pathway_death"
+    },
+    {
+      "seq": 1,
+      "name": "苍白皇帝",
+      "tier": "天使",
+      "effects": "苍白的皇帝。统御所有亡灵与死亡。",
+      "abilities": [
+        {
+          "name": "苍白皇帝",
+          "kind": "buff",
+          "type": "active",
+          "desc": "极为尊贵，缺少生者气息，如同高踞无数亡灵之上的虚幻神灵。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "death_s1_00",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "death",
+          "radius": 0.0,
+          "fx": "buff",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 1
+        },
+        {
+          "name": "亡灵奴隶",
+          "kind": "curse",
+          "type": "active",
+          "desc": "能让人一点点死去，成为自己的奴隶。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "death_s1_01",
+          "tags": [],
+          "icon": "ab_curse",
+          "element": "death",
+          "radius": 3.28,
+          "fx": "curse",
+          "range": 12.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 1
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "command",
+            "desc": "统御亡灵",
+            "weight": 1.5
+          },
+          {
+            "tag": "ritual",
+            "desc": "主持死亡的秩序",
+            "weight": 1.4
+          },
+          {
+            "tag": "fight",
+            "desc": "亲临战场",
+            "weight": 1.1
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你走过的地方，草都会枯。你已经很久没有摸过活的东西了。",
+      "recipe": {
+        "main": [
+          "苍白皇帝的冠",
+          "亡者军团的旗"
+        ],
+        "aux": [
+          "白蜡",
+          "灰雾结晶",
+          "无影之灯",
+          "源堡的尘埃"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 735,
+        "atk": 165,
+        "spirit": 408,
+        "def": 150
+      },
+      "potion": {
+        "name": "苍白皇帝魔药",
+        "main": [
+          "苍白皇帝的冠",
+          "亡者军团的旗"
+        ],
+        "aux": [
+          "白蜡",
+          "灰雾结晶",
+          "无影之灯",
+          "源堡的尘埃"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 26
+      },
+      "id": "death_s1",
+      "pathway": "pathway_death"
+    },
+    {
+      "seq": 0,
+      "name": "死神",
+      "tier": "真神",
+      "effects": "死神。死亡、终结与轮回的化身。",
+      "abilities": [
+        {
+          "name": "死神权柄",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "掌握死亡、永眠与终点的权柄。",
+          "cooldown": 180.0,
+          "cost": 160.0,
+          "params": {},
+          "id": "death_s0_00",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "death",
+          "radius": 6.02,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 0
+        },
+        {
+          "name": "冥界降临",
+          "kind": "damage",
+          "type": "active",
+          "desc": "序列0层次：让整片区域化作冥界。",
+          "cooldown": 180.0,
+          "cost": 160.0,
+          "params": {},
+          "id": "death_s0_01",
+          "tags": [],
+          "icon": "ab_bone",
+          "element": "death",
+          "radius": 1.72,
+          "fx": "damage",
+          "range": 13.2,
+          "power": 7.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 0
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "ritual",
+            "desc": "主持死亡的轮回",
+            "weight": 1.5
+          },
+          {
+            "tag": "command",
+            "desc": "统御一切亡者",
+            "weight": 1.4
+          },
+          {
+            "tag": "mercy",
+            "desc": "给予安息",
+            "weight": 1.2
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你成了死亡。每一个死去的人都会看见你，而你不会记得任何一个。",
+      "recipe": {
+        "main": [
+          "死神的唯一性",
+          "冥界的门"
+        ],
+        "aux": [
+          "源堡的尘埃",
+          "白蜡",
+          "无影之灯",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全",
+      "combat_profile": {
+        "hp": 1260,
+        "atk": 286,
+        "spirit": 720,
+        "def": 260
+      },
+      "potion": {
+        "name": "死神魔药",
+        "main": [
+          "死神的唯一性",
+          "冥界的门"
+        ],
+        "aux": [
+          "源堡的尘埃",
+          "白蜡",
+          "无影之灯",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 28
+      },
+      "id": "death_s0",
+      "pathway": "pathway_death"
+    }
+  ],
+  "uniqueness": {
+    "id": "item_unique_death",
+    "name": "死神途径的唯一性",
+    "desc": "一只空了的沙漏。沙子不在了，时间还在走。",
+    "note": "原著未逐条给出唯一性的外形与能力细节，此处为游戏化呈现。"
+  }
+}

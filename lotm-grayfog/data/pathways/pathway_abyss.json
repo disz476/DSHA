@@ -1,0 +1,1346 @@
+{
+  "id": "pathway_abyss",
+  "short": "abyss",
+  "name": "深渊途径",
+  "common_name": "罪犯途径",
+  "tarot": "深渊",
+  "group": "desire",
+  "group_name": "欲望母树",
+  "sefirah": "暗影世界",
+  "sefirah_confidence": "高",
+  "god": "深渊（欲望母树）",
+  "adjacent": [
+    "pathway_chained"
+  ],
+  "theme": "罪恶、欲望与堕落。以他人的痛苦与放纵喂养自己。",
+  "combat_style": "高爆发恶魔系。以血换血、以痛换力，越残血越强，但极易失控。",
+  "profile": {
+    "hp": 1.1,
+    "atk": 1.35,
+    "spirit": 1.0,
+    "def": 0.95
+  },
+  "source": "原著序列名 + 游戏化演绎",
+  "confidence": "高",
+  "sequences": [
+    {
+      "seq": 9,
+      "name": "罪犯",
+      "tier": "低序列",
+      "effects": "身体强壮，熟悉犯罪的门道，知道怎么在街头活下来。",
+      "abilities": [
+        {
+          "name": "恶欲统治",
+          "kind": "buff",
+          "type": "active",
+          "desc": "主动激发：身心都处于恶欲统治之下，良知尚未彻底泯灭。",
+          "cooldown": 18.0,
+          "cost": 10.0,
+          "params": {},
+          "id": "abyss_s9_00",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "chaos",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "原著设定集 / 小说正文及诡秘 Wiki 能力条目（官方设定集未单列编号）（原著身体/感知特质做成可主动激发）",
+          "origin_seq": 9
+        },
+        {
+          "name": "犯罪能力",
+          "kind": "passive",
+          "type": "passive",
+          "desc": "敏锐的知觉与各种犯罪能力，武器熟练上手。",
+          "cooldown": 0.0,
+          "cost": 0.0,
+          "params": {},
+          "id": "abyss_s9_01",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "chaos",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 9
+        },
+        {
+          "name": "强壮身体",
+          "kind": "passive",
+          "type": "passive",
+          "desc": "同样有着强壮的身体。",
+          "cooldown": 0.0,
+          "cost": 0.0,
+          "params": {},
+          "id": "abyss_s9_02",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "chaos",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 9
+        },
+        {
+          "name": "凶器上手",
+          "kind": "damage",
+          "type": "active",
+          "desc": "序列9层次：任何随手得到的物品都能成为致命凶器。",
+          "cooldown": 14.5,
+          "cost": 8.0,
+          "params": {},
+          "id": "abyss_s9_03",
+          "tags": [],
+          "icon": "ab_curse",
+          "element": "chaos",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 6.0,
+          "power": 1.1,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 9
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "steal",
+            "desc": "偷抢拐骗",
+            "weight": 1.2
+          },
+          {
+            "tag": "fight",
+            "desc": "街头斗殴",
+            "weight": 1.1
+          },
+          {
+            "tag": "intimidate",
+            "desc": "恐吓他人",
+            "weight": 0.9
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你开始觉得规则是给别人定的。你不在里面。",
+      "recipe": {
+        "main": [
+          "罪犯的刀",
+          "撬锁的工具"
+        ],
+        "aux": [
+          "铁粉",
+          "皮革",
+          "白蜡"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 0,
+        "atk": 3,
+        "spirit": 5,
+        "def": 1
+      },
+      "potion": {
+        "name": "罪犯魔药",
+        "main": [
+          "罪犯的刀",
+          "撬锁的工具"
+        ],
+        "aux": [
+          "铁粉",
+          "皮革",
+          "白蜡"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 10
+      },
+      "id": "abyss_s9",
+      "pathway": "pathway_abyss"
+    },
+    {
+      "seq": 8,
+      "name": "折翼天使",
+      "tier": "低序列",
+      "effects": "失去良知，获得恶魔类的法术能力。背上长出折断的翅膀。",
+      "abilities": [
+        {
+          "name": "毒火",
+          "kind": "damage",
+          "type": "active",
+          "desc": "得到些恶魔的类法术能力，可制造毒火。",
+          "cooldown": 18.0,
+          "cost": 12.0,
+          "params": {},
+          "id": "abyss_s8_00",
+          "tags": [],
+          "icon": "ab_poison",
+          "element": "poison",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 6.8,
+          "power": 1.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 8
+        },
+        {
+          "name": "恶语伤人",
+          "kind": "curse",
+          "type": "active",
+          "desc": "弱小的诅咒类法术。",
+          "cooldown": 18.0,
+          "cost": 12.0,
+          "params": {},
+          "id": "abyss_s8_01",
+          "tags": [],
+          "icon": "ab_curse",
+          "element": "chaos",
+          "radius": 2.0,
+          "fx": "curse",
+          "range": 6.8,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 8
+        },
+        {
+          "name": "失去良知",
+          "kind": "passive",
+          "type": "passive",
+          "desc": "从此失去良知，身体更加非人。",
+          "cooldown": 0.0,
+          "cost": 0.0,
+          "params": {},
+          "id": "abyss_s8_02",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "chaos",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 8
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "kill",
+            "desc": "伤害他人而无动于衷",
+            "weight": 1.2
+          },
+          {
+            "tag": "fight",
+            "desc": "以恶魔的方式战斗",
+            "weight": 1.1
+          },
+          {
+            "tag": "intimidate",
+            "desc": "让人恐惧",
+            "weight": 0.8
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你不再感到愧疚。这让你轻松，也让你害怕。",
+      "recipe": {
+        "main": [
+          "折翼的羽",
+          "堕落之火"
+        ],
+        "aux": [
+          "硫磺",
+          "黑蜡烛",
+          "铁粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 11,
+        "atk": 5,
+        "spirit": 8,
+        "def": 2
+      },
+      "potion": {
+        "name": "折翼天使魔药",
+        "main": [
+          "折翼的羽",
+          "堕落之火"
+        ],
+        "aux": [
+          "硫磺",
+          "黑蜡烛",
+          "铁粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 12
+      },
+      "id": "abyss_s8",
+      "pathway": "pathway_abyss"
+    },
+    {
+      "seq": 7,
+      "name": "连环杀手",
+      "tier": "中序列",
+      "effects": "擅长猎杀特定目标，并从中获得力量。",
+      "abilities": [
+        {
+          "name": "恶魔投影",
+          "kind": "summon",
+          "type": "active",
+          "desc": "时间充足时能从深渊召唤来恶魔的投影。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "abyss_s7_00",
+          "tags": [],
+          "icon": "ab_summon",
+          "element": "chaos",
+          "radius": 1.0,
+          "fx": "summon",
+          "range": 7.6,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "干扰占卜",
+          "kind": "stealth",
+          "type": "active",
+          "desc": "能对占卜和通灵进行有效干扰。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "abyss_s7_01",
+          "tags": [],
+          "icon": "ab_shadow",
+          "element": "chaos",
+          "radius": 0.0,
+          "fx": "stealth",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "连环仪式",
+          "kind": "ritual",
+          "type": "active",
+          "desc": "掌握崇拜恶魔的诸多知识和仪式。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "abyss_s7_02",
+          "tags": [],
+          "icon": "ab_ritual",
+          "element": "chaos",
+          "radius": 0.0,
+          "fx": "ritual",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "kill",
+            "desc": "猎杀目标",
+            "weight": 1.4
+          },
+          {
+            "tag": "observe",
+            "desc": "研究猎物的习惯",
+            "weight": 1.0
+          },
+          {
+            "tag": "stealth",
+            "desc": "潜行接近",
+            "weight": 0.8
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你会记住每个猎物的脸。他们会在你梦里排队。",
+      "recipe": {
+        "main": [
+          "连环杀手的刀",
+          "猎物的名单"
+        ],
+        "aux": [
+          "铁粉",
+          "黑蜡烛",
+          "苦艾"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 28,
+        "atk": 11,
+        "spirit": 15,
+        "def": 5
+      },
+      "potion": {
+        "name": "连环杀手魔药",
+        "main": [
+          "连环杀手的刀",
+          "猎物的名单"
+        ],
+        "aux": [
+          "铁粉",
+          "黑蜡烛",
+          "苦艾"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 14
+      },
+      "id": "abyss_s7",
+      "pathway": "pathway_abyss"
+    },
+    {
+      "seq": 6,
+      "name": "恶魔",
+      "tier": "中序列",
+      "effects": "真正成为恶魔：拥有恶魔的形态、火焰与恐惧。",
+      "abilities": [
+        {
+          "name": "恶魔化",
+          "kind": "buff",
+          "type": "active",
+          "desc": "巨大化到接近三米，头顶山羊角、背生蝙蝠翼，免疫绝大部分毒素。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "abyss_s6_00",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "chaos",
+          "radius": 0.0,
+          "fx": "buff",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "恶意感知",
+          "kind": "divination",
+          "type": "active",
+          "desc": "预知危险：感应到即将到来的致命危害及其来源。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "abyss_s6_01",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "chaos",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "岩浆之剑",
+          "kind": "damage",
+          "type": "active",
+          "desc": "制造火焰巨剑，一击斩断粗大石柱。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "abyss_s6_02",
+          "tags": [],
+          "icon": "ab_fire",
+          "element": "fire",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 8.4,
+          "power": 1.5,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "硫磺火球",
+          "kind": "damage",
+          "type": "active",
+          "desc": "发射淡蓝色火球并爆炸，使沾染者中毒。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "abyss_s6_03",
+          "tags": [],
+          "icon": "ab_fire",
+          "element": "fire",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 8.4,
+          "power": 1.5,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "火焰囚笼",
+          "kind": "control",
+          "type": "active",
+          "desc": "掌心燃起淡蓝火焰，使子弹凝固在囚笼中。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "abyss_s6_04",
+          "tags": [],
+          "icon": "ab_chains",
+          "element": "fire",
+          "radius": 1.5,
+          "fx": "control",
+          "range": 8.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "污秽之语",
+          "kind": "curse",
+          "type": "active",
+          "desc": "说出源于深渊的恶魔语单词，发挥相应能力。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "abyss_s6_05",
+          "tags": [],
+          "icon": "ab_curse",
+          "element": "chaos",
+          "radius": 2.0,
+          "fx": "curse",
+          "range": 8.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "死",
+          "kind": "damage",
+          "type": "active",
+          "desc": "直接让一个敌人死亡或濒死。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "abyss_s6_06",
+          "tags": [],
+          "icon": "ab_bone",
+          "element": "death",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 8.4,
+          "power": 1.5,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "缓慢",
+          "kind": "control",
+          "type": "active",
+          "desc": "让七八米内所有目标动作瞬间僵硬两秒。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "abyss_s6_07",
+          "tags": [],
+          "icon": "ab_chains",
+          "element": "chaos",
+          "radius": 1.5,
+          "fx": "control",
+          "range": 8.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "堕落",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "范围攻击：让目标和区域出现深渊化倾向。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "abyss_s6_08",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "chaos",
+          "radius": 3.5,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "kill",
+            "desc": "杀戮",
+            "weight": 1.3
+          },
+          {
+            "tag": "transform",
+            "desc": "以恶魔形态示人",
+            "weight": 0.9
+          },
+          {
+            "tag": "ritual",
+            "desc": "举行恶魔仪式",
+            "weight": 0.8
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你在镜子里看见的已经不是人脸。你居然觉得这样更好。",
+      "recipe": {
+        "main": [
+          "恶魔的角",
+          "地狱火的余烬"
+        ],
+        "aux": [
+          "硫磺",
+          "黑蜡烛",
+          "血"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 55,
+        "atk": 19,
+        "spirit": 28,
+        "def": 10
+      },
+      "potion": {
+        "name": "恶魔魔药",
+        "main": [
+          "恶魔的角",
+          "地狱火的余烬"
+        ],
+        "aux": [
+          "硫磺",
+          "黑蜡烛",
+          "血"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 16
+      },
+      "id": "abyss_s6",
+      "pathway": "pathway_abyss"
+    },
+    {
+      "seq": 5,
+      "name": "欲望使徒",
+      "tier": "中序列",
+      "effects": "欲望的使徒。能勾起他人最深的欲望，让其自我毁灭。",
+      "abilities": [
+        {
+          "name": "掌控欲望",
+          "kind": "mind",
+          "type": "active",
+          "desc": "利用和操纵每个人的情绪与欲望，诱使堕落。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "abyss_s5_00",
+          "tags": [],
+          "icon": "ab_mind",
+          "element": "chaos",
+          "radius": 2.0,
+          "fx": "mind",
+          "range": 9.2,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "精神冲击",
+          "kind": "mind",
+          "type": "active",
+          "desc": "燃烧恶魔角强行冲击敌人精神。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "abyss_s5_01",
+          "tags": [],
+          "icon": "ab_mind",
+          "element": "chaos",
+          "radius": 2.0,
+          "fx": "mind",
+          "range": 9.2,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "欲望化身",
+          "kind": "transform",
+          "type": "active",
+          "desc": "把身体转化为由情绪与欲望凝成的黑色液体，规避伤害并污染敌人。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "abyss_s5_02",
+          "tags": [],
+          "icon": "ab_transform",
+          "element": "chaos",
+          "radius": 0.0,
+          "fx": "transform",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "charm",
+            "desc": "引诱他人堕落",
+            "weight": 1.3
+          },
+          {
+            "tag": "observe",
+            "desc": "看穿他人的欲望",
+            "weight": 1.1
+          },
+          {
+            "tag": "ritual",
+            "desc": "举行欲望的仪式",
+            "weight": 0.9
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": {
+        "required": false,
+        "recommended": true,
+        "name": "欲望使徒晋升仪式",
+        "steps": [
+          "连环杀人，针对曾经堕落过的人；最低限度是13个人，最高是49个，仪式越完整，越有希望晋升。两次杀人之间，至少间隔三天，否则很容易失控，但间隔也不能超过九天，那会让仪式重置。每一次杀人，每一部分仪式后，恶魔都会吃掉被害人的内脏，从这开始，他将一直处于暴躁嗜血，想伤害他人的状态里，直到那种欲望再次得到满足。"
+        ],
+        "items": [],
+        "condition": "序列1至5的仪式用于稳定状态，存在替代方法；序列0必须完成成神仪式。",
+        "failure": "仪式不足会增加魔药失控风险。",
+        "source": "https://h5.if.qidian.com/h5/workSet/main?bookId=1010868264&albumId=131&catelogId=69153"
+      },
+      "loss_of_control": "你能看见每个人想要什么。它们像标签一样贴在额头上。",
+      "recipe": {
+        "main": [
+          "欲望使徒的印",
+          "渴求的杯"
+        ],
+        "aux": [
+          "硫磺",
+          "苦艾",
+          "黑蜡烛",
+          "血"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 99,
+        "atk": 30,
+        "spirit": 45,
+        "def": 17
+      },
+      "potion": {
+        "name": "欲望使徒魔药",
+        "main": [
+          "欲望使徒的印",
+          "渴求的杯"
+        ],
+        "aux": [
+          "硫磺",
+          "苦艾",
+          "黑蜡烛",
+          "血"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 18
+      },
+      "id": "abyss_s5",
+      "pathway": "pathway_abyss"
+    },
+    {
+      "seq": 4,
+      "name": "魔鬼",
+      "tier": "圣者",
+      "effects": "魔鬼。能与凡人签订契约，夺走其灵魂。",
+      "abilities": [
+        {
+          "name": "神话部位",
+          "kind": "buff",
+          "type": "active",
+          "desc": "让自身某个部分呈现神话生物特性并长期保持。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "abyss_s4_00",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "chaos",
+          "radius": 0.0,
+          "fx": "buff",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "迷幻",
+          "kind": "mind",
+          "type": "active",
+          "desc": "通过声音、眼神、动作让目标陷入迷幻，情绪欲望飞快膨胀。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "abyss_s4_01",
+          "tags": [],
+          "icon": "ab_mind",
+          "element": "chaos",
+          "radius": 2.8,
+          "fx": "mind",
+          "range": 10.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "恶意感知",
+          "kind": "divination",
+          "type": "active",
+          "desc": "序列4层次：更强的恶意感知。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "abyss_s4_02",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "chaos",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "ritual",
+            "desc": "签订契约",
+            "weight": 1.4
+          },
+          {
+            "tag": "deceive",
+            "desc": "诱惑他人签约",
+            "weight": 1.2
+          },
+          {
+            "tag": "command",
+            "desc": "驱使契约者",
+            "weight": 1.0
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你能听见所有契约的声音。它们在夜里沙沙作响。",
+      "recipe": {
+        "main": [
+          "魔鬼的契约",
+          "地狱的印"
+        ],
+        "aux": [
+          "硫磺",
+          "血",
+          "黑蜡烛",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 176,
+        "atk": 51,
+        "spirit": 80,
+        "def": 30
+      },
+      "potion": {
+        "name": "魔鬼魔药",
+        "main": [
+          "魔鬼的契约",
+          "地狱的印"
+        ],
+        "aux": [
+          "硫磺",
+          "血",
+          "黑蜡烛",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 20
+      },
+      "id": "abyss_s4",
+      "pathway": "pathway_abyss"
+    },
+    {
+      "seq": 3,
+      "name": "呓语者",
+      "tier": "圣者",
+      "effects": "呓语的传播者。低语能让人发疯，也能让世界变得模糊。",
+      "abilities": [
+        {
+          "name": "呓语",
+          "kind": "curse",
+          "type": "active",
+          "desc": "每一个单词都能让非凡者失控、重创或精神混乱。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "abyss_s3_00",
+          "tags": [],
+          "icon": "ab_curse",
+          "element": "chaos",
+          "radius": 2.96,
+          "fx": "curse",
+          "range": 10.8,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 3
+        },
+        {
+          "name": "远距离低语",
+          "kind": "mind",
+          "type": "active",
+          "desc": "把声音传递到极远处的目标耳中，使其暴毙于安全所在。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "abyss_s3_01",
+          "tags": [],
+          "icon": "ab_mind",
+          "element": "chaos",
+          "radius": 2.96,
+          "fx": "mind",
+          "range": 10.8,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 3
+        },
+        {
+          "name": "反向影响",
+          "kind": "dispel",
+          "type": "active",
+          "desc": "预知危险来源后，当场反向施加影响。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "abyss_s3_02",
+          "tags": [],
+          "icon": "ab_dispel",
+          "element": "chaos",
+          "radius": 4.44,
+          "fx": "dispel",
+          "range": 10.8,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 3
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "preach",
+            "desc": "传播呓语",
+            "weight": 1.4
+          },
+          {
+            "tag": "ritual",
+            "desc": "举行呓语仪式",
+            "weight": 1.3
+          },
+          {
+            "tag": "observe",
+            "desc": "观察他人被低语侵蚀",
+            "weight": 1.0
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你说的每句话都会让人不适。你开始只用文字交流。",
+      "recipe": {
+        "main": [
+          "呓语者的喉",
+          "疯狂的低语"
+        ],
+        "aux": [
+          "黑蜡烛",
+          "灰雾结晶",
+          "苦艾",
+          "无影之灯"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 286,
+        "atk": 81,
+        "spirit": 130,
+        "def": 52
+      },
+      "potion": {
+        "name": "呓语者魔药",
+        "main": [
+          "呓语者的喉",
+          "疯狂的低语"
+        ],
+        "aux": [
+          "黑蜡烛",
+          "灰雾结晶",
+          "苦艾",
+          "无影之灯"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 22
+      },
+      "id": "abyss_s3",
+      "pathway": "pathway_abyss"
+    },
+    {
+      "seq": 2,
+      "name": "鲜血大公",
+      "tier": "天使",
+      "effects": "鲜血的大公。血是你的领地、军队与货币。",
+      "abilities": [
+        {
+          "name": "鲜血大公",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "与鲜血、体液、恐惧等有关的领域。",
+          "cooldown": 50.0,
+          "cost": 55.0,
+          "params": {},
+          "id": "abyss_s2_00",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "chaos",
+          "radius": 5.46,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 2
+        },
+        {
+          "name": "血魔法",
+          "kind": "drain",
+          "type": "active",
+          "desc": "序列2层次：操控大范围血液，造成伤害并治疗自身。",
+          "cooldown": 50.0,
+          "cost": 55.0,
+          "params": {},
+          "id": "abyss_s2_01",
+          "tags": [],
+          "icon": "ab_blood",
+          "element": "blood",
+          "radius": 1.56,
+          "fx": "drain",
+          "range": 11.6,
+          "power": 2.6,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 2
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "drain",
+            "desc": "以血为食",
+            "weight": 1.4
+          },
+          {
+            "tag": "command",
+            "desc": "统御血仆",
+            "weight": 1.3
+          },
+          {
+            "tag": "ritual",
+            "desc": "举行血的仪式",
+            "weight": 1.2
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你闻得出每个人血的味道。这让你饿。",
+      "recipe": {
+        "main": [
+          "鲜血大公的冠",
+          "血海的核心"
+        ],
+        "aux": [
+          "血",
+          "硫磺",
+          "无影之灯",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 462,
+        "atk": 128,
+        "spirit": 210,
+        "def": 86
+      },
+      "potion": {
+        "name": "鲜血大公魔药",
+        "main": [
+          "鲜血大公的冠",
+          "血海的核心"
+        ],
+        "aux": [
+          "血",
+          "硫磺",
+          "无影之灯",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 24
+      },
+      "id": "abyss_s2",
+      "pathway": "pathway_abyss"
+    },
+    {
+      "seq": 1,
+      "name": "污秽君王",
+      "tier": "天使",
+      "effects": "污秽的君王。腐化、疾病与肮脏的化身。",
+      "abilities": [
+        {
+          "name": "污秽君王",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "掌握污秽、腐蚀与污染等权柄。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "abyss_s1_00",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "chaos",
+          "radius": 5.74,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 1
+        },
+        {
+          "name": "污秽之触",
+          "kind": "damage",
+          "type": "active",
+          "desc": "序列1层次：触碰使目标迅速腐烂。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "abyss_s1_01",
+          "tags": [],
+          "icon": "ab_poison",
+          "element": "poison",
+          "radius": 1.64,
+          "fx": "damage",
+          "range": 12.4,
+          "power": 3.35,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 1
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "corrupt",
+            "desc": "腐化一切",
+            "weight": 1.5
+          },
+          {
+            "tag": "ritual",
+            "desc": "主持污秽的仪式",
+            "weight": 1.3
+          },
+          {
+            "tag": "command",
+            "desc": "统御污秽之民",
+            "weight": 1.2
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你身上有洗不掉的味道。所有人都在躲你。",
+      "recipe": {
+        "main": [
+          "污秽君王的冠",
+          "腐化的核心"
+        ],
+        "aux": [
+          "硫磺",
+          "黑蜡烛",
+          "无影之灯",
+          "血"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 770,
+        "atk": 202,
+        "spirit": 340,
+        "def": 142
+      },
+      "potion": {
+        "name": "污秽君王魔药",
+        "main": [
+          "污秽君王的冠",
+          "腐化的核心"
+        ],
+        "aux": [
+          "硫磺",
+          "黑蜡烛",
+          "无影之灯",
+          "血"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 26
+      },
+      "id": "abyss_s1",
+      "pathway": "pathway_abyss"
+    },
+    {
+      "seq": 0,
+      "name": "深渊",
+      "tier": "真神",
+      "effects": "深渊。罪恶、欲望与堕落的尽头。",
+      "abilities": [
+        {
+          "name": "深渊权柄",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "掌握堕落、诅咒与异类等权柄。",
+          "cooldown": 180.0,
+          "cost": 160.0,
+          "params": {},
+          "id": "abyss_s0_00",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "chaos",
+          "radius": 6.02,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 0
+        },
+        {
+          "name": "吞噬",
+          "kind": "damage",
+          "type": "active",
+          "desc": "序列0层次：打开深渊之口吞噬目标的存在。",
+          "cooldown": 180.0,
+          "cost": 160.0,
+          "params": {},
+          "id": "abyss_s0_01",
+          "tags": [],
+          "icon": "ab_curse",
+          "element": "chaos",
+          "radius": 1.72,
+          "fx": "damage",
+          "range": 13.2,
+          "power": 7.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 0
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "corrupt",
+            "desc": "让世界堕落",
+            "weight": 1.5
+          },
+          {
+            "tag": "ritual",
+            "desc": "主持深渊的仪式",
+            "weight": 1.5
+          },
+          {
+            "tag": "command",
+            "desc": "统御罪恶",
+            "weight": 1.3
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你成了深渊。所有堕落的东西最终都会回到你这里。",
+      "recipe": {
+        "main": [
+          "深渊的唯一性",
+          "罪恶的源头"
+        ],
+        "aux": [
+          "源堡的尘埃",
+          "硫磺",
+          "无影之灯",
+          "血"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 1320,
+        "atk": 351,
+        "spirit": 600,
+        "def": 247
+      },
+      "potion": {
+        "name": "深渊魔药",
+        "main": [
+          "深渊的唯一性",
+          "罪恶的源头"
+        ],
+        "aux": [
+          "源堡的尘埃",
+          "硫磺",
+          "无影之灯",
+          "血"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 28
+      },
+      "id": "abyss_s0",
+      "pathway": "pathway_abyss"
+    }
+  ],
+  "uniqueness": {
+    "id": "item_unique_abyss",
+    "name": "深渊途径的唯一性",
+    "desc": "一口向下生长的井。井口在缩小，井底在变大。",
+    "note": "原著未逐条给出唯一性的外形与能力细节，此处为游戏化呈现。"
+  }
+}

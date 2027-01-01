@@ -1,0 +1,1484 @@
+{
+  "id": "pathway_door",
+  "short": "door",
+  "name": "门途径",
+  "common_name": "学徒途径",
+  "tarot": "门",
+  "group": "secrets",
+  "group_name": "诡秘之主",
+  "sefirah": "源堡",
+  "sefirah_confidence": "高",
+  "god": "门",
+  "adjacent": [
+    "pathway_fool",
+    "pathway_error"
+  ],
+  "theme": "空间、门与旅行。以“门”连接一切地点，最终成为空间本身。",
+  "combat_style": "极致机动与放逐。用传送、封印与空间切割控制战场，几乎不可能被围住。",
+  "profile": {
+    "hp": 0.85,
+    "atk": 1.0,
+    "spirit": 1.35,
+    "def": 0.85
+  },
+  "source": "原著序列名 + 游戏化演绎",
+  "confidence": "高",
+  "sequences": [
+    {
+      "seq": 9,
+      "name": "学徒",
+      "tier": "低序列",
+      "effects": "能感知并短暂开启“门”，在近距离穿行；对空间与灵界有模糊的直觉。",
+      "abilities": [
+        {
+          "name": "开门",
+          "kind": "utility",
+          "type": "active",
+          "desc": "借助灵界的特殊，墙壁与大门都无法阻止其通过。",
+          "cooldown": 14.5,
+          "cost": 8.0,
+          "params": {},
+          "id": "door_s9_00",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "spatial",
+          "radius": 0.0,
+          "fx": "utility",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 9
+        },
+        {
+          "name": "法师流派",
+          "kind": "passive",
+          "type": "passive",
+          "desc": "追寻自由足迹的法师流派初始，神秘学基础扎实。",
+          "cooldown": 0.0,
+          "cost": 0.0,
+          "params": {},
+          "id": "door_s9_01",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "spatial",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 9
+        },
+        {
+          "name": "仪式魔法",
+          "kind": "ritual",
+          "type": "active",
+          "desc": "学徒能使用仪式魔法，借灵界与象征完成神秘仪式。",
+          "cooldown": 22,
+          "cost": 12,
+          "params": {},
+          "icon": "ab_ritual",
+          "element": "arcane",
+          "radius": 3.5,
+          "range": 7.0,
+          "fx": "ritual",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "power": 1.3,
+          "origin_seq": 9,
+          "id": "door_s9_02"
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "travel",
+            "desc": "以步行或乘车的方式真正走完一段路",
+            "weight": 1.0
+          },
+          {
+            "tag": "study",
+            "desc": "背诵、记录与整理知识",
+            "weight": 0.8
+          },
+          {
+            "tag": "craft",
+            "desc": "修理门锁、绘制门符",
+            "weight": 0.5
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你会开始在所有墙上看见门的轮廓，包括那些本来没有门的地方。",
+      "recipe": {
+        "main": [
+          "空间裂隙的碎屑",
+          "灵界灰雾凝露"
+        ],
+        "aux": [
+          "白蜡",
+          "银粉",
+          "铁粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 0,
+        "atk": 2,
+        "spirit": 7,
+        "def": 1
+      },
+      "potion": {
+        "name": "学徒魔药",
+        "main": [
+          "空间裂隙的碎屑",
+          "灵界灰雾凝露"
+        ],
+        "aux": [
+          "白蜡",
+          "银粉",
+          "铁粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 10
+      },
+      "id": "door_s9",
+      "pathway": "pathway_door"
+    },
+    {
+      "seq": 8,
+      "name": "戏法大师",
+      "tier": "低序列",
+      "effects": "掌握大量奇怪但不强力的戏法：障眼、短距瞬移、口袋空间。",
+      "abilities": [
+        {
+          "name": "造雾",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "在十五米范围内造出雾气。",
+          "cooldown": 18.0,
+          "cost": 12.0,
+          "params": {},
+          "id": "door_s8_00",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "water",
+          "radius": 3.5,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 8
+        },
+        {
+          "name": "刮风",
+          "kind": "damage",
+          "type": "active",
+          "desc": "相当于七八级大风的推力。",
+          "cooldown": 18.0,
+          "cost": 12.0,
+          "params": {},
+          "id": "door_s8_01",
+          "tags": [],
+          "icon": "ab_fire",
+          "element": "wind",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 6.8,
+          "power": 1.4,
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 8
+        },
+        {
+          "name": "闪光",
+          "kind": "debuff",
+          "type": "active",
+          "desc": "影响他人的视觉，强度比老旧型号的照相机刺目数倍。",
+          "cooldown": 18.0,
+          "cost": 12.0,
+          "params": {},
+          "id": "door_s8_02",
+          "tags": [],
+          "icon": "ab_curse",
+          "element": "light",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 6.8,
+          "power": 1.4,
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 8
+        },
+        {
+          "name": "冰冻",
+          "kind": "damage",
+          "type": "active",
+          "desc": "快速降温、凝霜或制造薄冰；射线有效距离不超过十米。",
+          "cooldown": 18.0,
+          "cost": 12.0,
+          "params": {},
+          "id": "door_s8_03",
+          "tags": [],
+          "icon": "ab_fire",
+          "element": "ice",
+          "radius": 1.5,
+          "fx": "control",
+          "range": 6.8,
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 8
+        },
+        {
+          "name": "电击",
+          "kind": "damage",
+          "type": "active",
+          "desc": "必须有介质传导的电流攻击，强度类似触电。",
+          "cooldown": 18.0,
+          "cost": 12.0,
+          "params": {},
+          "id": "door_s8_04",
+          "tags": [],
+          "icon": "ab_fire",
+          "element": "lightning",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 6.8,
+          "power": 1.4,
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 8
+        },
+        {
+          "name": "摔倒术",
+          "kind": "control",
+          "type": "active",
+          "desc": "制造一片半径五六米像抹了油脂的区域让人摔倒，或让指定目标脚下打滑。",
+          "cooldown": 18.0,
+          "cost": 12.0,
+          "params": {},
+          "id": "door_s8_05",
+          "tags": [],
+          "icon": "ab_chains",
+          "element": "arcane",
+          "radius": 1.5,
+          "fx": "control",
+          "range": 6.8,
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 8
+        },
+        {
+          "name": "黑幕",
+          "kind": "stealth",
+          "type": "active",
+          "desc": "如同魔术师，凭空创造一片无光的幕布用来隐藏事物。",
+          "cooldown": 14,
+          "cost": 10,
+          "params": {},
+          "icon": "ab_shadow",
+          "element": "shadow",
+          "radius": 0.0,
+          "range": 6.0,
+          "fx": "stealth",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 8,
+          "id": "door_s8_06"
+        },
+        {
+          "name": "点火",
+          "kind": "damage",
+          "type": "active",
+          "desc": "通过搓动手指的方式点燃身周三米的物品。",
+          "cooldown": 7,
+          "cost": 8,
+          "params": {},
+          "icon": "ab_fire",
+          "element": "fire",
+          "radius": 3.0,
+          "range": 4.0,
+          "fx": "damage",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "power": 1.35,
+          "origin_seq": 8,
+          "id": "door_s8_07"
+        },
+        {
+          "name": "巨响",
+          "kind": "control",
+          "type": "active",
+          "desc": "凭空制造巨大的声音，可以用来伪造爆炸，或干扰敌人注意力、听觉。",
+          "cooldown": 12,
+          "cost": 10,
+          "params": {},
+          "icon": "ab_chains",
+          "element": "sound",
+          "radius": 5.0,
+          "range": 6.0,
+          "fx": "control",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "power": 1.1,
+          "origin_seq": 8,
+          "id": "door_s8_08"
+        },
+        {
+          "name": "转移气体",
+          "kind": "dispel",
+          "type": "active",
+          "desc": "将有毒有害气体转移走，或转移去需要它们发挥作用的地方，距离不超过十五米。",
+          "cooldown": 12,
+          "cost": 8,
+          "params": {},
+          "icon": "ab_dispel",
+          "element": "air",
+          "radius": 0.0,
+          "range": 6.0,
+          "fx": "dispel",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "power": 1.0,
+          "origin_seq": 8,
+          "id": "door_s8_09"
+        },
+        {
+          "name": "驱物",
+          "kind": "damage",
+          "type": "active",
+          "desc": "让自身五米范围内的指定物品移动、弹跳。",
+          "cooldown": 6,
+          "cost": 6,
+          "params": {},
+          "icon": "ab_fire",
+          "element": "physical",
+          "radius": 1.5,
+          "range": 5.0,
+          "fx": "damage",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "power": 1.1,
+          "origin_seq": 8,
+          "id": "door_s8_10"
+        },
+        {
+          "name": "逃脱戏法",
+          "kind": "teleport",
+          "type": "active",
+          "desc": "通过道具、巨响、黑幕、闪光等方式转移目标注意力后，将自己的身影快速转移。",
+          "cooldown": 15,
+          "cost": 14,
+          "params": {},
+          "icon": "ab_portal",
+          "element": "spatial",
+          "radius": 0.0,
+          "range": 6.0,
+          "fx": "teleport",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 8,
+          "id": "door_s8_11"
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "perform",
+            "desc": "表演戏法，享受观众的惊讶",
+            "weight": 1.2
+          },
+          {
+            "tag": "travel",
+            "desc": "走陌生的路，记下每一扇门",
+            "weight": 0.7
+          },
+          {
+            "tag": "craft",
+            "desc": "制作戏法道具",
+            "weight": 0.5
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "戏法越熟练，你越难分辨哪些效果是真的。有一次你变出的鸽子没有再变回去。",
+      "recipe": {
+        "main": [
+          "戏法道具的残片",
+          "空间褶皱"
+        ],
+        "aux": [
+          "白蜡",
+          "银粉",
+          "彩纸"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 8,
+        "atk": 4,
+        "spirit": 11,
+        "def": 2
+      },
+      "potion": {
+        "name": "戏法大师魔药",
+        "main": [
+          "戏法道具的残片",
+          "空间褶皱"
+        ],
+        "aux": [
+          "白蜡",
+          "银粉",
+          "彩纸"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 12
+      },
+      "id": "door_s8",
+      "pathway": "pathway_door"
+    },
+    {
+      "seq": 7,
+      "name": "占星人",
+      "tier": "中序列",
+      "effects": "能通过星象读取命运走向，也能引下星辉灼烧敌人。",
+      "abilities": [
+        {
+          "name": "危险预感",
+          "kind": "passive",
+          "type": "passive",
+          "desc": "拥有较强灵性直觉，会出现危险预感，并能以此避开致命袭击。",
+          "cooldown": 0.0,
+          "cost": 0.0,
+          "params": {},
+          "id": "door_s7_00",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "spatial",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 7
+        },
+        {
+          "name": "占星术",
+          "kind": "divination",
+          "type": "active",
+          "desc": "使用占星术进行占卜，并拥有干扰能力。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "door_s7_01",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "spatial",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "干扰占卜",
+          "kind": "debuff",
+          "type": "active",
+          "desc": "干扰他人的占卜以及灵性直觉。",
+          "cooldown": 14,
+          "cost": 12,
+          "params": {},
+          "icon": "ab_curse",
+          "element": "arcane",
+          "radius": 0.0,
+          "range": 6.0,
+          "fx": "debuff",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 7,
+          "id": "door_s7_02"
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "divination",
+            "desc": "观测星象并记录",
+            "weight": 1.2
+          },
+          {
+            "tag": "study",
+            "desc": "研究天文与历法",
+            "weight": 0.9
+          },
+          {
+            "tag": "travel",
+            "desc": "在夜里赶路，辨认方向",
+            "weight": 0.5
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "星星开始对你说话。它们说的不是预言，是一些更古老、更疲惫的东西。",
+      "recipe": {
+        "main": [
+          "星辉碎片",
+          "陨铁的核"
+        ],
+        "aux": [
+          "银粉",
+          "星盐",
+          "白蜡"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 21,
+        "atk": 8,
+        "spirit": 20,
+        "def": 4
+      },
+      "potion": {
+        "name": "占星人魔药",
+        "main": [
+          "星辉碎片",
+          "陨铁的核"
+        ],
+        "aux": [
+          "银粉",
+          "星盐",
+          "白蜡"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 14
+      },
+      "id": "door_s7",
+      "pathway": "pathway_door"
+    },
+    {
+      "seq": 6,
+      "name": "记录官",
+      "tier": "中序列",
+      "effects": "能“记录”他人的能力并在之后复现，也能记录地点并随时返回。",
+      "abilities": [
+        {
+          "name": "记录",
+          "kind": "craft",
+          "type": "active",
+          "desc": "我来到，我看见，我记录：以精神为笔、灵体为纸，记录并存储目标使用的非凡能力。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "door_s6_00",
+          "tags": [],
+          "icon": "ab_book",
+          "element": "spatial",
+          "radius": 0.0,
+          "fx": "craft",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "占星术",
+          "kind": "divination",
+          "type": "active",
+          "desc": "序列6层面强化：使用占星术进行占卜，并拥有干扰能力。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "door_s6_01",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "spatial",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "原著规则：晋升后原能力随序列层面增强（本序列层面强化）",
+          "tier_boost": true,
+          "origin_seq": 7
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "study",
+            "desc": "抄录、整理、归档一切值得记录的东西",
+            "weight": 1.3
+          },
+          {
+            "tag": "observe",
+            "desc": "观察并记下他人的能力细节",
+            "weight": 0.9
+          },
+          {
+            "tag": "travel",
+            "desc": "为记录新的地点而远行",
+            "weight": 0.6
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你的记忆开始像档案柜一样排列。你会在不该翻的时候翻开某一格。",
+      "recipe": {
+        "main": [
+          "记录官的墨水",
+          "空间书页"
+        ],
+        "aux": [
+          "银粉",
+          "白蜡",
+          "苦艾",
+          "铁粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 42,
+        "atk": 14,
+        "spirit": 38,
+        "def": 8
+      },
+      "potion": {
+        "name": "记录官魔药",
+        "main": [
+          "记录官的墨水",
+          "空间书页"
+        ],
+        "aux": [
+          "银粉",
+          "白蜡",
+          "苦艾",
+          "铁粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 16
+      },
+      "id": "door_s6",
+      "pathway": "pathway_door"
+    },
+    {
+      "seq": 5,
+      "name": "旅行家",
+      "tier": "中序列",
+      "effects": "可以在灵界中长途穿行，随身携带远超常理的空间。",
+      "abilities": [
+        {
+          "name": "旅行家之门",
+          "kind": "teleport",
+          "type": "active",
+          "desc": "灵界穿梭，传送距离与效果随灵体强度提升。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "door_s5_00",
+          "tags": [],
+          "icon": "ab_portal",
+          "element": "spatial",
+          "radius": 0.0,
+          "fx": "teleport",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "闪现",
+          "kind": "movement",
+          "type": "active",
+          "desc": "于短距离内不断闪现，一个人制造出围攻的效果。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "door_s5_01",
+          "tags": [],
+          "icon": "ab_wind",
+          "element": "spatial",
+          "radius": 0.0,
+          "fx": "movement",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "无形之手",
+          "kind": "utility",
+          "type": "active",
+          "desc": "可于远处摄取物体。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "door_s5_02",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "spatial",
+          "radius": 0.0,
+          "fx": "utility",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "记录",
+          "kind": "craft",
+          "type": "active",
+          "desc": "可记录的半神层次非凡能力提升到四种，效果接近序列4。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "door_s5_03",
+          "tags": [],
+          "icon": "ab_book",
+          "element": "spatial",
+          "radius": 0.0,
+          "fx": "craft",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "travel",
+            "desc": "真正地旅行：走过陌生的土地，见过陌生的人",
+            "weight": 1.4
+          },
+          {
+            "tag": "explore",
+            "desc": "寻找没有记录在地图上的地方",
+            "weight": 0.9
+          },
+          {
+            "tag": "social",
+            "desc": "向当地人打听路与传闻",
+            "weight": 0.5
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": {
+        "required": false,
+        "recommended": true,
+        "name": "旅行家晋升仪式",
+        "steps": [
+          "于灵界深处四个完全不同，相隔很远的地方设立特殊坐标"
+        ],
+        "items": [],
+        "condition": "序列1至5的仪式用于稳定状态，存在替代方法；序列0必须完成成神仪式。",
+        "failure": "仪式不足会增加魔药失控风险。",
+        "source": "https://h5.if.qidian.com/h5/workSet/main?bookId=1010868264&albumId=131&catelogId=69153"
+      },
+      "loss_of_control": "你会不断想离开。哪怕家里很暖，门外的路也在叫你。",
+      "recipe": {
+        "main": [
+          "旅行家的罗盘",
+          "灵界路标"
+        ],
+        "aux": [
+          "银粉",
+          "星盐",
+          "白蜡",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 76,
+        "atk": 22,
+        "spirit": 61,
+        "def": 15
+      },
+      "potion": {
+        "name": "旅行家魔药",
+        "main": [
+          "旅行家的罗盘",
+          "灵界路标"
+        ],
+        "aux": [
+          "银粉",
+          "星盐",
+          "白蜡",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 18
+      },
+      "id": "door_s5",
+      "pathway": "pathway_door"
+    },
+    {
+      "seq": 4,
+      "name": "秘法师",
+      "tier": "圣者",
+      "effects": "可以封印空间、制造门之囚笼，也能用空间切割敌人。",
+      "abilities": [
+        {
+          "name": "守秘",
+          "kind": "stealth",
+          "type": "active",
+          "desc": "保守秘密，屏蔽感应。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "door_s4_00",
+          "tags": [],
+          "icon": "ab_shadow",
+          "element": "spatial",
+          "radius": 0.0,
+          "fx": "stealth",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "空间隐藏",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "把一片空间扭曲割开并隐藏其中一部分，只能通过门或解除隐藏出来。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "door_s4_01",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "spatial",
+          "radius": 4.9,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "幻化",
+          "kind": "teleport",
+          "type": "active",
+          "desc": "变成虚幻之门，本体出现在「门」的后方，与攻击处于两个世界。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "door_s4_02",
+          "tags": [],
+          "icon": "ab_portal",
+          "element": "spatial",
+          "radius": 0.0,
+          "fx": "teleport",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "放逐",
+          "kind": "control",
+          "type": "active",
+          "desc": "生成虚幻之门，把目标丢入时空乱流二十秒，危险与机遇并存。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "door_s4_03",
+          "tags": [],
+          "icon": "ab_chains",
+          "element": "spatial",
+          "radius": 2.1,
+          "fx": "control",
+          "range": 10.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "闪现",
+          "kind": "movement",
+          "type": "active",
+          "desc": "通过一条条星之虫分别发挥作用，更快地使用非凡能力。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "door_s4_04",
+          "tags": [],
+          "icon": "ab_wind",
+          "element": "spatial",
+          "radius": 0.0,
+          "fx": "movement",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "ritual",
+            "desc": "绘制并维护空间法阵",
+            "weight": 1.2
+          },
+          {
+            "tag": "craft",
+            "desc": "制作封印容器与门符",
+            "weight": 1.0
+          },
+          {
+            "tag": "study",
+            "desc": "研究空间结构",
+            "weight": 0.7
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": {
+        "required": false,
+        "recommended": true,
+        "name": "秘法师晋升仪式",
+        "steps": [
+          "要求晋升者封印一个半神层次的，有明确敌意的生物，越不借助外力，仪式效果越好，至于目标本身的位格，只要不低于半神就都可以，不会在实质上影响仪式。"
+        ],
+        "items": [],
+        "condition": "序列1至5的仪式用于稳定状态，存在替代方法；序列0必须完成成神仪式。",
+        "failure": "仪式不足会增加魔药失控风险。",
+        "source": "https://h5.if.qidian.com/h5/workSet/main?bookId=1010868264&albumId=131&catelogId=69153"
+      },
+      "loss_of_control": "你开始把人也当成可以关闭的门。关上之后就再也不想打开。",
+      "recipe": {
+        "main": [
+          "封印的钥匙",
+          "空间碎片"
+        ],
+        "aux": [
+          "银粉",
+          "白蜡",
+          "灰雾结晶",
+          "铁粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 136,
+        "atk": 38,
+        "spirit": 108,
+        "def": 27
+      },
+      "potion": {
+        "name": "秘法师魔药",
+        "main": [
+          "封印的钥匙",
+          "空间碎片"
+        ],
+        "aux": [
+          "银粉",
+          "白蜡",
+          "灰雾结晶",
+          "铁粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 20
+      },
+      "id": "door_s4",
+      "pathway": "pathway_door"
+    },
+    {
+      "seq": 3,
+      "name": "漫游者",
+      "tier": "圣者",
+      "effects": "可以在世界范围内漫游，几乎不受距离限制；也能成为“不属于这里”的人。",
+      "abilities": [
+        {
+          "name": "漫游",
+          "kind": "teleport",
+          "type": "active",
+          "desc": "灵界无法再困住漫游者，可进入星空、遨游星界、前往不同的星球。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "door_s3_00",
+          "tags": [],
+          "icon": "ab_portal",
+          "element": "spatial",
+          "radius": 0.0,
+          "fx": "teleport",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 3
+        },
+        {
+          "name": "灵界穿越",
+          "kind": "teleport",
+          "type": "active",
+          "desc": "灵界也无法再困住漫游者，穿越灵界与星界屏障。",
+          "cooldown": 14,
+          "cost": 22,
+          "params": {},
+          "icon": "ab_portal",
+          "element": "spatial",
+          "radius": 0.0,
+          "range": 6.0,
+          "fx": "teleport",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 3,
+          "id": "door_s3_01"
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "travel",
+            "desc": "去从未去过的地方",
+            "weight": 1.4
+          },
+          {
+            "tag": "explore",
+            "desc": "在陌生环境中生存下来",
+            "weight": 1.0
+          },
+          {
+            "tag": "social",
+            "desc": "融入当地人的生活",
+            "weight": 0.7
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你会渐渐不属于任何地方。回到故乡时，你会觉得自己才是外人。",
+      "recipe": {
+        "main": [
+          "远方的尘土",
+          "无名路标"
+        ],
+        "aux": [
+          "银粉",
+          "星盐",
+          "灰雾结晶",
+          "苦艾"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 221,
+        "atk": 60,
+        "spirit": 176,
+        "def": 47
+      },
+      "potion": {
+        "name": "漫游者魔药",
+        "main": [
+          "远方的尘土",
+          "无名路标"
+        ],
+        "aux": [
+          "银粉",
+          "星盐",
+          "灰雾结晶",
+          "苦艾"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 22
+      },
+      "id": "door_s3",
+      "pathway": "pathway_door"
+    },
+    {
+      "seq": 2,
+      "name": "旅法师",
+      "tier": "天使",
+      "effects": "能打开通往星界的门，将敌人放逐到空间夹缝。",
+      "abilities": [
+        {
+          "name": "象征符号转化",
+          "kind": "transform",
+          "type": "active",
+          "desc": "让自己转化为象征符号，从而有效地利用星界前往不同星球、不同世界。",
+          "cooldown": 50.0,
+          "cost": 55.0,
+          "params": {},
+          "id": "door_s2_00",
+          "tags": [],
+          "icon": "ab_transform",
+          "element": "spatial",
+          "radius": 0.0,
+          "fx": "transform",
+          "range": 0.0,
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 2
+        },
+        {
+          "name": "漫游",
+          "kind": "teleport",
+          "type": "active",
+          "desc": "序列2层面强化：灵界无法再困住漫游者，可进入星空、遨游星界、前往不同的星球。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "door_s2_01",
+          "tags": [],
+          "icon": "ab_portal",
+          "element": "spatial",
+          "radius": 0.0,
+          "fx": "teleport",
+          "range": 0.0,
+          "source_note": "原著规则：晋升后原能力随序列层面增强（本序列层面强化）",
+          "tier_boost": true,
+          "origin_seq": 3
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "travel",
+            "desc": "在星界与灵界之间往来",
+            "weight": 1.3
+          },
+          {
+            "tag": "study",
+            "desc": "绘制星界地图",
+            "weight": 1.0
+          },
+          {
+            "tag": "ritual",
+            "desc": "举行开启星门的仪式",
+            "weight": 0.8
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": {
+        "required": false,
+        "recommended": true,
+        "name": "旅法师晋升仪式",
+        "steps": [
+          "在这个星球外的九个地方留下传说"
+        ],
+        "items": [],
+        "condition": "序列1至5的仪式用于稳定状态，存在替代方法；序列0必须完成成神仪式。",
+        "failure": "仪式不足会增加魔药失控风险。",
+        "source": "https://h5.if.qidian.com/h5/workSet/main?bookId=1010868264&albumId=131&catelogId=69153"
+      },
+      "loss_of_control": "你会在睡觉时无意识地打开门。醒来时脚上沾着别处的雪。",
+      "recipe": {
+        "main": [
+          "星界的门轴",
+          "门之领域核心"
+        ],
+        "aux": [
+          "星盐",
+          "灰雾结晶",
+          "银粉",
+          "黑蜡烛"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 357,
+        "atk": 95,
+        "spirit": 284,
+        "def": 76
+      },
+      "potion": {
+        "name": "旅法师魔药",
+        "main": [
+          "星界的门轴",
+          "门之领域核心"
+        ],
+        "aux": [
+          "星盐",
+          "灰雾结晶",
+          "银粉",
+          "黑蜡烛"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 24
+      },
+      "id": "door_s2",
+      "pathway": "pathway_door"
+    },
+    {
+      "seq": 1,
+      "name": "星之匙",
+      "tier": "天使",
+      "effects": "能开启一切被封闭之物——门、封印、心防、乃至世界本身。",
+      "abilities": [
+        {
+          "name": "定位权柄",
+          "kind": "divination",
+          "type": "active",
+          "desc": "拥有定位的权柄。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "door_s1_00",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "spatial",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 1
+        },
+        {
+          "name": "时空迷宫",
+          "kind": "control",
+          "type": "active",
+          "desc": "时间就是空间，空间就是时间；制造出时间混乱或空间循环的迷宫困住敌人。",
+          "cooldown": 18,
+          "cost": 30,
+          "params": {},
+          "icon": "ab_chains",
+          "element": "spatial",
+          "radius": 6.0,
+          "range": 10.0,
+          "fx": "control",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "power": 1.5,
+          "origin_seq": 1,
+          "id": "door_s1_01"
+        },
+        {
+          "name": "空间破碎",
+          "kind": "damage",
+          "type": "active",
+          "desc": "又称重力操纵，利用星辰的力量弯曲破碎一片空间。",
+          "cooldown": 16,
+          "cost": 32,
+          "params": {},
+          "icon": "ab_fire",
+          "element": "spatial",
+          "radius": 5.0,
+          "range": 10.0,
+          "fx": "damage",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "power": 3.2,
+          "origin_seq": 1,
+          "id": "door_s1_02"
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "travel",
+            "desc": "为他人打开道路",
+            "weight": 1.2
+          },
+          {
+            "tag": "ritual",
+            "desc": "开启被封印的古老之门",
+            "weight": 1.2
+          },
+          {
+            "tag": "study",
+            "desc": "研究封印与门的本质",
+            "weight": 0.8
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你已经能打开任何门。问题是你开始怀疑，有些门本来就不该被打开。",
+      "recipe": {
+        "main": [
+          "星之匙的原型",
+          "未开启之门"
+        ],
+        "aux": [
+          "星盐",
+          "灰雾结晶",
+          "无影之灯",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 595,
+        "atk": 150,
+        "spirit": 459,
+        "def": 128
+      },
+      "potion": {
+        "name": "星之匙魔药",
+        "main": [
+          "星之匙的原型",
+          "未开启之门"
+        ],
+        "aux": [
+          "星盐",
+          "灰雾结晶",
+          "无影之灯",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 26
+      },
+      "id": "door_s1",
+      "pathway": "pathway_door"
+    },
+    {
+      "seq": 0,
+      "name": "门",
+      "tier": "真神",
+      "effects": "门。空间与封印的化身，一切距离对它而言都不存在。",
+      "abilities": [
+        {
+          "name": "门之权柄",
+          "kind": "control",
+          "type": "active",
+          "desc": "打开或关上整个世界所有与「门」这个概念相关的事物。",
+          "cooldown": 180.0,
+          "cost": 160.0,
+          "params": {},
+          "id": "door_s0_00",
+          "tags": [],
+          "icon": "ab_chains",
+          "element": "spatial",
+          "radius": 2.58,
+          "fx": "control",
+          "range": 13.2,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 0
+        },
+        {
+          "name": "空间牢笼",
+          "kind": "control",
+          "type": "active",
+          "desc": "凭空制造空间牢笼。",
+          "cooldown": 180.0,
+          "cost": 160.0,
+          "params": {},
+          "id": "door_s0_01",
+          "tags": [],
+          "icon": "ab_chains",
+          "element": "spatial",
+          "radius": 2.58,
+          "fx": "control",
+          "range": 13.2,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 0
+        },
+        {
+          "name": "空间坍塌",
+          "kind": "damage",
+          "type": "active",
+          "desc": "令空间退化与毁灭，目标随周围虚空坍塌并被幽黑吞没。",
+          "cooldown": 180.0,
+          "cost": 160.0,
+          "params": {},
+          "id": "door_s0_02",
+          "tags": [],
+          "icon": "ab_rift",
+          "element": "spatial",
+          "radius": 1.72,
+          "fx": "damage",
+          "range": 13.2,
+          "power": 7.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 0
+        },
+        {
+          "name": "概念化",
+          "kind": "transform",
+          "type": "active",
+          "desc": "化作星门、漫游、星界通道、钥匙与门等象征的集合体。",
+          "cooldown": 180.0,
+          "cost": 160.0,
+          "params": {},
+          "id": "door_s0_03",
+          "tags": [],
+          "icon": "ab_transform",
+          "element": "spatial",
+          "radius": 0.0,
+          "fx": "transform",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 0
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "ritual",
+            "desc": "主持与空间、封印相关的仪式",
+            "weight": 1.5
+          },
+          {
+            "tag": "travel",
+            "desc": "亲自走遍世界的每一扇门",
+            "weight": 1.2
+          },
+          {
+            "tag": "study",
+            "desc": "理解空间的本质",
+            "weight": 1.0
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你成了门本身。有人推开你，去了另一个地方，而你再也关不上。",
+      "recipe": {
+        "main": [
+          "门之唯一性",
+          "星界轴心"
+        ],
+        "aux": [
+          "源堡的尘埃",
+          "星盐",
+          "无影之灯",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 1020,
+        "atk": 260,
+        "spirit": 810,
+        "def": 221
+      },
+      "potion": {
+        "name": "门魔药",
+        "main": [
+          "门之唯一性",
+          "星界轴心"
+        ],
+        "aux": [
+          "源堡的尘埃",
+          "星盐",
+          "无影之灯",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 28
+      },
+      "id": "door_s0",
+      "pathway": "pathway_door"
+    }
+  ],
+  "uniqueness": {
+    "id": "item_unique_door",
+    "name": "门途径的唯一性",
+    "desc": "一扇没有门框的门。推开它的人会忘记自己从哪里来。",
+    "note": "原著未逐条给出唯一性的外形与能力细节，此处为游戏化呈现。"
+  }
+}

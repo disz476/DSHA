@@ -1,0 +1,1225 @@
+{
+  "id": "pathway_error",
+  "short": "error",
+  "name": "错误途径",
+  "common_name": "偷盗者途径",
+  "tarot": "错误",
+  "group": "secrets",
+  "group_name": "诡秘之主",
+  "sefirah": "源堡",
+  "sefirah_confidence": "高",
+  "god": "错误",
+  "adjacent": [
+    "pathway_fool",
+    "pathway_door"
+  ],
+  "theme": "偷窃、欺骗与漏洞。偷走别人的东西、能力、时间，最终成为世界的一个“错误”。",
+  "combat_style": "高爆发 + 资源窃取。靠偷取能力与增益滚雪球，用寄生与替身规避死亡。",
+  "profile": {
+    "hp": 0.9,
+    "atk": 1.15,
+    "spirit": 1.1,
+    "def": 0.85
+  },
+  "source": "原著序列名 + 游戏化演绎",
+  "confidence": "高",
+  "sequences": [
+    {
+      "seq": 9,
+      "name": "偷盗者",
+      "tier": "低序列",
+      "effects": "手指灵巧异常，能在不被察觉的情况下取走财物；对“所有物”的边界有奇特的感知。",
+      "abilities": [
+        {
+          "name": "窃取",
+          "kind": "steal",
+          "type": "active",
+          "desc": "轻松窃取走目标口袋内的物品而不被发现。",
+          "cooldown": 14.5,
+          "cost": 8.0,
+          "params": {
+            "copy": true
+          },
+          "id": "error_s9_00",
+          "tags": [],
+          "icon": "ab_steal",
+          "element": "chaos",
+          "radius": 1.0,
+          "fx": "steal",
+          "range": 6.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 9
+        },
+        {
+          "name": "敏捷之手",
+          "kind": "buff",
+          "type": "active",
+          "desc": "主动激发：提升手腕和指头的稳定性与灵活度，以速度快、敏捷高著称。",
+          "cooldown": 18.0,
+          "cost": 10.0,
+          "params": {},
+          "id": "error_s9_01",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "chaos",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "原著设定集 / 小说正文及诡秘 Wiki 能力条目（官方设定集未单列编号）（原著身体/感知特质做成可主动激发）",
+          "origin_seq": 9
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "steal",
+            "desc": "偷走不属于自己的东西",
+            "weight": 1.3
+          },
+          {
+            "tag": "stealth",
+            "desc": "在不被发现的情况下行动",
+            "weight": 0.8
+          },
+          {
+            "tag": "trade",
+            "desc": "在黑市销赃、打听行情",
+            "weight": 0.6
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你的手会自己伸出去。有时候你偷到的东西，你根本不记得想要。",
+      "recipe": {
+        "main": [
+          "窃贼的指骨",
+          "影线"
+        ],
+        "aux": [
+          "铁粉",
+          "白蜡",
+          "苦艾"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 0,
+        "atk": 2,
+        "spirit": 6,
+        "def": 1
+      },
+      "potion": {
+        "name": "偷盗者魔药",
+        "main": [
+          "窃贼的指骨",
+          "影线"
+        ],
+        "aux": [
+          "铁粉",
+          "白蜡",
+          "苦艾"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 10
+      },
+      "id": "error_s9",
+      "pathway": "pathway_error"
+    },
+    {
+      "seq": 8,
+      "name": "诈骗师",
+      "tier": "低序列",
+      "effects": "言语具有令人信服的力量，能让人自愿交出东西、相信谎言。",
+      "abilities": [
+        {
+          "name": "欺诈",
+          "kind": "mind",
+          "type": "active",
+          "desc": "以欺诈别人为乐，用谎言误导目标的判断。",
+          "cooldown": 18.0,
+          "cost": 12.0,
+          "params": {},
+          "id": "error_s8_00",
+          "tags": [],
+          "icon": "ab_mind",
+          "element": "chaos",
+          "radius": 2.0,
+          "fx": "mind",
+          "range": 6.8,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 8
+        },
+        {
+          "name": "窃取",
+          "kind": "steal",
+          "type": "active",
+          "desc": "序列8层面强化：轻松窃取走目标口袋内的物品而不被发现。",
+          "cooldown": 14.5,
+          "cost": 8.0,
+          "params": {
+            "copy": true
+          },
+          "id": "error_s8_01",
+          "tags": [],
+          "icon": "ab_steal",
+          "element": "chaos",
+          "radius": 1.1,
+          "fx": "steal",
+          "range": 6.0,
+          "source_note": "原著规则：晋升后原能力随序列层面增强（本序列层面强化）",
+          "tier_boost": true,
+          "origin_seq": 9
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "deceive",
+            "desc": "成功骗过一个人，且对方深信不疑",
+            "weight": 1.3
+          },
+          {
+            "tag": "social",
+            "desc": "混入不该进入的场合",
+            "weight": 0.8
+          },
+          {
+            "tag": "trade",
+            "desc": "做成一笔不干净的买卖",
+            "weight": 0.6
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你说谎时不再心跳加速。你开始怀疑，自己是不是也在骗自己。",
+      "recipe": {
+        "main": [
+          "骗子的面具",
+          "假契约"
+        ],
+        "aux": [
+          "白蜡",
+          "银粉",
+          "彩纸",
+          "苦艾"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 9,
+        "atk": 5,
+        "spirit": 9,
+        "def": 2
+      },
+      "potion": {
+        "name": "诈骗师魔药",
+        "main": [
+          "骗子的面具",
+          "假契约"
+        ],
+        "aux": [
+          "白蜡",
+          "银粉",
+          "彩纸",
+          "苦艾"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 12
+      },
+      "id": "error_s8",
+      "pathway": "pathway_error"
+    },
+    {
+      "seq": 7,
+      "name": "解密学者",
+      "tier": "中序列",
+      "effects": "能看穿密码、机关与谎言的结构，也能找到任何防御的薄弱点。",
+      "abilities": [
+        {
+          "name": "神秘学解析",
+          "kind": "divination",
+          "type": "active",
+          "desc": "从蛛丝马迹还原神秘学事件的真相，或预见事情的发展。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "error_s7_00",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "chaos",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "解析梦境",
+          "kind": "divination",
+          "type": "active",
+          "desc": "解析梦境、幻象等诸多谜团。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "error_s7_01",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "chaos",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "解析寻踪",
+          "kind": "divination",
+          "type": "active",
+          "desc": "通过解析找出敌人的方位。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "error_s7_02",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "chaos",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "灵性直觉",
+          "kind": "passive",
+          "type": "passive",
+          "desc": "灵性直觉增强，观察、联想与推导能力提升。",
+          "cooldown": 0.0,
+          "cost": 0.0,
+          "params": {},
+          "id": "error_s7_03",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "chaos",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "study",
+            "desc": "破译密码与古老文字",
+            "weight": 1.3
+          },
+          {
+            "tag": "observe",
+            "desc": "观察并分析他人的行为模式",
+            "weight": 0.9
+          },
+          {
+            "tag": "craft",
+            "desc": "设计机关与谜题",
+            "weight": 0.5
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你开始在所有事物里寻找规律。有时候规律会回看你。",
+      "recipe": {
+        "main": [
+          "解密者的透镜",
+          "密码轮盘"
+        ],
+        "aux": [
+          "银粉",
+          "白蜡",
+          "铁粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 22,
+        "atk": 9,
+        "spirit": 16,
+        "def": 4
+      },
+      "potion": {
+        "name": "解密学者魔药",
+        "main": [
+          "解密者的透镜",
+          "密码轮盘"
+        ],
+        "aux": [
+          "银粉",
+          "白蜡",
+          "铁粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 14
+      },
+      "id": "error_s7",
+      "pathway": "pathway_error"
+    },
+    {
+      "seq": 6,
+      "name": "盗火人",
+      "tier": "中序列",
+      "effects": "能“盗取”他人正在使用的非凡能力，短暂据为己有。",
+      "abilities": [
+        {
+          "name": "窃取非凡能力",
+          "kind": "steal",
+          "type": "active",
+          "desc": "窃取五十米内某个目标的一项非凡能力，十分钟内被窃取者失去该能力。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {
+            "copy": true
+          },
+          "id": "error_s6_00",
+          "tags": [],
+          "icon": "ab_steal",
+          "element": "chaos",
+          "radius": 1.0,
+          "fx": "steal",
+          "range": 8.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "窃取精神污染",
+          "kind": "dispel",
+          "type": "active",
+          "desc": "把神奇物品中的精神污染视作非凡能力的一种而窃取。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "error_s6_01",
+          "tags": [],
+          "icon": "ab_dispel",
+          "element": "chaos",
+          "radius": 3.0,
+          "fx": "dispel",
+          "range": 8.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "steal",
+            "desc": "偷走他人的能力或成果",
+            "weight": 1.3
+          },
+          {
+            "tag": "craft",
+            "desc": "研究并复刻他人的手艺",
+            "weight": 0.8
+          },
+          {
+            "tag": "study",
+            "desc": "分析非凡能力的结构",
+            "weight": 0.6
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你偷来的火不肯熄灭。它在你的骨头里烧，提醒你它不属于你。",
+      "recipe": {
+        "main": [
+          "盗来的火种",
+          "灰烬之手"
+        ],
+        "aux": [
+          "硫磺",
+          "松脂",
+          "银粉",
+          "黑蜡烛"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 45,
+        "atk": 16,
+        "spirit": 31,
+        "def": 8
+      },
+      "potion": {
+        "name": "盗火人魔药",
+        "main": [
+          "盗来的火种",
+          "灰烬之手"
+        ],
+        "aux": [
+          "硫磺",
+          "松脂",
+          "银粉",
+          "黑蜡烛"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 16
+      },
+      "id": "error_s6",
+      "pathway": "pathway_error"
+    },
+    {
+      "seq": 5,
+      "name": "窃梦家",
+      "tier": "中序列",
+      "effects": "能潜入他人的梦境，偷走记忆、秘密与睡眠。",
+      "abilities": [
+        {
+          "name": "窃取梦境",
+          "kind": "steal",
+          "type": "active",
+          "desc": "拿走别人的理想和梦境。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "error_s5_00",
+          "tags": [],
+          "icon": "ab_steal",
+          "element": "chaos",
+          "radius": 1.0,
+          "fx": "steal",
+          "range": 9.2,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "窃取记忆",
+          "kind": "steal",
+          "type": "active",
+          "desc": "偷走别人的记忆。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "error_s5_01",
+          "tags": [],
+          "icon": "ab_steal",
+          "element": "chaos",
+          "radius": 1.0,
+          "fx": "steal",
+          "range": 9.2,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "偷走想法",
+          "kind": "control",
+          "type": "active",
+          "desc": "偷掉对方正要付诸实践的想法，使其出现短暂的呆滞。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "error_s5_02",
+          "tags": [],
+          "icon": "ab_chains",
+          "element": "chaos",
+          "radius": 1.5,
+          "fx": "control",
+          "range": 9.2,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "dream",
+            "desc": "进入并操纵他人的梦",
+            "weight": 1.4
+          },
+          {
+            "tag": "steal",
+            "desc": "偷走别人的秘密",
+            "weight": 1.0
+          },
+          {
+            "tag": "study",
+            "desc": "记录梦境的内容",
+            "weight": 0.6
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你开始怀疑自己醒着。你偷来的梦里，有人叫出了你的真名。",
+      "recipe": {
+        "main": [
+          "梦的碎片",
+          "窃来的记忆"
+        ],
+        "aux": [
+          "苦艾",
+          "黑蜡烛",
+          "银粉",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 81,
+        "atk": 25,
+        "spirit": 50,
+        "def": 15
+      },
+      "potion": {
+        "name": "窃梦家魔药",
+        "main": [
+          "梦的碎片",
+          "窃来的记忆"
+        ],
+        "aux": [
+          "苦艾",
+          "黑蜡烛",
+          "银粉",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 18
+      },
+      "id": "error_s5",
+      "pathway": "pathway_error"
+    },
+    {
+      "seq": 4,
+      "name": "寄生者",
+      "tier": "圣者",
+      "effects": "能寄生在他人的灵体上，共享其感官与生命，并在其死后接管身体。",
+      "abilities": [
+        {
+          "name": "初步寄生",
+          "kind": "stealth",
+          "type": "active",
+          "desc": "寄生于宿主体内隐藏自身并恢复伤势，能看见、听见宿主所见所闻。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "error_s4_00",
+          "tags": [],
+          "icon": "ab_shadow",
+          "element": "chaos",
+          "radius": 0.0,
+          "fx": "stealth",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "深层寄生",
+          "kind": "puppeteer",
+          "type": "active",
+          "desc": "与宿主灵体近乎融合，监听其想法并主动接管身体。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "error_s4_01",
+          "tags": [],
+          "icon": "ab_puppet",
+          "element": "chaos",
+          "radius": 2.1,
+          "fx": "puppeteer",
+          "range": 10.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "窃取概念",
+          "kind": "steal",
+          "type": "active",
+          "desc": "窃取位置、距离等概念上的东西，在战斗中达到匪夷所思的效果。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "error_s4_02",
+          "tags": [],
+          "icon": "ab_steal",
+          "element": "chaos",
+          "radius": 1.4,
+          "fx": "steal",
+          "range": 10.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "stealth",
+            "desc": "在他人身边潜伏而不被发现",
+            "weight": 1.3
+          },
+          {
+            "tag": "deceive",
+            "desc": "以他人的身份生活",
+            "weight": 1.0
+          },
+          {
+            "tag": "observe",
+            "desc": "从寄生对象身上学习",
+            "weight": 0.7
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你会在别人的身体里醒来，然后花一整天确认哪一个才是自己。",
+      "recipe": {
+        "main": [
+          "寄生者的卵",
+          "替身皮囊"
+        ],
+        "aux": [
+          "灰雾结晶",
+          "黑蜡烛",
+          "银粉",
+          "苦艾"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 144,
+        "atk": 44,
+        "spirit": 88,
+        "def": 27
+      },
+      "potion": {
+        "name": "寄生者魔药",
+        "main": [
+          "寄生者的卵",
+          "替身皮囊"
+        ],
+        "aux": [
+          "灰雾结晶",
+          "黑蜡烛",
+          "银粉",
+          "苦艾"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 20
+      },
+      "id": "error_s4",
+      "pathway": "pathway_error"
+    },
+    {
+      "seq": 3,
+      "name": "欺瞒导师",
+      "tier": "圣者",
+      "effects": "能让谎言成为短暂的真实，能篡改他人对因果的认知。",
+      "abilities": [
+        {
+          "name": "欺瞒",
+          "kind": "mind",
+          "type": "active",
+          "desc": "误导敌人使其判断出错，甚至能够对自然规则进行欺诈。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "error_s3_00",
+          "tags": [],
+          "icon": "ab_mind",
+          "element": "chaos",
+          "radius": 2.96,
+          "fx": "mind",
+          "range": 10.8,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 3
+        },
+        {
+          "name": "初步寄生",
+          "kind": "stealth",
+          "type": "active",
+          "desc": "序列3层面强化：寄生于宿主体内隐藏自身并恢复伤势，能看见、听见宿主所见所闻。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "error_s3_01",
+          "tags": [],
+          "icon": "ab_shadow",
+          "element": "chaos",
+          "radius": 0.0,
+          "fx": "stealth",
+          "range": 0.0,
+          "source_note": "原著规则：晋升后原能力随序列层面增强（本序列层面强化）",
+          "tier_boost": true,
+          "origin_seq": 4
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "deceive",
+            "desc": "让一个谎言被广泛相信",
+            "weight": 1.4
+          },
+          {
+            "tag": "social",
+            "desc": "以导师身份传授（错误的）知识",
+            "weight": 0.9
+          },
+          {
+            "tag": "study",
+            "desc": "研究语言与规则的本质",
+            "weight": 0.6
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你不再确定什么是真的。你只知道，你说出口的东西会变成真的。",
+      "recipe": {
+        "main": [
+          "谎言的天平",
+          "伪证的印章"
+        ],
+        "aux": [
+          "银粉",
+          "黑蜡烛",
+          "白蜡",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 234,
+        "atk": 69,
+        "spirit": 143,
+        "def": 47
+      },
+      "potion": {
+        "name": "欺瞒导师魔药",
+        "main": [
+          "谎言的天平",
+          "伪证的印章"
+        ],
+        "aux": [
+          "银粉",
+          "黑蜡烛",
+          "白蜡",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 22
+      },
+      "id": "error_s3",
+      "pathway": "pathway_error"
+    },
+    {
+      "seq": 2,
+      "name": "命运木马",
+      "tier": "天使",
+      "effects": "能把别人的命运与自己的交换，能在因果层面“寄生”。",
+      "abilities": [
+        {
+          "name": "命运嫁接",
+          "kind": "steal",
+          "type": "active",
+          "desc": "把目标之后一段时间的命运嫁接到自己身上，并把自己的未来嫁接给对方。",
+          "cooldown": 50.0,
+          "cost": 55.0,
+          "params": {},
+          "id": "error_s2_00",
+          "tags": [],
+          "icon": "ab_steal",
+          "element": "chaos",
+          "radius": 1.56,
+          "fx": "steal",
+          "range": 11.6,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 2
+        },
+        {
+          "name": "窃取身份",
+          "kind": "steal",
+          "type": "active",
+          "desc": "窃取他人命运，顶替别人身份出现。",
+          "cooldown": 50.0,
+          "cost": 55.0,
+          "params": {},
+          "id": "error_s2_01",
+          "tags": [],
+          "icon": "ab_steal",
+          "element": "chaos",
+          "radius": 1.56,
+          "fx": "steal",
+          "range": 11.6,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 2
+        },
+        {
+          "name": "无运者",
+          "kind": "curse",
+          "type": "active",
+          "desc": "使目标与现实世界的一切失去关联，一点点死去。",
+          "cooldown": 50.0,
+          "cost": 55.0,
+          "params": {},
+          "id": "error_s2_02",
+          "tags": [],
+          "icon": "ab_curse",
+          "element": "chaos",
+          "radius": 3.12,
+          "fx": "curse",
+          "range": 11.6,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 2
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "deceive",
+            "desc": "在命运层面制造一次“意外”",
+            "weight": 1.3
+          },
+          {
+            "tag": "gamble",
+            "desc": "以命运为赌注",
+            "weight": 1.0
+          },
+          {
+            "tag": "steal",
+            "desc": "偷走本该属于别人的机会",
+            "weight": 1.0
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你会忘记哪些好运本来属于别人。你只知道，它们现在是你的。",
+      "recipe": {
+        "main": [
+          "命运的木马",
+          "交换的筹码"
+        ],
+        "aux": [
+          "灰雾结晶",
+          "黑蜡烛",
+          "星盐",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 378,
+        "atk": 109,
+        "spirit": 231,
+        "def": 76
+      },
+      "potion": {
+        "name": "命运木马魔药",
+        "main": [
+          "命运的木马",
+          "交换的筹码"
+        ],
+        "aux": [
+          "灰雾结晶",
+          "黑蜡烛",
+          "星盐",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 24
+      },
+      "id": "error_s2",
+      "pathway": "pathway_error"
+    },
+    {
+      "seq": 1,
+      "name": "时之虫",
+      "tier": "天使",
+      "effects": "时间在你身上像虫子一样爬行。你能偷走时间、分裂成许多个自己。",
+      "abilities": [
+        {
+          "name": "窃取时间",
+          "kind": "steal",
+          "type": "active",
+          "desc": "短暂窃取时间、锚与权柄。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "error_s1_00",
+          "tags": [],
+          "icon": "ab_steal",
+          "element": "chaos",
+          "radius": 1.64,
+          "fx": "steal",
+          "range": 12.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 1
+        },
+        {
+          "name": "时间缓速",
+          "kind": "debuff",
+          "type": "active",
+          "desc": "让物体的时间变得缓慢或加速流逝。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "error_s1_01",
+          "tags": [],
+          "icon": "ab_curse",
+          "element": "chaos",
+          "radius": 3.28,
+          "fx": "debuff",
+          "range": 12.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 1
+        },
+        {
+          "name": "衰老",
+          "kind": "debuff",
+          "type": "active",
+          "desc": "让目标流逝大量生命，进入衰老状态。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "error_s1_02",
+          "tags": [],
+          "icon": "ab_curse",
+          "element": "chaos",
+          "radius": 3.28,
+          "fx": "debuff",
+          "range": 12.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 1
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "steal",
+            "desc": "偷走时间本身",
+            "weight": 1.4
+          },
+          {
+            "tag": "study",
+            "desc": "研究时间的结构",
+            "weight": 1.0
+          },
+          {
+            "tag": "ritual",
+            "desc": "进行与时间有关的仪式",
+            "weight": 0.8
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你会在昨天醒来，记得明天发生的事。你不知道哪一个才是真的。",
+      "recipe": {
+        "main": [
+          "时之虫的蜕壳",
+          "凝固的秒针"
+        ],
+        "aux": [
+          "灰雾结晶",
+          "星盐",
+          "无影之灯",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 630,
+        "atk": 172,
+        "spirit": 374,
+        "def": 128
+      },
+      "potion": {
+        "name": "时之虫魔药",
+        "main": [
+          "时之虫的蜕壳",
+          "凝固的秒针"
+        ],
+        "aux": [
+          "灰雾结晶",
+          "星盐",
+          "无影之灯",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 26
+      },
+      "id": "error_s1",
+      "pathway": "pathway_error"
+    },
+    {
+      "seq": 0,
+      "name": "错误",
+      "tier": "真神",
+      "effects": "错误。世界的一个 bug：盗窃、篡改与漏洞的化身。",
+      "abilities": [
+        {
+          "name": "错误权柄",
+          "kind": "curse",
+          "type": "active",
+          "desc": "所有错误的化身：逻辑矛盾、规则漏洞与相似性皆可被利用。",
+          "cooldown": 180.0,
+          "cost": 160.0,
+          "params": {},
+          "id": "error_s0_00",
+          "tags": [],
+          "icon": "ab_curse",
+          "element": "chaos",
+          "radius": 3.44,
+          "fx": "curse",
+          "range": 13.2,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 0
+        },
+        {
+          "name": "顶替成神",
+          "kind": "ritual",
+          "type": "active",
+          "desc": "在别人的成神仪式上，顶替祂的位置。",
+          "cooldown": 180.0,
+          "cost": 160.0,
+          "params": {},
+          "id": "error_s0_01",
+          "tags": [],
+          "icon": "ab_ritual",
+          "element": "chaos",
+          "radius": 0.0,
+          "fx": "ritual",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 0
+        },
+        {
+          "name": "错误神国",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "以神国形式构筑一个充满「错误」的环境。",
+          "cooldown": 180.0,
+          "cost": 160.0,
+          "params": {},
+          "id": "error_s0_02",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "chaos",
+          "radius": 6.02,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 0
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "steal",
+            "desc": "偷走不该属于凡人的东西",
+            "weight": 1.5
+          },
+          {
+            "tag": "deceive",
+            "desc": "欺骗世界本身",
+            "weight": 1.2
+          },
+          {
+            "tag": "ritual",
+            "desc": "举行篡改规则的仪式",
+            "weight": 1.0
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": {
+        "required": true,
+        "recommended": true,
+        "name": "错误晋升仪式",
+        "steps": [
+          "在别人的成神仪式上，顶替祂的位置。"
+        ],
+        "items": [],
+        "condition": "序列1至5的仪式用于稳定状态，存在替代方法；序列0必须完成成神仪式。",
+        "failure": "仪式不足会增加魔药失控风险。",
+        "source": "https://h5.if.qidian.com/h5/workSet/main?bookId=1010868264&albumId=131&catelogId=69153"
+      },
+      "loss_of_control": "你成了世界的错误。世界会不断尝试修正你，而你只需要一直错下去。",
+      "recipe": {
+        "main": [
+          "错误的唯一性",
+          "时间的碎片"
+        ],
+        "aux": [
+          "源堡的尘埃",
+          "星盐",
+          "无影之灯",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 1080,
+        "atk": 299,
+        "spirit": 660,
+        "def": 221
+      },
+      "potion": {
+        "name": "错误魔药",
+        "main": [
+          "错误的唯一性",
+          "时间的碎片"
+        ],
+        "aux": [
+          "源堡的尘埃",
+          "星盐",
+          "无影之灯",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 28
+      },
+      "id": "error_s0",
+      "pathway": "pathway_error"
+    }
+  ],
+  "uniqueness": {
+    "id": "item_unique_error",
+    "name": "错误途径的唯一性",
+    "desc": "一枚两面都是正面的硬币。它从不落地，只在被看见时翻转。",
+    "note": "原著未逐条给出唯一性的外形与能力细节，此处为游戏化呈现。"
+  }
+}

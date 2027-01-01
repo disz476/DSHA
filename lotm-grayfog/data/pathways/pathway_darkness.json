@@ -1,0 +1,1137 @@
+{
+  "id": "pathway_darkness",
+  "short": "darkness",
+  "name": "黑暗途径",
+  "common_name": "不眠者途径",
+  "tarot": "黑暗",
+  "group": "darkness",
+  "group_name": "永恒之暗",
+  "sefirah": "永暗之河",
+  "sefirah_confidence": "高",
+  "god": "黑暗（永恒之暗）",
+  "adjacent": [
+    "pathway_death",
+    "pathway_giant"
+  ],
+  "theme": "夜、梦与恐惧。在黑暗中行走，把恐惧变成武器。",
+  "combat_style": "潜行 + 精神恐惧 + 夜间强化。白天削弱，夜里极强；擅长单体刺杀与控场。",
+  "profile": {
+    "hp": 0.95,
+    "atk": 1.15,
+    "spirit": 1.25,
+    "def": 0.9
+  },
+  "source": "原著序列名 + 游戏化演绎",
+  "confidence": "高",
+  "sequences": [
+    {
+      "seq": 9,
+      "name": "不眠者",
+      "tier": "低序列",
+      "effects": "不需要睡眠，夜间视力与精力远超常人。",
+      "abilities": [
+        {
+          "name": "黑夜眷者",
+          "kind": "buff",
+          "type": "active",
+          "desc": "主动激发：夜越深，力量、敏捷、思维与灵感越超越常人，每天只需三四个小时休息。",
+          "cooldown": 18.0,
+          "cost": 10.0,
+          "params": {},
+          "id": "darkness_s9_00",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "shadow",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "原著设定集 / 小说正文及诡秘 Wiki 能力条目（官方设定集未单列编号）（原著身体/感知特质做成可主动激发）",
+          "origin_seq": 9
+        },
+        {
+          "name": "黑暗视力",
+          "kind": "divination",
+          "type": "active",
+          "desc": "没有光照也具备卓越视力，能察觉黑暗里隐藏的危险与存在。",
+          "cooldown": 14.5,
+          "cost": 8.0,
+          "params": {},
+          "id": "darkness_s9_01",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "shadow",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 9
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "stealth",
+            "desc": "在夜里行动而不被注意",
+            "weight": 1.2
+          },
+          {
+            "tag": "observe",
+            "desc": "守夜、观察",
+            "weight": 0.9
+          },
+          {
+            "tag": "study",
+            "desc": "阅读与记录",
+            "weight": 0.6
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你不再需要睡觉。夜里太长，长到你会开始想一些不该想的事。",
+      "recipe": {
+        "main": [
+          "夜的眼",
+          "不眠者的血"
+        ],
+        "aux": [
+          "黑蜡烛",
+          "银粉",
+          "苦艾"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 0,
+        "atk": 2,
+        "spirit": 6,
+        "def": 1
+      },
+      "potion": {
+        "name": "不眠者魔药",
+        "main": [
+          "夜的眼",
+          "不眠者的血"
+        ],
+        "aux": [
+          "黑蜡烛",
+          "银粉",
+          "苦艾"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 10
+      },
+      "id": "darkness_s9",
+      "pathway": "pathway_darkness"
+    },
+    {
+      "seq": 8,
+      "name": "午夜诗人",
+      "tier": "低序列",
+      "effects": "以诗与歌影响他人情绪，能用匕首精准地结束生命。",
+      "abilities": [
+        {
+          "name": "暴力诗人",
+          "kind": "mind",
+          "type": "active",
+          "desc": "用不同风格的诗篇对周围生灵造成不同影响。",
+          "cooldown": 18.0,
+          "cost": 12.0,
+          "params": {},
+          "id": "darkness_s8_00",
+          "tags": [],
+          "icon": "ab_mind",
+          "element": "shadow",
+          "radius": 2.0,
+          "fx": "mind",
+          "range": 6.8,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 8
+        },
+        {
+          "name": "格斗射击",
+          "kind": "passive",
+          "type": "passive",
+          "desc": "擅长格斗、射击、攀爬和感应。",
+          "cooldown": 0.0,
+          "cost": 0.0,
+          "params": {},
+          "id": "darkness_s8_01",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "shadow",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 8
+        },
+        {
+          "name": "黑夜眷者",
+          "kind": "buff",
+          "type": "active",
+          "desc": "序列8层面强化：主动激发：夜越深，力量、敏捷、思维与灵感越超越常人，每天只需三四个小时休息。",
+          "cooldown": 18.0,
+          "cost": 10.0,
+          "params": {},
+          "id": "darkness_s8_02",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "shadow",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "原著规则：晋升后原能力随序列层面增强（本序列层面强化）",
+          "tier_boost": true,
+          "origin_seq": 9
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "perform",
+            "desc": "在夜里写诗、朗诵",
+            "weight": 1.3
+          },
+          {
+            "tag": "stealth",
+            "desc": "在阴影中行动",
+            "weight": 0.9
+          },
+          {
+            "tag": "observe",
+            "desc": "观察夜色中的人",
+            "weight": 0.7
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你的诗越来越阴郁。有人夸你写得好，你却在想他什么时候会死。",
+      "recipe": {
+        "main": [
+          "午夜诗人的手稿",
+          "夜刃"
+        ],
+        "aux": [
+          "黑蜡烛",
+          "银粉",
+          "苦艾"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 10,
+        "atk": 5,
+        "spirit": 10,
+        "def": 2
+      },
+      "potion": {
+        "name": "午夜诗人魔药",
+        "main": [
+          "午夜诗人的手稿",
+          "夜刃"
+        ],
+        "aux": [
+          "黑蜡烛",
+          "银粉",
+          "苦艾"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 12
+      },
+      "id": "darkness_s8",
+      "pathway": "pathway_darkness"
+    },
+    {
+      "seq": 7,
+      "name": "梦魇",
+      "tier": "中序列",
+      "effects": "能进入他人的噩梦，把梦中的恐惧带到现实。",
+      "abilities": [
+        {
+          "name": "梦魇",
+          "kind": "dream",
+          "type": "active",
+          "desc": "能自由出入极大范围内每一位熟睡者的梦里。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "darkness_s7_00",
+          "tags": [],
+          "icon": "ab_dream",
+          "element": "shadow",
+          "radius": 2.0,
+          "fx": "dream",
+          "range": 7.6,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "强制拉人入梦",
+          "kind": "control",
+          "type": "active",
+          "desc": "百米距离内把其他人强行拉入梦境，需要时间与过程。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "darkness_s7_01",
+          "tags": [],
+          "icon": "ab_chains",
+          "element": "shadow",
+          "radius": 1.5,
+          "fx": "control",
+          "range": 7.6,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "dream",
+            "desc": "潜入他人梦境",
+            "weight": 1.3
+          },
+          {
+            "tag": "stealth",
+            "desc": "在夜间潜行",
+            "weight": 1.0
+          },
+          {
+            "tag": "observe",
+            "desc": "观察他人的恐惧",
+            "weight": 0.7
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你会在别人的噩梦里笑出声。那笑声不是你的。",
+      "recipe": {
+        "main": [
+          "梦魇的角",
+          "恐惧的残渣"
+        ],
+        "aux": [
+          "黑蜡烛",
+          "苦艾",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 24,
+        "atk": 9,
+        "spirit": 19,
+        "def": 4
+      },
+      "potion": {
+        "name": "梦魇魔药",
+        "main": [
+          "梦魇的角",
+          "恐惧的残渣"
+        ],
+        "aux": [
+          "黑蜡烛",
+          "苦艾",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 14
+      },
+      "id": "darkness_s7",
+      "pathway": "pathway_darkness"
+    },
+    {
+      "seq": 6,
+      "name": "安魂师",
+      "tier": "中序列",
+      "effects": "能安抚亡魂与生者，也能让敌人安息。",
+      "abilities": [
+        {
+          "name": "安魂",
+          "kind": "heal",
+          "type": "active",
+          "desc": "灵体安眠：安抚灵魂，抹平对手的欲望和情绪。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "darkness_s6_00",
+          "tags": [],
+          "icon": "ab_heal",
+          "element": "shadow",
+          "radius": 0.0,
+          "fx": "heal",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "梦魇",
+          "kind": "dream",
+          "type": "active",
+          "desc": "序列6层面强化：能自由出入极大范围内每一位熟睡者的梦里。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "darkness_s6_01",
+          "tags": [],
+          "icon": "ab_dream",
+          "element": "shadow",
+          "radius": 2.2,
+          "fx": "dream",
+          "range": 7.6,
+          "source_note": "原著规则：晋升后原能力随序列层面增强（本序列层面强化）",
+          "tier_boost": true,
+          "origin_seq": 7
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "heal",
+            "desc": "安抚将死之人与亡魂",
+            "weight": 1.3
+          },
+          {
+            "tag": "ritual",
+            "desc": "主持安魂仪式",
+            "weight": 1.2
+          },
+          {
+            "tag": "observe",
+            "desc": "倾听亡者的话",
+            "weight": 0.7
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你能听见死者的抱怨。他们抱怨得很多，而且很吵。",
+      "recipe": {
+        "main": [
+          "安魂师的铃",
+          "亡者的遗言"
+        ],
+        "aux": [
+          "黑蜡烛",
+          "银粉",
+          "苦艾",
+          "白蜡"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 48,
+        "atk": 16,
+        "spirit": 35,
+        "def": 9
+      },
+      "potion": {
+        "name": "安魂师魔药",
+        "main": [
+          "安魂师的铃",
+          "亡者的遗言"
+        ],
+        "aux": [
+          "黑蜡烛",
+          "银粉",
+          "苦艾",
+          "白蜡"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 16
+      },
+      "id": "darkness_s6",
+      "pathway": "pathway_darkness"
+    },
+    {
+      "seq": 5,
+      "name": "灵巫",
+      "tier": "中序列",
+      "effects": "能召唤并驱使灵体，也能让自己的灵魂短暂离体。",
+      "abilities": [
+        {
+          "name": "灵巫",
+          "kind": "summon",
+          "type": "active",
+          "desc": "擅长驱使自然灵，可把自然灵与怨魂封印于牙齿并释放。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "darkness_s5_00",
+          "tags": [],
+          "icon": "ab_summon",
+          "element": "shadow",
+          "radius": 1.0,
+          "fx": "summon",
+          "range": 9.2,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "一心多用",
+          "kind": "utility",
+          "type": "active",
+          "desc": "敲动牙齿释放灵体，完成一心两用甚至三用的配合。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "darkness_s5_01",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "shadow",
+          "radius": 0.0,
+          "fx": "utility",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "ritual",
+            "desc": "与灵体交流、订立契约",
+            "weight": 1.4
+          },
+          {
+            "tag": "dream",
+            "desc": "灵魂离体游荡",
+            "weight": 1.0
+          },
+          {
+            "tag": "heal",
+            "desc": "安抚亡灵",
+            "weight": 0.7
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你的身体越来越冷。灵体喜欢靠近你，因为你像一扇开着的门。",
+      "recipe": {
+        "main": [
+          "灵巫的铃铛",
+          "契约的灵体"
+        ],
+        "aux": [
+          "黑蜡烛",
+          "灰雾结晶",
+          "银粉",
+          "苦艾"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 86,
+        "atk": 25,
+        "spirit": 56,
+        "def": 16
+      },
+      "potion": {
+        "name": "灵巫魔药",
+        "main": [
+          "灵巫的铃铛",
+          "契约的灵体"
+        ],
+        "aux": [
+          "黑蜡烛",
+          "灰雾结晶",
+          "银粉",
+          "苦艾"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 18
+      },
+      "id": "darkness_s5",
+      "pathway": "pathway_darkness"
+    },
+    {
+      "seq": 4,
+      "name": "守夜人",
+      "tier": "圣者",
+      "effects": "黑夜的守卫。能在黑暗中看见一切，也能让黑暗吞没敌人。",
+      "abilities": [
+        {
+          "name": "守夜人",
+          "kind": "curse",
+          "type": "active",
+          "desc": "可以一定程度上给予别人厄运。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "darkness_s4_00",
+          "tags": [],
+          "icon": "ab_curse",
+          "element": "shadow",
+          "radius": 2.8,
+          "fx": "curse",
+          "range": 10.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "灵体克星",
+          "kind": "passive",
+          "type": "passive",
+          "desc": "非常擅长对付灵体类生物。",
+          "cooldown": 0.0,
+          "cost": 0.0,
+          "params": {},
+          "id": "darkness_s4_01",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "shadow",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "灵巫",
+          "kind": "summon",
+          "type": "active",
+          "desc": "序列4层面强化：擅长驱使自然灵，可把自然灵与怨魂封印于牙齿并释放。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "darkness_s4_02",
+          "tags": [],
+          "icon": "ab_summon",
+          "element": "shadow",
+          "radius": 1.1,
+          "fx": "summon",
+          "range": 9.2,
+          "source_note": "原著规则：晋升后原能力随序列层面增强（本序列层面强化）",
+          "tier_boost": true,
+          "origin_seq": 5
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "protect",
+            "desc": "守夜、守护他人",
+            "weight": 1.4
+          },
+          {
+            "tag": "stealth",
+            "desc": "在黑暗中巡视",
+            "weight": 1.0
+          },
+          {
+            "tag": "ritual",
+            "desc": "主持守夜仪式",
+            "weight": 0.8
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你不再怕黑。你怕的是黑暗里那些开始认识你的东西。",
+      "recipe": {
+        "main": [
+          "守夜人的灯",
+          "黑夜之刃"
+        ],
+        "aux": [
+          "黑蜡烛",
+          "灰雾结晶",
+          "银粉",
+          "无影之灯"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 152,
+        "atk": 44,
+        "spirit": 100,
+        "def": 29
+      },
+      "potion": {
+        "name": "守夜人魔药",
+        "main": [
+          "守夜人的灯",
+          "黑夜之刃"
+        ],
+        "aux": [
+          "黑蜡烛",
+          "灰雾结晶",
+          "银粉",
+          "无影之灯"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 20
+      },
+      "id": "darkness_s4",
+      "pathway": "pathway_darkness"
+    },
+    {
+      "seq": 3,
+      "name": "恐惧主教",
+      "tier": "圣者",
+      "effects": "恐惧的布道者。能让整座城市陷入恐慌。",
+      "abilities": [
+        {
+          "name": "黑暗潮水",
+          "kind": "damage",
+          "type": "active",
+          "desc": "让黑暗如同潮水淹没目标，使其被感染而消融。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "darkness_s3_00",
+          "tags": [],
+          "icon": "ab_shadow",
+          "element": "shadow",
+          "radius": 1.48,
+          "fx": "damage",
+          "range": 10.8,
+          "power": 2.2,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 3
+        },
+        {
+          "name": "无声毁灭",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "象征黑暗里的危险与无声无息的毁灭。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "darkness_s3_01",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "shadow",
+          "radius": 5.18,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 3
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "preach",
+            "desc": "传播恐惧的教义",
+            "weight": 1.4
+          },
+          {
+            "tag": "ritual",
+            "desc": "主持恐惧仪式",
+            "weight": 1.2
+          },
+          {
+            "tag": "stealth",
+            "desc": "在阴影中布道",
+            "weight": 0.8
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你走在街上，人们会不自觉地让路。你什么都没做。",
+      "recipe": {
+        "main": [
+          "恐惧主教的圣徽",
+          "噩梦的种子"
+        ],
+        "aux": [
+          "黑蜡烛",
+          "灰雾结晶",
+          "无影之灯",
+          "苦艾"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 247,
+        "atk": 69,
+        "spirit": 162,
+        "def": 50
+      },
+      "potion": {
+        "name": "恐惧主教魔药",
+        "main": [
+          "恐惧主教的圣徽",
+          "噩梦的种子"
+        ],
+        "aux": [
+          "黑蜡烛",
+          "灰雾结晶",
+          "无影之灯",
+          "苦艾"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 22
+      },
+      "id": "darkness_s3",
+      "pathway": "pathway_darkness"
+    },
+    {
+      "seq": 2,
+      "name": "隐秘之仆",
+      "tier": "天使",
+      "effects": "侍奉隐秘的存在。能在无人知晓的情况下做任何事。",
+      "abilities": [
+        {
+          "name": "隐秘化",
+          "kind": "stealth",
+          "type": "active",
+          "desc": "让目标进入不会被外界感应到的隐秘状态。",
+          "cooldown": 50.0,
+          "cost": 55.0,
+          "params": {},
+          "id": "darkness_s2_00",
+          "tags": [],
+          "icon": "ab_shadow",
+          "element": "shadow",
+          "radius": 0.0,
+          "fx": "stealth",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 2
+        },
+        {
+          "name": "逆隐秘化",
+          "kind": "dispel",
+          "type": "active",
+          "desc": "解除隐秘状态，可提取没有精神烙印的非凡特性。",
+          "cooldown": 50.0,
+          "cost": 55.0,
+          "params": {},
+          "id": "darkness_s2_01",
+          "tags": [],
+          "icon": "ab_dispel",
+          "element": "shadow",
+          "radius": 4.68,
+          "fx": "dispel",
+          "range": 11.6,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 2
+        },
+        {
+          "name": "隐秘封印",
+          "kind": "control",
+          "type": "active",
+          "desc": "把目标送入隐秘世界封印，像被橡皮擦擦掉一样。",
+          "cooldown": 50.0,
+          "cost": 55.0,
+          "params": {},
+          "id": "darkness_s2_02",
+          "tags": [],
+          "icon": "ab_chains",
+          "element": "shadow",
+          "radius": 2.34,
+          "fx": "control",
+          "range": 11.6,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 2
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "stealth",
+            "desc": "在无人知晓的情况下完成使命",
+            "weight": 1.4
+          },
+          {
+            "tag": "ritual",
+            "desc": "侍奉隐秘的存在",
+            "weight": 1.2
+          },
+          {
+            "tag": "observe",
+            "desc": "观察而不被观察",
+            "weight": 1.0
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你做了很多事，但没有人知道。有时候你自己也快忘了。",
+      "recipe": {
+        "main": [
+          "隐秘之仆的面纱",
+          "无声的匕首"
+        ],
+        "aux": [
+          "黑蜡烛",
+          "灰雾结晶",
+          "无影之灯",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 399,
+        "atk": 109,
+        "spirit": 262,
+        "def": 81
+      },
+      "potion": {
+        "name": "隐秘之仆魔药",
+        "main": [
+          "隐秘之仆的面纱",
+          "无声的匕首"
+        ],
+        "aux": [
+          "黑蜡烛",
+          "灰雾结晶",
+          "无影之灯",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 24
+      },
+      "id": "darkness_s2",
+      "pathway": "pathway_darkness"
+    },
+    {
+      "seq": 1,
+      "name": "厄难骑士",
+      "tier": "天使",
+      "effects": "厄运的骑士。所到之处，灾祸随行。",
+      "abilities": [
+        {
+          "name": "厄难骑士",
+          "kind": "curse",
+          "type": "active",
+          "desc": "执掌厄难权柄，厄运随行。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "darkness_s1_00",
+          "tags": [],
+          "icon": "ab_curse",
+          "element": "shadow",
+          "radius": 3.28,
+          "fx": "curse",
+          "range": 12.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 1
+        },
+        {
+          "name": "黑暗潮水",
+          "kind": "damage",
+          "type": "active",
+          "desc": "序列1层次的黑暗潮水，可吞没半神。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "darkness_s1_01",
+          "tags": [],
+          "icon": "ab_shadow",
+          "element": "shadow",
+          "radius": 1.64,
+          "fx": "damage",
+          "range": 12.4,
+          "power": 3.35,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 3
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "curse",
+            "desc": "给他人带来厄运",
+            "weight": 1.4
+          },
+          {
+            "tag": "ritual",
+            "desc": "主持厄难仪式",
+            "weight": 1.3
+          },
+          {
+            "tag": "fight",
+            "desc": "在灾祸中前行",
+            "weight": 1.0
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你走过的路会长不出草。孩子们会哭，但说不出为什么。",
+      "recipe": {
+        "main": [
+          "厄难骑士的甲",
+          "灾祸的印记"
+        ],
+        "aux": [
+          "黑蜡烛",
+          "硫磺",
+          "无影之灯",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全",
+      "combat_profile": {
+        "hp": 665,
+        "atk": 172,
+        "spirit": 425,
+        "def": 135
+      },
+      "potion": {
+        "name": "厄难骑士魔药",
+        "main": [
+          "厄难骑士的甲",
+          "灾祸的印记"
+        ],
+        "aux": [
+          "黑蜡烛",
+          "硫磺",
+          "无影之灯",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 26
+      },
+      "id": "darkness_s1",
+      "pathway": "pathway_darkness"
+    },
+    {
+      "seq": 0,
+      "name": "黑暗",
+      "tier": "真神",
+      "effects": "黑暗。夜、恐惧与隐秘的化身。",
+      "abilities": [
+        {
+          "name": "黑暗权柄",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "比星空更崇高的黑夜：隐秘、厄难、恐惧与安眠的权柄。",
+          "cooldown": 180.0,
+          "cost": 160.0,
+          "params": {},
+          "id": "darkness_s0_00",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "shadow",
+          "radius": 6.02,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 0
+        },
+        {
+          "name": "永夜",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "让整片区域坠入永夜，一切隐秘其中。",
+          "cooldown": 180.0,
+          "cost": 160.0,
+          "params": {},
+          "id": "darkness_s0_01",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "shadow",
+          "radius": 6.02,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 0
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "ritual",
+            "desc": "主持永夜的仪式",
+            "weight": 1.5
+          },
+          {
+            "tag": "stealth",
+            "desc": "成为黑暗本身",
+            "weight": 1.4
+          },
+          {
+            "tag": "protect",
+            "desc": "在黑暗中守护",
+            "weight": 1.2
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你成了夜。白昼依旧会来，但它再也照不到你。",
+      "recipe": {
+        "main": [
+          "黑暗的唯一性",
+          "永夜的核心"
+        ],
+        "aux": [
+          "源堡的尘埃",
+          "黑蜡烛",
+          "无影之灯",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全",
+      "combat_profile": {
+        "hp": 1140,
+        "atk": 299,
+        "spirit": 750,
+        "def": 234
+      },
+      "potion": {
+        "name": "黑暗魔药",
+        "main": [
+          "黑暗的唯一性",
+          "永夜的核心"
+        ],
+        "aux": [
+          "源堡的尘埃",
+          "黑蜡烛",
+          "无影之灯",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 28
+      },
+      "id": "darkness_s0",
+      "pathway": "pathway_darkness"
+    }
+  ],
+  "uniqueness": {
+    "id": "item_unique_darkness",
+    "name": "黑暗途径的唯一性",
+    "desc": "一小块不会反光的黑。把它放进灯下，灯就少了一块影子。",
+    "note": "原著未逐条给出唯一性的外形与能力细节，此处为游戏化呈现。"
+  }
+}

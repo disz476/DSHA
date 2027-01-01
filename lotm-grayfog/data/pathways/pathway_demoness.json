@@ -1,0 +1,1277 @@
+{
+  "id": "pathway_demoness",
+  "short": "demoness",
+  "name": "魔女途径",
+  "common_name": "刺客途径",
+  "tarot": "原初魔女",
+  "group": "calamity",
+  "group_name": "毁灭天灾",
+  "sefirah": "灾祸之城",
+  "sefirah_confidence": "高",
+  "god": "原初魔女（毁灭天灾）",
+  "adjacent": [
+    "pathway_priest"
+  ],
+  "theme": "刺杀、诱惑与灾祸。以美与痛为武器，最终成为灾难本身。",
+  "combat_style": "高暴击刺客 + 诅咒。脆皮但爆发极高，靠魅惑与隐身反复进出战场。",
+  "profile": {
+    "hp": 0.8,
+    "atk": 1.45,
+    "spirit": 1.15,
+    "def": 0.75
+  },
+  "source": "原著序列名 + 游戏化演绎",
+  "confidence": "高",
+  "sequences": [
+    {
+      "seq": 9,
+      "name": "刺客",
+      "tier": "低序列",
+      "effects": "能短时间改变身体结构，擅长隐藏与一击致命。",
+      "abilities": [
+        {
+          "name": "羽毛轻盈",
+          "kind": "movement",
+          "type": "active",
+          "desc": "短时间内改变身体，获得羽毛般的轻盈。",
+          "cooldown": 14.5,
+          "cost": 8.0,
+          "params": {},
+          "id": "demoness_s9_00",
+          "tags": [],
+          "icon": "ab_wind",
+          "element": "poison",
+          "radius": 0.0,
+          "fx": "movement",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 9
+        },
+        {
+          "name": "鹰视",
+          "kind": "divination",
+          "type": "active",
+          "desc": "固化鹰的视力与黑暗视觉。",
+          "cooldown": 14.5,
+          "cost": 8.0,
+          "params": {},
+          "id": "demoness_s9_01",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "poison",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 9
+        },
+        {
+          "name": "一击爆发",
+          "kind": "damage",
+          "type": "active",
+          "desc": "把全部力量爆发在一击之内。",
+          "cooldown": 14.5,
+          "cost": 8.0,
+          "params": {},
+          "id": "demoness_s9_02",
+          "tags": [],
+          "icon": "ab_poison",
+          "element": "poison",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 6.0,
+          "power": 1.1,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 9
+        },
+        {
+          "name": "阴影躲藏",
+          "kind": "stealth",
+          "type": "active",
+          "desc": "擅于躲藏在阴影里，步伐灵巧。",
+          "cooldown": 14.5,
+          "cost": 8.0,
+          "params": {},
+          "id": "demoness_s9_03",
+          "tags": [],
+          "icon": "ab_shadow",
+          "element": "poison",
+          "radius": 0.0,
+          "fx": "stealth",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 9
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "stealth",
+            "desc": "潜行、跟踪、隐藏",
+            "weight": 1.3
+          },
+          {
+            "tag": "kill",
+            "desc": "干净利落地解决目标",
+            "weight": 1.0
+          },
+          {
+            "tag": "observe",
+            "desc": "观察目标的作息与弱点",
+            "weight": 0.8
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你开始习惯从背后看人。正面反而让你不安。",
+      "recipe": {
+        "main": [
+          "刺客的短刃",
+          "影布"
+        ],
+        "aux": [
+          "皮革",
+          "铁粉",
+          "苦艾"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 0,
+        "atk": 3,
+        "spirit": 6,
+        "def": 1
+      },
+      "potion": {
+        "name": "刺客魔药",
+        "main": [
+          "刺客的短刃",
+          "影布"
+        ],
+        "aux": [
+          "皮革",
+          "铁粉",
+          "苦艾"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 10
+      },
+      "id": "demoness_s9",
+      "pathway": "pathway_demoness"
+    },
+    {
+      "seq": 8,
+      "name": "教唆者",
+      "tier": "低序列",
+      "effects": "能诱发出他人心中的恶念与矛盾，让他们自相残杀。",
+      "abilities": [
+        {
+          "name": "教唆",
+          "kind": "mind",
+          "type": "active",
+          "desc": "诱发每个人心底的恶欲，激化矛盾、挑起冲突。",
+          "cooldown": 18.0,
+          "cost": 12.0,
+          "params": {},
+          "id": "demoness_s8_00",
+          "tags": [],
+          "icon": "ab_mind",
+          "element": "poison",
+          "radius": 2.0,
+          "fx": "mind",
+          "range": 6.8,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 8
+        },
+        {
+          "name": "羽毛轻盈",
+          "kind": "movement",
+          "type": "active",
+          "desc": "序列8层面强化：短时间内改变身体，获得羽毛般的轻盈。",
+          "cooldown": 14.5,
+          "cost": 8.0,
+          "params": {},
+          "id": "demoness_s8_01",
+          "tags": [],
+          "icon": "ab_wind",
+          "element": "poison",
+          "radius": 0.0,
+          "fx": "movement",
+          "range": 0.0,
+          "source_note": "原著规则：晋升后原能力随序列层面增强（本序列层面强化）",
+          "tier_boost": true,
+          "origin_seq": 9
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "deceive",
+            "desc": "挑拨离间、制造矛盾",
+            "weight": 1.3
+          },
+          {
+            "tag": "social",
+            "desc": "取得他人信任",
+            "weight": 0.9
+          },
+          {
+            "tag": "observe",
+            "desc": "观察人心的裂缝",
+            "weight": 0.8
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你说的话会自己长出牙齿。你只是提供一个方向。",
+      "recipe": {
+        "main": [
+          "教唆者的唇",
+          "裂痕的种子"
+        ],
+        "aux": [
+          "苦艾",
+          "银粉",
+          "黑蜡烛"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 8,
+        "atk": 6,
+        "spirit": 9,
+        "def": 2
+      },
+      "potion": {
+        "name": "教唆者魔药",
+        "main": [
+          "教唆者的唇",
+          "裂痕的种子"
+        ],
+        "aux": [
+          "苦艾",
+          "银粉",
+          "黑蜡烛"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 12
+      },
+      "id": "demoness_s8",
+      "pathway": "pathway_demoness"
+    },
+    {
+      "seq": 7,
+      "name": "女巫",
+      "tier": "中序列",
+      "effects": "掌握诅咒、药剂与飞行，形象也开始向传说中的女巫靠拢。",
+      "abilities": [
+        {
+          "name": "隐形",
+          "kind": "stealth",
+          "type": "active",
+          "desc": "拥有隐形的能力。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "demoness_s7_00",
+          "tags": [],
+          "icon": "ab_shadow",
+          "element": "poison",
+          "radius": 0.0,
+          "fx": "stealth",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "黑焰",
+          "kind": "damage",
+          "type": "active",
+          "desc": "在身边盘绕黑焰并如子弹般射出，只影响有生命或灵性的事物。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "demoness_s7_01",
+          "tags": [],
+          "icon": "ab_shadow",
+          "element": "shadow",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 7.6,
+          "power": 1.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "冰霜长枪",
+          "kind": "damage",
+          "type": "active",
+          "desc": "凝聚透明冰霜长枪，击中处被冰霜蔓延冻结。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "demoness_s7_02",
+          "tags": [],
+          "icon": "ab_ice",
+          "element": "ice",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 7.6,
+          "power": 1.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "诅咒术",
+          "kind": "curse",
+          "type": "active",
+          "desc": "通过血液等媒介施加诅咒，擅长干扰别人的占卜。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "demoness_s7_03",
+          "tags": [],
+          "icon": "ab_curse",
+          "element": "poison",
+          "radius": 2.0,
+          "fx": "curse",
+          "range": 7.6,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "镜子替身",
+          "kind": "clone",
+          "type": "active",
+          "desc": "以镜子作为替身。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "demoness_s7_04",
+          "tags": [],
+          "icon": "ab_clone",
+          "element": "poison",
+          "radius": 0.0,
+          "fx": "clone",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "魔杖替身",
+          "kind": "clone",
+          "type": "active",
+          "desc": "以魔杖作为替身。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "demoness_s7_05",
+          "tags": [],
+          "icon": "ab_clone",
+          "element": "poison",
+          "radius": 0.0,
+          "fx": "clone",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "魅力提升",
+          "kind": "passive",
+          "type": "passive",
+          "desc": "变成真正的女性，容貌与魅力极大提升。",
+          "cooldown": 0.0,
+          "cost": 0.0,
+          "params": {},
+          "id": "demoness_s7_06",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "poison",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "ritual",
+            "desc": "举行巫术仪式",
+            "weight": 1.3
+          },
+          {
+            "tag": "craft",
+            "desc": "调配药剂与毒物",
+            "weight": 1.0
+          },
+          {
+            "tag": "curse",
+            "desc": "对他人下咒",
+            "weight": 0.9
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "镜子里的你越来越年轻，也越来越不像你。",
+      "recipe": {
+        "main": [
+          "女巫的扫帚",
+          "诅咒的针"
+        ],
+        "aux": [
+          "苦艾",
+          "黑蜡烛",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 20,
+        "atk": 12,
+        "spirit": 17,
+        "def": 4
+      },
+      "potion": {
+        "name": "女巫魔药",
+        "main": [
+          "女巫的扫帚",
+          "诅咒的针"
+        ],
+        "aux": [
+          "苦艾",
+          "黑蜡烛",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 14
+      },
+      "id": "demoness_s7",
+      "pathway": "pathway_demoness"
+    },
+    {
+      "seq": 6,
+      "name": "欢愉",
+      "tier": "中序列",
+      "effects": "以欢愉为武器，让人沉溺、失神、失去抵抗。",
+      "abilities": [
+        {
+          "name": "无形丝线",
+          "kind": "control",
+          "type": "active",
+          "desc": "像蜘蛛一样制造无形丝线控制敌人，但蛛丝怕火。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "demoness_s6_00",
+          "tags": [],
+          "icon": "ab_chains",
+          "element": "poison",
+          "radius": 1.5,
+          "fx": "control",
+          "range": 8.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "欢愉",
+          "kind": "mind",
+          "type": "active",
+          "desc": "擅长魅惑，在欢爱里给予无法忘怀的快乐。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "demoness_s6_01",
+          "tags": [],
+          "icon": "ab_mind",
+          "element": "poison",
+          "radius": 2.0,
+          "fx": "mind",
+          "range": 8.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "charm",
+            "desc": "让人为你着迷",
+            "weight": 1.4
+          },
+          {
+            "tag": "perform",
+            "desc": "以歌舞取悦他人",
+            "weight": 1.0
+          },
+          {
+            "tag": "social",
+            "desc": "出入欢场，收集情报",
+            "weight": 0.8
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你能让人爱上你。但你越来越不确定，自己还爱不爱任何东西。",
+      "recipe": {
+        "main": [
+          "欢愉者的香",
+          "迷醉的酒杯"
+        ],
+        "aux": [
+          "苦艾",
+          "银粉",
+          "黑蜡烛",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 40,
+        "atk": 20,
+        "spirit": 32,
+        "def": 8
+      },
+      "potion": {
+        "name": "欢愉魔药",
+        "main": [
+          "欢愉者的香",
+          "迷醉的酒杯"
+        ],
+        "aux": [
+          "苦艾",
+          "银粉",
+          "黑蜡烛",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 16
+      },
+      "id": "demoness_s6",
+      "pathway": "pathway_demoness"
+    },
+    {
+      "seq": 5,
+      "name": "痛苦",
+      "tier": "中序列",
+      "effects": "以痛苦为力量。你能让他人的痛觉放大百倍，也能从痛苦中汲取力量。",
+      "abilities": [
+        {
+          "name": "疾病",
+          "kind": "dot",
+          "type": "active",
+          "desc": "覆盖近五十米的疾病，从皮肤过敏逐步恶化到重症乃至心梗脑梗。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "demoness_s5_00",
+          "tags": [],
+          "icon": "ab_poison",
+          "element": "poison",
+          "radius": 1.0,
+          "fx": "dot",
+          "range": 9.2,
+          "power": 1.8,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "魅惑",
+          "kind": "passive",
+          "type": "passive",
+          "desc": "相当强的魅惑力，并一定程度上调整外貌。",
+          "cooldown": 0.0,
+          "cost": 0.0,
+          "params": {},
+          "id": "demoness_s5_01",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "poison",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "无形丝线",
+          "kind": "control",
+          "type": "active",
+          "desc": "序列5层面强化：像蜘蛛一样制造无形丝线控制敌人，但蛛丝怕火。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "demoness_s5_02",
+          "tags": [],
+          "icon": "ab_chains",
+          "element": "poison",
+          "radius": 1.65,
+          "fx": "control",
+          "range": 8.4,
+          "source_note": "原著规则：晋升后原能力随序列层面增强（本序列层面强化）",
+          "tier_boost": true,
+          "origin_seq": 6
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "curse",
+            "desc": "让他人承受痛苦",
+            "weight": 1.4
+          },
+          {
+            "tag": "ritual",
+            "desc": "以痛苦举行仪式",
+            "weight": 1.2
+          },
+          {
+            "tag": "observe",
+            "desc": "观察他人痛苦的形状",
+            "weight": 0.8
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你能感觉到别人的痛。它像一条线，把你和所有人连在一起。",
+      "recipe": {
+        "main": [
+          "痛苦者的针",
+          "尖叫的瓶子"
+        ],
+        "aux": [
+          "苦艾",
+          "黑蜡烛",
+          "灰雾结晶",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 72,
+        "atk": 32,
+        "spirit": 52,
+        "def": 14
+      },
+      "potion": {
+        "name": "痛苦魔药",
+        "main": [
+          "痛苦者的针",
+          "尖叫的瓶子"
+        ],
+        "aux": [
+          "苦艾",
+          "黑蜡烛",
+          "灰雾结晶",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 18
+      },
+      "id": "demoness_s5",
+      "pathway": "pathway_demoness"
+    },
+    {
+      "seq": 4,
+      "name": "绝望",
+      "tier": "圣者",
+      "effects": "绝望的化身。能让希望在你面前一点点熄灭。",
+      "abilities": [
+        {
+          "name": "瘟疫",
+          "kind": "dot",
+          "type": "active",
+          "desc": "制造神秘学病毒与细菌，传播大范围瘟疫。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "demoness_s4_00",
+          "tags": [],
+          "icon": "ab_poison",
+          "element": "poison",
+          "radius": 1.4,
+          "fx": "dot",
+          "range": 10.0,
+          "power": 2.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "镜面幻术",
+          "kind": "clone",
+          "type": "active",
+          "desc": "能用镜子作为物品的替身。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "demoness_s4_01",
+          "tags": [],
+          "icon": "ab_clone",
+          "element": "poison",
+          "radius": 0.0,
+          "fx": "clone",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "人造灾难",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "以绝望为核心制造各种人造灾难。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "demoness_s4_02",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "poison",
+          "radius": 4.9,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "curse",
+            "desc": "让别人绝望",
+            "weight": 1.4
+          },
+          {
+            "tag": "ritual",
+            "desc": "主持绝望的仪式",
+            "weight": 1.2
+          },
+          {
+            "tag": "observe",
+            "desc": "观察希望熄灭的过程",
+            "weight": 1.0
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": {
+        "required": false,
+        "recommended": true,
+        "name": "绝望魔女晋升仪式",
+        "steps": [
+          "感受痛苦，越痛苦便越能感受到自己的弱小。痛苦到了极致，那种改变自身的欲望才会足够强烈，才能承受住魔药，在仪式里获得神性，成为半神"
+        ],
+        "items": [],
+        "condition": "序列1至5的仪式用于稳定状态，存在替代方法；序列0必须完成成神仪式。",
+        "failure": "仪式不足会增加魔药失控风险。",
+        "source": "https://h5.if.qidian.com/h5/workSet/main?bookId=1010868264&albumId=131&catelogId=69153"
+      },
+      "loss_of_control": "你不再感到悲伤，也不再感到快乐。你只是看着一切慢慢暗下去。",
+      "recipe": {
+        "main": [
+          "绝望者的泪",
+          "熄灭的灯"
+        ],
+        "aux": [
+          "苦艾",
+          "黑蜡烛",
+          "无影之灯",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 128,
+        "atk": 55,
+        "spirit": 92,
+        "def": 24
+      },
+      "potion": {
+        "name": "绝望魔药",
+        "main": [
+          "绝望者的泪",
+          "熄灭的灯"
+        ],
+        "aux": [
+          "苦艾",
+          "黑蜡烛",
+          "无影之灯",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 20
+      },
+      "id": "demoness_s4",
+      "pathway": "pathway_demoness"
+    },
+    {
+      "seq": 3,
+      "name": "不老",
+      "tier": "圣者",
+      "effects": "不再衰老。青春与生命被凝固在某一刻。",
+      "abilities": [
+        {
+          "name": "青春永驻",
+          "kind": "passive",
+          "type": "passive",
+          "desc": "青春永驻，诡异难杀，擅长复活与重生。",
+          "cooldown": 0.0,
+          "cost": 0.0,
+          "params": {},
+          "id": "demoness_s3_00",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "poison",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 3
+        },
+        {
+          "name": "石化",
+          "kind": "control",
+          "type": "active",
+          "desc": "能使事物石化。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "demoness_s3_01",
+          "tags": [],
+          "icon": "ab_chains",
+          "element": "physical",
+          "radius": 2.22,
+          "fx": "control",
+          "range": 10.8,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 3
+        },
+        {
+          "name": "镜中传递",
+          "kind": "utility",
+          "type": "active",
+          "desc": "通过镜中世界传递力量。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "demoness_s3_02",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "poison",
+          "radius": 0.0,
+          "fx": "utility",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 3
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "charm",
+            "desc": "维持并利用自己的魅力",
+            "weight": 1.3
+          },
+          {
+            "tag": "ritual",
+            "desc": "以他人的生命延续自己",
+            "weight": 1.3
+          },
+          {
+            "tag": "observe",
+            "desc": "观察时间在他身上留下的痕迹",
+            "weight": 0.8
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你不会老。你只能看着身边的人一个个老去、死去。",
+      "recipe": {
+        "main": [
+          "不老的容颜",
+          "逝者的年华"
+        ],
+        "aux": [
+          "苦艾",
+          "灰雾结晶",
+          "无影之灯",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 208,
+        "atk": 87,
+        "spirit": 150,
+        "def": 41
+      },
+      "potion": {
+        "name": "不老魔药",
+        "main": [
+          "不老的容颜",
+          "逝者的年华"
+        ],
+        "aux": [
+          "苦艾",
+          "灰雾结晶",
+          "无影之灯",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 22
+      },
+      "id": "demoness_s3",
+      "pathway": "pathway_demoness"
+    },
+    {
+      "seq": 2,
+      "name": "灾难",
+      "tier": "天使",
+      "effects": "灾难的魔女。瘟疫、饥荒与战火随你而行。",
+      "abilities": [
+        {
+          "name": "灾难魔女",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "暴雪、洪水、海啸与地震都在她的领域内。",
+          "cooldown": 50.0,
+          "cost": 55.0,
+          "params": {},
+          "id": "demoness_s2_00",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "poison",
+          "radius": 5.46,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 2
+        },
+        {
+          "name": "瘟疫",
+          "kind": "dot",
+          "type": "active",
+          "desc": "序列2层次的瘟疫，可笼罩一座城市。",
+          "cooldown": 50.0,
+          "cost": 55.0,
+          "params": {},
+          "id": "demoness_s2_01",
+          "tags": [],
+          "icon": "ab_poison",
+          "element": "poison",
+          "radius": 1.56,
+          "fx": "dot",
+          "range": 11.6,
+          "power": 2.6,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "curse",
+            "desc": "带来灾祸",
+            "weight": 1.4
+          },
+          {
+            "tag": "ritual",
+            "desc": "主持灾祸的仪式",
+            "weight": 1.3
+          },
+          {
+            "tag": "observe",
+            "desc": "看着灾祸蔓延",
+            "weight": 1.0
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你走到哪里，哪里就开始腐烂。你已经很久没有碰过活的花了。",
+      "recipe": {
+        "main": [
+          "灾难的种子",
+          "瘟疫的瓶"
+        ],
+        "aux": [
+          "苦艾",
+          "硫磺",
+          "黑蜡烛",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 336,
+        "atk": 138,
+        "spirit": 241,
+        "def": 68
+      },
+      "potion": {
+        "name": "灾难魔药",
+        "main": [
+          "灾难的种子",
+          "瘟疫的瓶"
+        ],
+        "aux": [
+          "苦艾",
+          "硫磺",
+          "黑蜡烛",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 24
+      },
+      "id": "demoness_s2",
+      "pathway": "pathway_demoness"
+    },
+    {
+      "seq": 1,
+      "name": "末日",
+      "tier": "天使",
+      "effects": "末日的魔女。能让一座城市在一夜之间消失。",
+      "abilities": [
+        {
+          "name": "末日",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "序列1层次：让末日般的灾难提前降临。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "demoness_s1_00",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "poison",
+          "radius": 5.74,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 1
+        },
+        {
+          "name": "石化",
+          "kind": "control",
+          "type": "active",
+          "desc": "序列1层次的石化，可石化半神。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "demoness_s1_01",
+          "tags": [],
+          "icon": "ab_chains",
+          "element": "physical",
+          "radius": 2.46,
+          "fx": "control",
+          "range": 12.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 3
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "curse",
+            "desc": "带来末日",
+            "weight": 1.5
+          },
+          {
+            "tag": "ritual",
+            "desc": "主持末日的仪式",
+            "weight": 1.4
+          },
+          {
+            "tag": "observe",
+            "desc": "看着世界一点点结束",
+            "weight": 1.1
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你已经见过太多末日。你甚至开始觉得它们很美。",
+      "recipe": {
+        "main": [
+          "末日的号角",
+          "毁灭的种"
+        ],
+        "aux": [
+          "苦艾",
+          "硫磺",
+          "无影之灯",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全",
+      "combat_profile": {
+        "hp": 560,
+        "atk": 218,
+        "spirit": 391,
+        "def": 112
+      },
+      "potion": {
+        "name": "末日魔药",
+        "main": [
+          "末日的号角",
+          "毁灭的种"
+        ],
+        "aux": [
+          "苦艾",
+          "硫磺",
+          "无影之灯",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 26
+      },
+      "id": "demoness_s1",
+      "pathway": "pathway_demoness"
+    },
+    {
+      "seq": 0,
+      "name": "原初魔女",
+      "tier": "真神",
+      "effects": "原初魔女。欲望、痛苦与灾祸的本源。",
+      "abilities": [
+        {
+          "name": "石化触手",
+          "kind": "damage",
+          "type": "active",
+          "desc": "蟒蛇般的黑色触手，凡被看到的事物瞬间变成灰白石头。",
+          "cooldown": 180.0,
+          "cost": 160.0,
+          "params": {},
+          "id": "demoness_s0_00",
+          "tags": [],
+          "icon": "ab_fire",
+          "element": "physical",
+          "radius": 1.72,
+          "fx": "damage",
+          "range": 13.2,
+          "power": 7.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 0
+        },
+        {
+          "name": "扭曲造物",
+          "kind": "curse",
+          "type": "active",
+          "desc": "被触手碰到的东西扭曲成人形，化为女性。",
+          "cooldown": 180.0,
+          "cost": 160.0,
+          "params": {},
+          "id": "demoness_s0_01",
+          "tags": [],
+          "icon": "ab_curse",
+          "element": "poison",
+          "radius": 3.44,
+          "fx": "curse",
+          "range": 13.2,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 0
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "charm",
+            "desc": "成为欲望本身",
+            "weight": 1.5
+          },
+          {
+            "tag": "curse",
+            "desc": "带来毁灭",
+            "weight": 1.5
+          },
+          {
+            "tag": "ritual",
+            "desc": "主持原初的仪式",
+            "weight": 1.4
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你成了欲望。所有人看着你，看见的都是自己最想要的东西。",
+      "recipe": {
+        "main": [
+          "原初魔女的唯一性",
+          "欲望的源头"
+        ],
+        "aux": [
+          "源堡的尘埃",
+          "苦艾",
+          "无影之灯",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 960,
+        "atk": 377,
+        "spirit": 690,
+        "def": 195
+      },
+      "potion": {
+        "name": "原初魔女魔药",
+        "main": [
+          "原初魔女的唯一性",
+          "欲望的源头"
+        ],
+        "aux": [
+          "源堡的尘埃",
+          "苦艾",
+          "无影之灯",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 28
+      },
+      "id": "demoness_s0",
+      "pathway": "pathway_demoness"
+    }
+  ],
+  "uniqueness": {
+    "id": "item_unique_demoness",
+    "name": "魔女途径的唯一性",
+    "desc": "一面只映出灾祸的镜子。镜子里的世界总是比现实早一天毁灭。",
+    "note": "原著未逐条给出唯一性的外形与能力细节，此处为游戏化呈现。"
+  }
+}

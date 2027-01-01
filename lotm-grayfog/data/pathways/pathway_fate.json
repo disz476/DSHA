@@ -1,0 +1,1174 @@
+{
+  "id": "pathway_fate",
+  "short": "fate",
+  "name": "命运之轮途径",
+  "common_name": "怪物途径",
+  "tarot": "命运之轮",
+  "group": "fate",
+  "group_name": "命运之轮",
+  "sefirah": "光之钥",
+  "sefirah_confidence": "中",
+  "god": "命运之轮",
+  "adjacent": [],
+  "theme": "命运、概率与循环。以运气为武器，以命运为棋盘。",
+  "combat_style": "高随机性 + 概率操控。伤害不稳定但上限极高，靠幸运与重掷强行改写结果。",
+  "profile": {
+    "hp": 0.9,
+    "atk": 1.05,
+    "spirit": 1.3,
+    "def": 0.9
+  },
+  "source": "原著序列名 + 游戏化演绎",
+  "confidence": "高",
+  "sequences": [
+    {
+      "seq": 9,
+      "name": "怪物",
+      "tier": "低序列",
+      "effects": "灵感极高，能预见未来画面的碎片；身体有轻微的异常。",
+      "abilities": [
+        {
+          "name": "灵感",
+          "kind": "divination",
+          "type": "active",
+          "desc": "灵感超高的类型，能看见别人看不到的事物。",
+          "cooldown": 14.5,
+          "cost": 8.0,
+          "params": {},
+          "id": "fate_s9_00",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "fate",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 9
+        },
+        {
+          "name": "预知画面",
+          "kind": "divination",
+          "type": "active",
+          "desc": "偶尔能窥见未来的画面，对危险有敏锐直觉预感。",
+          "cooldown": 14.5,
+          "cost": 8.0,
+          "params": {},
+          "id": "fate_s9_01",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "fate",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 9
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "gamble",
+            "desc": "赌一把",
+            "weight": 1.2
+          },
+          {
+            "tag": "observe",
+            "desc": "观察预兆",
+            "weight": 1.0
+          },
+          {
+            "tag": "explore",
+            "desc": "跟着直觉走",
+            "weight": 0.8
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你能看见下一秒会发生什么。有时候看见的是自己的死。",
+      "recipe": {
+        "main": [
+          "怪物的眼",
+          "预兆的碎片"
+        ],
+        "aux": [
+          "银粉",
+          "苦艾",
+          "白蜡"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 0,
+        "atk": 2,
+        "spirit": 6,
+        "def": 1
+      },
+      "potion": {
+        "name": "怪物魔药",
+        "main": [
+          "怪物的眼",
+          "预兆的碎片"
+        ],
+        "aux": [
+          "银粉",
+          "苦艾",
+          "白蜡"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 10
+      },
+      "id": "fate_s9",
+      "pathway": "pathway_fate"
+    },
+    {
+      "seq": 8,
+      "name": "机器",
+      "tier": "低序列",
+      "effects": "身体与思维像机器一样精确，能计算一切概率。",
+      "abilities": [
+        {
+          "name": "计算",
+          "kind": "divination",
+          "type": "active",
+          "desc": "恐怖的计算能力和精准的控制力。",
+          "cooldown": 18.0,
+          "cost": 12.0,
+          "params": {},
+          "id": "fate_s8_00",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "fate",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 8
+        },
+        {
+          "name": "格斗射击天赋",
+          "kind": "passive",
+          "type": "passive",
+          "desc": "成为格斗、射击等领域的天赋者。",
+          "cooldown": 0.0,
+          "cost": 0.0,
+          "params": {},
+          "id": "fate_s8_01",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "fate",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 8
+        },
+        {
+          "name": "占卜与反占卜",
+          "kind": "divination",
+          "type": "active",
+          "desc": "拥有占卜和反占卜的能力。",
+          "cooldown": 18.0,
+          "cost": 12.0,
+          "params": {},
+          "id": "fate_s8_02",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "fate",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 8
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "study",
+            "desc": "计算与推演",
+            "weight": 1.3
+          },
+          {
+            "tag": "craft",
+            "desc": "改造身体",
+            "weight": 1.1
+          },
+          {
+            "tag": "gamble",
+            "desc": "用概率下注",
+            "weight": 0.9
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你开始用概率说话。'你有 63% 的概率会死在这。'",
+      "recipe": {
+        "main": [
+          "机器的齿轮",
+          "概率的算式"
+        ],
+        "aux": [
+          "铁粉",
+          "银粉",
+          "白蜡"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 9,
+        "atk": 4,
+        "spirit": 10,
+        "def": 2
+      },
+      "potion": {
+        "name": "机器魔药",
+        "main": [
+          "机器的齿轮",
+          "概率的算式"
+        ],
+        "aux": [
+          "铁粉",
+          "银粉",
+          "白蜡"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 12
+      },
+      "id": "fate_s8",
+      "pathway": "pathway_fate"
+    },
+    {
+      "seq": 7,
+      "name": "幸运儿",
+      "tier": "中序列",
+      "effects": "运气好得不像话。子弹会偏，敌人会滑倒。",
+      "abilities": [
+        {
+          "name": "幸运者",
+          "kind": "passive",
+          "type": "passive",
+          "desc": "生活中经常遇上捡钱、人体描边等好事，但无法控制且有起伏。",
+          "cooldown": 0.0,
+          "cost": 0.0,
+          "params": {},
+          "id": "fate_s7_00",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "fate",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "幸运一闪",
+          "kind": "luck",
+          "type": "active",
+          "desc": "原著中属被动且无法控制：只能顺势引导，让积蓄的幸运在关键时刻以戏剧性方式生效。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "fate_s7_01",
+          "tags": [],
+          "icon": "ab_luck",
+          "element": "fate",
+          "radius": 0.0,
+          "fx": "luck",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "计算",
+          "kind": "divination",
+          "type": "active",
+          "desc": "序列7层面强化：恐怖的计算能力和精准的控制力。",
+          "cooldown": 18.0,
+          "cost": 12.0,
+          "params": {},
+          "id": "fate_s7_02",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "fate",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "原著规则：晋升后原能力随序列层面增强（本序列层面强化）",
+          "tier_boost": true,
+          "origin_seq": 8
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "gamble",
+            "desc": "赌博",
+            "weight": 1.3
+          },
+          {
+            "tag": "trade",
+            "desc": "做风险生意",
+            "weight": 1.0
+          },
+          {
+            "tag": "explore",
+            "desc": "凭运气乱走",
+            "weight": 0.8
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你赢太多次了。你开始害怕下一次运气用光。",
+      "recipe": {
+        "main": [
+          "幸运儿的骰子",
+          "四叶草"
+        ],
+        "aux": [
+          "银粉",
+          "白蜡",
+          "苦艾"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 22,
+        "atk": 8,
+        "spirit": 20,
+        "def": 4
+      },
+      "potion": {
+        "name": "幸运儿魔药",
+        "main": [
+          "幸运儿的骰子",
+          "四叶草"
+        ],
+        "aux": [
+          "银粉",
+          "白蜡",
+          "苦艾"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 14
+      },
+      "id": "fate_s7",
+      "pathway": "pathway_fate"
+    },
+    {
+      "seq": 6,
+      "name": "灾祸教士",
+      "tier": "中序列",
+      "effects": "灾祸的教士。能把厄运分给别人。",
+      "abilities": [
+        {
+          "name": "灾祸",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "被动遭遇各种灾祸，但可以预见并提前做好准备。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "fate_s6_00",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "fate",
+          "radius": 3.5,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "引来灾祸",
+          "kind": "curse",
+          "type": "active",
+          "desc": "主动引来不同程度的灾祸波及目标，自身依靠幸运规避。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "fate_s6_01",
+          "tags": [],
+          "icon": "ab_curse",
+          "element": "fate",
+          "radius": 2.0,
+          "fx": "curse",
+          "range": 8.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "精神风暴",
+          "kind": "mind",
+          "type": "active",
+          "desc": "以高于其他途径的灵性影响对方精神体，带来眩晕或心智迷失。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "fate_s6_02",
+          "tags": [],
+          "icon": "ab_mind",
+          "element": "fate",
+          "radius": 2.0,
+          "fx": "mind",
+          "range": 8.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "preach",
+            "desc": "传播灾祸的教义",
+            "weight": 1.3
+          },
+          {
+            "tag": "curse",
+            "desc": "给他人带来厄运",
+            "weight": 1.1
+          },
+          {
+            "tag": "gamble",
+            "desc": "以灾祸为赌注",
+            "weight": 0.9
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你身边的人开始倒霉。他们说这是巧合，你不这么认为。",
+      "recipe": {
+        "main": [
+          "灾祸教士的铃",
+          "厄运的签"
+        ],
+        "aux": [
+          "黑蜡烛",
+          "银粉",
+          "苦艾"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 45,
+        "atk": 15,
+        "spirit": 36,
+        "def": 9
+      },
+      "potion": {
+        "name": "灾祸教士魔药",
+        "main": [
+          "灾祸教士的铃",
+          "厄运的签"
+        ],
+        "aux": [
+          "黑蜡烛",
+          "银粉",
+          "苦艾"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 16
+      },
+      "id": "fate_s6",
+      "pathway": "pathway_fate"
+    },
+    {
+      "seq": 5,
+      "name": "赢家",
+      "tier": "中序列",
+      "effects": "赢家。总能赢，不管用什么方式。",
+      "abilities": [
+        {
+          "name": "掌控幸运",
+          "kind": "luck",
+          "type": "active",
+          "desc": "在某种程度上掌控住自身的幸运，可积累幸运化解致命危机。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "fate_s5_00",
+          "tags": [],
+          "icon": "ab_luck",
+          "element": "fate",
+          "radius": 0.0,
+          "fx": "luck",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "厄运",
+          "kind": "debuff",
+          "type": "active",
+          "desc": "有限度地给予敌人厄运，让目标变得较为倒霉。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "fate_s5_01",
+          "tags": [],
+          "icon": "ab_curse",
+          "element": "fate",
+          "radius": 2.0,
+          "fx": "debuff",
+          "range": 9.2,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "预感",
+          "kind": "divination",
+          "type": "active",
+          "desc": "预感超强，占卜与反占卜都是神秘学专家。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "fate_s5_02",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "fate",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "gamble",
+            "desc": "赢",
+            "weight": 1.4
+          },
+          {
+            "tag": "steal",
+            "desc": "赢走别人的东西",
+            "weight": 1.1
+          },
+          {
+            "tag": "social",
+            "desc": "在赌桌上赢",
+            "weight": 0.9
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你一直在赢。你开始怀念输的感觉。",
+      "recipe": {
+        "main": [
+          "赢家的骰子",
+          "必胜的牌"
+        ],
+        "aux": [
+          "银粉",
+          "白蜡",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 81,
+        "atk": 23,
+        "spirit": 58,
+        "def": 16
+      },
+      "potion": {
+        "name": "赢家魔药",
+        "main": [
+          "赢家的骰子",
+          "必胜的牌"
+        ],
+        "aux": [
+          "银粉",
+          "白蜡",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 18
+      },
+      "id": "fate_s5",
+      "pathway": "pathway_fate"
+    },
+    {
+      "seq": 4,
+      "name": "厄运法师",
+      "tier": "圣者",
+      "effects": "厄运的法师。能让一片区域变成灾祸之地。",
+      "abilities": [
+        {
+          "name": "厄运领域",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "目标进入一定领域后将会染上厄运。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "fate_s4_00",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "fate",
+          "radius": 4.9,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "厄运叠加",
+          "kind": "curse",
+          "type": "active",
+          "desc": "序列4层次：让厄运层层叠加直至吞没目标。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "fate_s4_01",
+          "tags": [],
+          "icon": "ab_curse",
+          "element": "fate",
+          "radius": 2.8,
+          "fx": "curse",
+          "range": 10.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "curse",
+            "desc": "带来厄运",
+            "weight": 1.3
+          },
+          {
+            "tag": "ritual",
+            "desc": "举行厄运仪式",
+            "weight": 1.2
+          },
+          {
+            "tag": "gamble",
+            "desc": "以厄运下注",
+            "weight": 1.0
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你走到哪里，哪里就开始倒霉。你已经不敢碰别人了。",
+      "recipe": {
+        "main": [
+          "厄运法师的轮",
+          "灾祸的种"
+        ],
+        "aux": [
+          "黑蜡烛",
+          "灰雾结晶",
+          "银粉",
+          "无影之灯"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 144,
+        "atk": 40,
+        "spirit": 104,
+        "def": 29
+      },
+      "potion": {
+        "name": "厄运法师魔药",
+        "main": [
+          "厄运法师的轮",
+          "灾祸的种"
+        ],
+        "aux": [
+          "黑蜡烛",
+          "灰雾结晶",
+          "银粉",
+          "无影之灯"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 20
+      },
+      "id": "fate_s4",
+      "pathway": "pathway_fate"
+    },
+    {
+      "seq": 3,
+      "name": "混乱行者",
+      "tier": "圣者",
+      "effects": "在混乱中行走的人。能在随机中找到必然。",
+      "abilities": [
+        {
+          "name": "混乱行者",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "序列3层次：让一片区域的命运与概率陷入混乱。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "fate_s3_00",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "fate",
+          "radius": 5.18,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 3
+        },
+        {
+          "name": "概率扭曲",
+          "kind": "debuff",
+          "type": "active",
+          "desc": "序列3层次：扭曲事件发生的概率，使敌人的攻击大概率落空。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "fate_s3_01",
+          "tags": [],
+          "icon": "ab_curse",
+          "element": "fate",
+          "radius": 2.96,
+          "fx": "debuff",
+          "range": 10.8,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 3
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "gamble",
+            "desc": "投入混乱",
+            "weight": 1.4
+          },
+          {
+            "tag": "explore",
+            "desc": "随机乱走",
+            "weight": 1.2
+          },
+          {
+            "tag": "observe",
+            "desc": "在混乱中找规律",
+            "weight": 1.0
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你不再计划任何事。计划本身就会被打乱。",
+      "recipe": {
+        "main": [
+          "混乱行者的骰",
+          "无序的核"
+        ],
+        "aux": [
+          "灰雾结晶",
+          "星盐",
+          "银粉",
+          "黑蜡烛"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全",
+      "combat_profile": {
+        "hp": 234,
+        "atk": 63,
+        "spirit": 169,
+        "def": 50
+      },
+      "potion": {
+        "name": "混乱行者魔药",
+        "main": [
+          "混乱行者的骰",
+          "无序的核"
+        ],
+        "aux": [
+          "灰雾结晶",
+          "星盐",
+          "银粉",
+          "黑蜡烛"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 22
+      },
+      "id": "fate_s3",
+      "pathway": "pathway_fate"
+    },
+    {
+      "seq": 2,
+      "name": "先知",
+      "tier": "天使",
+      "effects": "先知。能看见未来的主干，也能看见分支的尽头。",
+      "abilities": [
+        {
+          "name": "先知",
+          "kind": "divination",
+          "type": "active",
+          "desc": "序列2层次：预见未来，洞悉命运长河。",
+          "cooldown": 50.0,
+          "cost": 55.0,
+          "params": {},
+          "id": "fate_s2_00",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "fate",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 2
+        },
+        {
+          "name": "命运揭示",
+          "kind": "divination",
+          "type": "active",
+          "desc": "序列2层次：揭示目标的命运轨迹并加以干涉。",
+          "cooldown": 50.0,
+          "cost": 55.0,
+          "params": {},
+          "id": "fate_s2_01",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "fate",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 2
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "divination",
+            "desc": "观测未来",
+            "weight": 1.4
+          },
+          {
+            "tag": "study",
+            "desc": "研究命运",
+            "weight": 1.3
+          },
+          {
+            "tag": "ritual",
+            "desc": "举行预言仪式",
+            "weight": 1.1
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你说的话都会成真。你开始不敢说话。",
+      "recipe": {
+        "main": [
+          "先知的眼",
+          "命运的卷"
+        ],
+        "aux": [
+          "灰雾结晶",
+          "星盐",
+          "无影之灯",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全",
+      "combat_profile": {
+        "hp": 378,
+        "atk": 100,
+        "spirit": 273,
+        "def": 81
+      },
+      "potion": {
+        "name": "先知魔药",
+        "main": [
+          "先知的眼",
+          "命运的卷"
+        ],
+        "aux": [
+          "灰雾结晶",
+          "星盐",
+          "无影之灯",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 24
+      },
+      "id": "fate_s2",
+      "pathway": "pathway_fate"
+    },
+    {
+      "seq": 1,
+      "name": "水银之蛇",
+      "tier": "天使",
+      "effects": "吞尾的命运之蛇。能在时间中循环，把结果重来。",
+      "abilities": [
+        {
+          "name": "命运循环",
+          "kind": "control",
+          "type": "active",
+          "desc": "让人陷入时间流动却固定在某个范围的循环往复状态。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "fate_s1_00",
+          "tags": [],
+          "icon": "ab_chains",
+          "element": "fate",
+          "radius": 2.46,
+          "fx": "control",
+          "range": 12.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 1
+        },
+        {
+          "name": "重启",
+          "kind": "revive",
+          "type": "active",
+          "desc": "万物之重启：重启一定区域内的状态或发生的事情。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "fate_s1_01",
+          "tags": [],
+          "icon": "ab_revive",
+          "element": "fate",
+          "radius": 0.0,
+          "fx": "revive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 1
+        },
+        {
+          "name": "逆转胚胎",
+          "kind": "revive",
+          "type": "active",
+          "desc": "遇到难以摆脱的危险时重启循环、逆转为胚胎。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "fate_s1_02",
+          "tags": [],
+          "icon": "ab_revive",
+          "element": "fate",
+          "radius": 0.0,
+          "fx": "revive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 1
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "gamble",
+            "desc": "以命运为食",
+            "weight": 1.4
+          },
+          {
+            "tag": "ritual",
+            "desc": "主持循环的仪式",
+            "weight": 1.4
+          },
+          {
+            "tag": "observe",
+            "desc": "观察命运的咬合",
+            "weight": 1.2
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你已经重来过太多次。你记不清哪个版本才是第一次。",
+      "recipe": {
+        "main": [
+          "水银之蛇的鳞",
+          "循环的尾"
+        ],
+        "aux": [
+          "灰雾结晶",
+          "星盐",
+          "无影之灯",
+          "源堡的尘埃"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 630,
+        "atk": 158,
+        "spirit": 442,
+        "def": 135
+      },
+      "potion": {
+        "name": "水银之蛇魔药",
+        "main": [
+          "水银之蛇的鳞",
+          "循环的尾"
+        ],
+        "aux": [
+          "灰雾结晶",
+          "星盐",
+          "无影之灯",
+          "源堡的尘埃"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 26
+      },
+      "id": "fate_s1",
+      "pathway": "pathway_fate"
+    },
+    {
+      "seq": 0,
+      "name": "命运之轮",
+      "tier": "真神",
+      "effects": "命运之轮。命运、概率与循环的本源。",
+      "abilities": [
+        {
+          "name": "命运之轮",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "在命运的洪流里找到正确的契机，执掌命运权柄。",
+          "cooldown": 180.0,
+          "cost": 160.0,
+          "params": {},
+          "id": "fate_s0_00",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "fate",
+          "radius": 6.02,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 0
+        },
+        {
+          "name": "命运洪流",
+          "kind": "damage",
+          "type": "active",
+          "desc": "序列0层次：让命运洪流碾过敌人。",
+          "cooldown": 180.0,
+          "cost": 160.0,
+          "params": {},
+          "id": "fate_s0_01",
+          "tags": [],
+          "icon": "ab_curse",
+          "element": "chaos",
+          "radius": 1.72,
+          "fx": "damage",
+          "range": 13.2,
+          "power": 7.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 0
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "ritual",
+            "desc": "拨动命运之轮",
+            "weight": 1.5
+          },
+          {
+            "tag": "gamble",
+            "desc": "与命运对赌",
+            "weight": 1.4
+          },
+          {
+            "tag": "observe",
+            "desc": "观察轮转",
+            "weight": 1.3
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": {
+        "required": true,
+        "recommended": true,
+        "name": "命运之轮晋升仪式",
+        "steps": [
+          "在命运的洪流里找到正确的契机"
+        ],
+        "items": [],
+        "condition": "序列1至5的仪式用于稳定状态，存在替代方法；序列0必须完成成神仪式。",
+        "failure": "仪式不足会增加魔药失控风险。",
+        "source": "https://h5.if.qidian.com/h5/workSet/main?bookId=1010868264&albumId=131&catelogId=69153"
+      },
+      "loss_of_control": "你成了命运之轮。所有人都在你身上转，而你哪儿也去不了。",
+      "recipe": {
+        "main": [
+          "命运之轮的唯一性",
+          "光之钥"
+        ],
+        "aux": [
+          "源堡的尘埃",
+          "星盐",
+          "无影之灯",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全",
+      "combat_profile": {
+        "hp": 1080,
+        "atk": 273,
+        "spirit": 780,
+        "def": 234
+      },
+      "potion": {
+        "name": "命运之轮魔药",
+        "main": [
+          "命运之轮的唯一性",
+          "光之钥"
+        ],
+        "aux": [
+          "源堡的尘埃",
+          "星盐",
+          "无影之灯",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 28
+      },
+      "id": "fate_s0",
+      "pathway": "pathway_fate"
+    }
+  ],
+  "uniqueness": {
+    "id": "item_unique_fate",
+    "name": "命运之轮途径的唯一性",
+    "desc": "一枚永远在转的轮盘，指针停在哪个格子上，哪个格子就成为过去。",
+    "note": "原著未逐条给出唯一性的外形与能力细节，此处为游戏化呈现。"
+  }
+}

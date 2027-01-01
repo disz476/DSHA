@@ -1,0 +1,1744 @@
+{
+  "id": "pathway_hermit",
+  "short": "hermit",
+  "name": "隐者途径",
+  "common_name": "窥秘人途径",
+  "tarot": "隐者",
+  "group": "knowledge",
+  "group_name": "知识荒野",
+  "sefirah": "知识荒野",
+  "sefirah_confidence": "高",
+  "god": "隐者",
+  "adjacent": [
+    "pathway_paragon"
+  ],
+  "theme": "隐秘的知识、仪式与预言。知道得越多，越不敢说话。",
+  "combat_style": "法术炮台 + 封印。脆但爆发高，靠预判与封印控制距离。",
+  "profile": {
+    "hp": 0.8,
+    "atk": 1.15,
+    "spirit": 1.45,
+    "def": 0.8
+  },
+  "source": "原著序列名 + 游戏化演绎",
+  "confidence": "高",
+  "sequences": [
+    {
+      "seq": 9,
+      "name": "窥秘人",
+      "tier": "低序列",
+      "effects": "了解神秘学知识，懂得仪式魔法，能看见常人看不见的东西。",
+      "abilities": [
+        {
+          "name": "神秘学通识",
+          "kind": "buff",
+          "type": "active",
+          "desc": "主动激发：在魔法、巫术、占星术等神秘知识上有全面但初步的掌握。",
+          "cooldown": 18.0,
+          "cost": 10.0,
+          "params": {},
+          "id": "hermit_s9_00",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "arcane",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "原著设定集 / 小说正文及诡秘 Wiki 能力条目（官方设定集未单列编号）（原著身体/感知特质做成可主动激发）",
+          "origin_seq": 9
+        },
+        {
+          "name": "仪式魔法",
+          "kind": "ritual",
+          "type": "active",
+          "desc": "懂得不少仪式魔法，但很容易感知到隐藏于事物背后的存在。",
+          "cooldown": 14.5,
+          "cost": 8.0,
+          "params": {},
+          "id": "hermit_s9_01",
+          "tags": [],
+          "icon": "ab_ritual",
+          "element": "arcane",
+          "radius": 0.0,
+          "fx": "ritual",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 9
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "study",
+            "desc": "研读神秘学",
+            "weight": 1.3
+          },
+          {
+            "tag": "ritual",
+            "desc": "举行仪式",
+            "weight": 1.0
+          },
+          {
+            "tag": "observe",
+            "desc": "观察异常",
+            "weight": 0.7
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你知道得越多，越觉得世界是一层薄纸。",
+      "recipe": {
+        "main": [
+          "窥秘人的笔记",
+          "仪式粉笔"
+        ],
+        "aux": [
+          "白蜡",
+          "银粉",
+          "苦艾"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 0,
+        "atk": 2,
+        "spirit": 7,
+        "def": 1
+      },
+      "potion": {
+        "name": "窥秘人魔药",
+        "main": [
+          "窥秘人的笔记",
+          "仪式粉笔"
+        ],
+        "aux": [
+          "白蜡",
+          "银粉",
+          "苦艾"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 10
+      },
+      "id": "hermit_s9",
+      "pathway": "pathway_hermit"
+    },
+    {
+      "seq": 8,
+      "name": "格斗学者",
+      "tier": "低序列",
+      "effects": "以学者的方式研究格斗：分析、拆解、复制。",
+      "abilities": [
+        {
+          "name": "格斗学者",
+          "kind": "damage",
+          "type": "active",
+          "desc": "寻求事物背后的秘密，格斗也属于事物的一种。",
+          "cooldown": 18.0,
+          "cost": 12.0,
+          "params": {},
+          "id": "hermit_s8_00",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "arcane",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 6.8,
+          "power": 1.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 8
+        },
+        {
+          "name": "事物之秘",
+          "kind": "divination",
+          "type": "active",
+          "desc": "从格斗等事物中窥见其背后的秘密。",
+          "cooldown": 18.0,
+          "cost": 12.0,
+          "params": {},
+          "id": "hermit_s8_01",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "arcane",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 8
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "train",
+            "desc": "研究并练习格斗",
+            "weight": 1.3
+          },
+          {
+            "tag": "observe",
+            "desc": "分析他人的动作",
+            "weight": 1.1
+          },
+          {
+            "tag": "study",
+            "desc": "阅读格斗理论",
+            "weight": 0.8
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你看人打架会先在脑子里拆解成步骤。这让你很难单纯地看热闹。",
+      "recipe": {
+        "main": [
+          "格斗学者的笔记",
+          "分析的镜"
+        ],
+        "aux": [
+          "白蜡",
+          "皮革",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 8,
+        "atk": 5,
+        "spirit": 12,
+        "def": 2
+      },
+      "potion": {
+        "name": "格斗学者魔药",
+        "main": [
+          "格斗学者的笔记",
+          "分析的镜"
+        ],
+        "aux": [
+          "白蜡",
+          "皮革",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 12
+      },
+      "id": "hermit_s8",
+      "pathway": "pathway_hermit"
+    },
+    {
+      "seq": 7,
+      "name": "巫师",
+      "tier": "中序列",
+      "effects": "掌握真正的巫术：法术、诅咒与仪式强化。",
+      "abilities": [
+        {
+          "name": "巫师",
+          "kind": "damage",
+          "type": "active",
+          "desc": "序列7层次：把神秘学知识化为可实战的巫术。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "hermit_s7_00",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "arcane",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 7.6,
+          "power": 1.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "元素巫术",
+          "kind": "damage",
+          "type": "active",
+          "desc": "序列7层次：可使用冰、火、电等元素巫术。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "hermit_s7_01",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "arcane",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 7.6,
+          "power": 1.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "照明术",
+          "kind": "buff",
+          "type": "active",
+          "desc": "巫师常见法术：洒出粉末并勾勒象征符号，制造明亮光源驱散黑暗。",
+          "cooldown": 10,
+          "cost": 8,
+          "params": {},
+          "icon": "ab_shield",
+          "element": "light",
+          "radius": 0.0,
+          "range": 6.0,
+          "fx": "buff",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 7,
+          "id": "hermit_s7_02"
+        },
+        {
+          "name": "驱邪术",
+          "kind": "dispel",
+          "type": "active",
+          "desc": "巫师常见法术：燃烧太阳花粉末散发金色光芒，蒸发鬼魂类生物。",
+          "cooldown": 14,
+          "cost": 14,
+          "params": {},
+          "icon": "ab_dispel",
+          "element": "holy",
+          "radius": 4.0,
+          "range": 7.0,
+          "fx": "dispel",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "power": 1.7,
+          "origin_seq": 7,
+          "id": "hermit_s7_03"
+        },
+        {
+          "name": "扩音术",
+          "kind": "buff",
+          "type": "active",
+          "desc": "巫师常见法术：放大声音与震荡声波。",
+          "cooldown": 10,
+          "cost": 8,
+          "params": {},
+          "icon": "ab_shield",
+          "element": "arcane",
+          "radius": 0.0,
+          "range": 6.0,
+          "fx": "buff",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 7,
+          "id": "hermit_s7_04"
+        },
+        {
+          "name": "闪电术",
+          "kind": "damage",
+          "type": "active",
+          "desc": "巫师常见法术：洒下银白色粉末，召唤一团银白闪电落到目标头上使其昏厥。",
+          "cooldown": 9,
+          "cost": 15,
+          "params": {},
+          "icon": "ab_fire",
+          "element": "lightning",
+          "radius": 2.5,
+          "range": 8.0,
+          "fx": "damage",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "power": 1.75,
+          "origin_seq": 7,
+          "id": "hermit_s7_05"
+        },
+        {
+          "name": "造风术",
+          "kind": "control",
+          "type": "active",
+          "desc": "巫师常见法术：透明粉末引来大风席卷周围，吹开敌人。",
+          "cooldown": 10,
+          "cost": 12,
+          "params": {},
+          "icon": "ab_chains",
+          "element": "wind",
+          "radius": 4.5,
+          "range": 7.0,
+          "fx": "control",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "power": 1.2,
+          "origin_seq": 7,
+          "id": "hermit_s7_06"
+        },
+        {
+          "name": "力场之手",
+          "kind": "control",
+          "type": "active",
+          "desc": "巫师常见法术：洒出铁黑色材料，凝聚无形的巨手抓握或推动目标。",
+          "cooldown": 11,
+          "cost": 14,
+          "params": {},
+          "icon": "ab_chains",
+          "element": "arcane",
+          "radius": 2.5,
+          "range": 8.0,
+          "fx": "control",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "power": 1.5,
+          "origin_seq": 7,
+          "id": "hermit_s7_07"
+        },
+        {
+          "name": "除草术",
+          "kind": "control",
+          "type": "active",
+          "desc": "洒出珍珠般的材料，吹起无形暖风使植物失去活力枯萎。",
+          "cooldown": 10,
+          "cost": 10,
+          "params": {},
+          "icon": "ab_chains",
+          "element": "nature",
+          "radius": 4.0,
+          "range": 7.0,
+          "fx": "control",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "power": 1.3,
+          "origin_seq": 7,
+          "id": "hermit_s7_08"
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "ritual",
+            "desc": "举行巫术仪式",
+            "weight": 1.3
+          },
+          {
+            "tag": "study",
+            "desc": "研究法术结构",
+            "weight": 1.1
+          },
+          {
+            "tag": "craft",
+            "desc": "制作巫术道具",
+            "weight": 0.8
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你的法术越来越准。你开始怀疑，是不是有什么在帮你瞄准。",
+      "recipe": {
+        "main": [
+          "巫师的杖",
+          "咒术的结"
+        ],
+        "aux": [
+          "白蜡",
+          "银粉",
+          "黑蜡烛"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全",
+      "combat_profile": {
+        "hp": 20,
+        "atk": 9,
+        "spirit": 22,
+        "def": 4
+      },
+      "potion": {
+        "name": "巫师魔药",
+        "main": [
+          "巫师的杖",
+          "咒术的结"
+        ],
+        "aux": [
+          "白蜡",
+          "银粉",
+          "黑蜡烛"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 14
+      },
+      "id": "hermit_s7",
+      "pathway": "pathway_hermit"
+    },
+    {
+      "seq": 6,
+      "name": "卷轴教授",
+      "tier": "中序列",
+      "effects": "把法术封进卷轴，随时取用；也能把知识直接灌进别人脑中。",
+      "abilities": [
+        {
+          "name": "制作卷轴",
+          "kind": "craft",
+          "type": "active",
+          "desc": "制作卷轴，念出咒文后卷轴燃烧并释放其中能力。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "hermit_s6_00",
+          "tags": [],
+          "icon": "ab_book",
+          "element": "arcane",
+          "radius": 0.0,
+          "fx": "craft",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "冰冻",
+          "kind": "control",
+          "type": "active",
+          "desc": "流光落下，把目标冻结于冰棱之中。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "hermit_s6_01",
+          "tags": [],
+          "icon": "ab_chains",
+          "element": "arcane",
+          "radius": 1.5,
+          "fx": "control",
+          "range": 8.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "麻痹",
+          "kind": "control",
+          "type": "active",
+          "desc": "激射出浅绿色的光华，麻痹目标。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "hermit_s6_02",
+          "tags": [],
+          "icon": "ab_chains",
+          "element": "arcane",
+          "radius": 1.5,
+          "fx": "control",
+          "range": 8.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "craft",
+            "desc": "制作卷轴与护符",
+            "weight": 1.3
+          },
+          {
+            "tag": "study",
+            "desc": "整理知识",
+            "weight": 1.1
+          },
+          {
+            "tag": "social",
+            "desc": "授课",
+            "weight": 0.7
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你的房间堆满卷轴。你开始怕火。",
+      "recipe": {
+        "main": [
+          "卷轴教授的笔",
+          "封存的卷轴"
+        ],
+        "aux": [
+          "白蜡",
+          "银粉",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 40,
+        "atk": 16,
+        "spirit": 41,
+        "def": 8
+      },
+      "potion": {
+        "name": "卷轴教授魔药",
+        "main": [
+          "卷轴教授的笔",
+          "封存的卷轴"
+        ],
+        "aux": [
+          "白蜡",
+          "银粉",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 16
+      },
+      "id": "hermit_s6",
+      "pathway": "pathway_hermit"
+    },
+    {
+      "seq": 5,
+      "name": "星象师",
+      "tier": "中序列",
+      "effects": "以星象读取命运，以星辉灼烧敌人。",
+      "abilities": [
+        {
+          "name": "星光溶解",
+          "kind": "damage",
+          "type": "active",
+          "desc": "星沙化作恢宏光之巨柱笼罩区域，使目标被星光溶解、崩溃消散。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "hermit_s5_00",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "arcane",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 9.2,
+          "power": 1.8,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "星光囚笼",
+          "kind": "control",
+          "type": "active",
+          "desc": "星芒凝缩成巨大的透明琥珀，把目标包裹并限制在原位。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "hermit_s5_01",
+          "tags": [],
+          "icon": "ab_chains",
+          "element": "arcane",
+          "radius": 1.5,
+          "fx": "control",
+          "range": 9.2,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "窥秘之眼",
+          "kind": "divination",
+          "type": "active",
+          "desc": "几十米范围内的一切无遮蔽地呈现于视界，并看见帷幕后的注视。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "hermit_s5_02",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "arcane",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "借星光飞跃",
+          "kind": "movement",
+          "type": "active",
+          "desc": "让船只借星光飞跃，或以星辉构筑长桥。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "hermit_s5_03",
+          "tags": [],
+          "icon": "ab_wind",
+          "element": "arcane",
+          "radius": 0.0,
+          "fx": "movement",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "星之巨柱",
+          "kind": "damage",
+          "type": "active",
+          "desc": "掌心星沙洒下璀璨辉芒交汇成光之巨柱，使目标被星光溶解、崩溃消散。",
+          "cooldown": 12,
+          "cost": 20,
+          "params": {},
+          "icon": "ab_fire",
+          "element": "arcane",
+          "radius": 4.0,
+          "range": 9.0,
+          "fx": "damage",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "power": 2.1,
+          "origin_seq": 5,
+          "id": "hermit_s5_04"
+        },
+        {
+          "name": "星光化身",
+          "kind": "stealth",
+          "type": "active",
+          "desc": "让身影瞬间透明，变成星光聚合的雕像破碎，钻入缝隙后于远处重聚。",
+          "cooldown": 16,
+          "cost": 16,
+          "params": {},
+          "icon": "ab_shadow",
+          "element": "arcane",
+          "radius": 0.0,
+          "range": 6.0,
+          "fx": "stealth",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 5,
+          "id": "hermit_s5_05"
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "divination",
+            "desc": "观测星象",
+            "weight": 1.4
+          },
+          {
+            "tag": "study",
+            "desc": "研究星图",
+            "weight": 1.0
+          },
+          {
+            "tag": "ritual",
+            "desc": "举行星象仪式",
+            "weight": 0.8
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你能看见自己的星。它不太亮。",
+      "recipe": {
+        "main": [
+          "星象师的星图",
+          "星辉的核"
+        ],
+        "aux": [
+          "星盐",
+          "银粉",
+          "白蜡",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 72,
+        "atk": 25,
+        "spirit": 65,
+        "def": 14
+      },
+      "potion": {
+        "name": "星象师魔药",
+        "main": [
+          "星象师的星图",
+          "星辉的核"
+        ],
+        "aux": [
+          "星盐",
+          "银粉",
+          "白蜡",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 18
+      },
+      "id": "hermit_s5",
+      "pathway": "pathway_hermit"
+    },
+    {
+      "seq": 4,
+      "name": "神秘学家",
+      "tier": "圣者",
+      "effects": "神秘学的全才：封印、仪式、诅咒、解析，无一不精。",
+      "abilities": [
+        {
+          "name": "窥秘之眼",
+          "kind": "divination",
+          "type": "active",
+          "desc": "可自由开关并放置他人身上，它看见的就等于使用者看见的。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "hermit_s4_00",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "arcane",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "短暂的幸运",
+          "kind": "luck",
+          "type": "active",
+          "desc": "解析命运之蛇血液所得，能在短时间内提升幸运概率。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "hermit_s4_01",
+          "tags": [],
+          "icon": "ab_luck",
+          "element": "arcane",
+          "radius": 0.0,
+          "fx": "luck",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "神秘再现",
+          "kind": "ritual",
+          "type": "active",
+          "desc": "从掌握的神秘学知识里汲取力量创造魔法，知识越少人知道越强大。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "hermit_s4_02",
+          "tags": [],
+          "icon": "ab_ritual",
+          "element": "arcane",
+          "radius": 0.0,
+          "fx": "ritual",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "卖火柴的小女孩",
+          "kind": "mind",
+          "type": "active",
+          "desc": "童话魔法：凝聚出燃着的火柴，让敌人陷入幻觉。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "hermit_s4_03",
+          "tags": [],
+          "icon": "ab_mind",
+          "element": "fire",
+          "radius": 2.8,
+          "fx": "mind",
+          "range": 10.0,
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 4
+        },
+        {
+          "name": "灰姑娘",
+          "kind": "transform",
+          "type": "active",
+          "desc": "童话魔法：改变自身的容貌、形象和气质。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "hermit_s4_04",
+          "tags": [],
+          "icon": "ab_transform",
+          "element": "arcane",
+          "radius": 0.0,
+          "fx": "transform",
+          "range": 0.0,
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 4
+        },
+        {
+          "name": "背叛之宴",
+          "kind": "control",
+          "type": "active",
+          "desc": "童话魔法：凝聚远古太阳神被分食的画面，唤醒或赋予目标手中物品灵智并使其背叛。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "hermit_s4_05",
+          "tags": [],
+          "icon": "ab_chains",
+          "element": "chaos",
+          "radius": 2.8,
+          "fx": "curse",
+          "range": 10.0,
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 4
+        },
+        {
+          "name": "神奇的号角",
+          "kind": "damage",
+          "type": "active",
+          "desc": "童话魔法：凝聚深色古老号角，吹响后音波叠加粉碎敌人和空间。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "hermit_s4_06",
+          "tags": [],
+          "icon": "ab_fire",
+          "element": "sound",
+          "radius": 1.4,
+          "fx": "damage",
+          "range": 10.0,
+          "power": 2.0,
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 4
+        },
+        {
+          "name": "丑小鸭",
+          "kind": "buff",
+          "type": "active",
+          "desc": "童话魔法：在背部凝聚洁白虚幻羽毛，短暂展露不完整神话生物形态的力量（每次十秒）。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "hermit_s4_07",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "arcane",
+          "radius": 0.0,
+          "fx": "buff",
+          "range": 0.0,
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 4
+        },
+        {
+          "name": "朗基努斯之枪",
+          "kind": "damage",
+          "type": "active",
+          "desc": "童话魔法：凝聚燃烧血色暗红火焰的古老长枪投掷，攻击力极强。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "hermit_s4_08",
+          "tags": [],
+          "icon": "ab_fire",
+          "element": "blood",
+          "radius": 1.4,
+          "fx": "damage",
+          "range": 10.0,
+          "power": 2.0,
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 4
+        },
+        {
+          "name": "皇帝的新衣",
+          "kind": "shield",
+          "type": "active",
+          "desc": "童话魔法：变成根本不存在的东西而不会遭受创伤。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "hermit_s4_09",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "arcane",
+          "radius": 0.0,
+          "fx": "stealth",
+          "range": 0.0,
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 4
+        },
+        {
+          "name": "白雪公主",
+          "kind": "divination",
+          "type": "active",
+          "desc": "童话魔法：凝聚一面虚幻古老的镜子，提升预言能力的成功率与准确性。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "hermit_s4_10",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "arcane",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 4
+        },
+        {
+          "name": "睡美人",
+          "kind": "control",
+          "type": "active",
+          "desc": "童话魔法：使敌人极度疲惫并陷入沉睡。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "hermit_s4_11",
+          "tags": [],
+          "icon": "ab_chains",
+          "element": "dream",
+          "radius": 2.1,
+          "fx": "control",
+          "range": 10.0,
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 4
+        },
+        {
+          "name": "桃花的源头",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "童话魔法：创造一片与外界隔绝、很难连通的结界。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "hermit_s4_12",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "arcane",
+          "radius": 4.9,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 4
+        },
+        {
+          "name": "岁月的棋局",
+          "kind": "control",
+          "type": "active",
+          "desc": "童话魔法：让目标行动变得缓慢，如同进入时间流速不同的区域。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "hermit_s4_13",
+          "tags": [],
+          "icon": "ab_chains",
+          "element": "time",
+          "radius": 2.8,
+          "fx": "debuff",
+          "range": 10.0,
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 4
+        },
+        {
+          "name": "阿里阿德涅之线",
+          "kind": "divination",
+          "type": "active",
+          "desc": "童话魔法：制造一个可以指引方向的毛线团。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "hermit_s4_14",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "arcane",
+          "radius": 0.0,
+          "fx": "utility",
+          "range": 0.0,
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 4
+        },
+        {
+          "name": "杰克与豌豆",
+          "kind": "control",
+          "type": "active",
+          "desc": "童话魔法：制造巨大的豌豆藤缠绕禁锢敌人。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "hermit_s4_15",
+          "tags": [],
+          "icon": "ab_chains",
+          "element": "nature",
+          "radius": 1.4,
+          "fx": "summon",
+          "range": 10.0,
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 4
+        },
+        {
+          "name": "哈迪斯的隐身帽",
+          "kind": "stealth",
+          "type": "active",
+          "desc": "童话魔法：戴上一顶能让人隐身的帽子。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "hermit_s4_16",
+          "tags": [],
+          "icon": "ab_shadow",
+          "element": "shadow",
+          "radius": 0.0,
+          "fx": "stealth",
+          "range": 0.0,
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 4
+        },
+        {
+          "name": "美人鱼",
+          "kind": "movement",
+          "type": "active",
+          "desc": "童话魔法：化作泡沫消失，脱离原地。",
+          "cooldown": 14,
+          "cost": 14,
+          "params": {},
+          "icon": "ab_wind",
+          "element": "water",
+          "radius": 0.0,
+          "range": 6.0,
+          "fx": "movement",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 4,
+          "id": "hermit_s4_17"
+        },
+        {
+          "name": "理想乡",
+          "kind": "teleport",
+          "type": "active",
+          "desc": "童话魔法：打开不在现实也不在灵界的「理想乡」之门，踏入完全隐藏的净土。",
+          "cooldown": 40,
+          "cost": 30,
+          "params": {},
+          "icon": "ab_portal",
+          "element": "spatial",
+          "radius": 0.0,
+          "range": 6.0,
+          "fx": "teleport",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 4,
+          "id": "hermit_s4_18"
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "ritual",
+            "desc": "研究并举行仪式",
+            "weight": 1.4
+          },
+          {
+            "tag": "study",
+            "desc": "研读禁忌文献",
+            "weight": 1.2
+          },
+          {
+            "tag": "craft",
+            "desc": "制作封印物",
+            "weight": 1.0
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": {
+        "required": false,
+        "recommended": true,
+        "name": "神秘学家晋升仪式",
+        "steps": [
+          "需要完全解析一滴神话生物的血液，从中获得复杂而庞大的知识，这属于仪式的一部分，而因为采用的神话生物血液不同，一旦成功，他们在‘神秘学家’这个阶段的擅长也会有一定的不同"
+        ],
+        "items": [],
+        "condition": "序列1至5的仪式用于稳定状态，存在替代方法；序列0必须完成成神仪式。",
+        "failure": "仪式不足会增加魔药失控风险。",
+        "source": "https://h5.if.qidian.com/h5/workSet/main?bookId=1010868264&albumId=131&catelogId=69153"
+      },
+      "loss_of_control": "你知道太多不该知道的仪式。你开始害怕自己的手。",
+      "recipe": {
+        "main": [
+          "神秘学家的圆规",
+          "封印的匣"
+        ],
+        "aux": [
+          "白蜡",
+          "银粉",
+          "黑蜡烛",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 128,
+        "atk": 44,
+        "spirit": 116,
+        "def": 26
+      },
+      "potion": {
+        "name": "神秘学家魔药",
+        "main": [
+          "神秘学家的圆规",
+          "封印的匣"
+        ],
+        "aux": [
+          "白蜡",
+          "银粉",
+          "黑蜡烛",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 20
+      },
+      "id": "hermit_s4",
+      "pathway": "pathway_hermit"
+    },
+    {
+      "seq": 3,
+      "name": "预言大师",
+      "tier": "圣者",
+      "effects": "能看见未来的主干与分支，并选择其中一条。",
+      "abilities": [
+        {
+          "name": "预言",
+          "kind": "divination",
+          "type": "active",
+          "desc": "预言：窥探命运的秘密。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "hermit_s3_00",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "arcane",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 3
+        },
+        {
+          "name": "星之预言",
+          "kind": "divination",
+          "type": "active",
+          "desc": "序列3层次：以星象与灵界信息推演未来。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "hermit_s3_01",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "arcane",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 3
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "divination",
+            "desc": "观测并记录未来",
+            "weight": 1.4
+          },
+          {
+            "tag": "study",
+            "desc": "研究命运的结构",
+            "weight": 1.2
+          },
+          {
+            "tag": "ritual",
+            "desc": "举行预言仪式",
+            "weight": 1.0
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你知道明天会发生什么。这让你今天什么都做不下去。",
+      "recipe": {
+        "main": [
+          "预言大师的星盘",
+          "未来的碎片"
+        ],
+        "aux": [
+          "灰雾结晶",
+          "星盐",
+          "无影之灯",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 208,
+        "atk": 69,
+        "spirit": 188,
+        "def": 44
+      },
+      "potion": {
+        "name": "预言大师魔药",
+        "main": [
+          "预言大师的星盘",
+          "未来的碎片"
+        ],
+        "aux": [
+          "灰雾结晶",
+          "星盐",
+          "无影之灯",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 22
+      },
+      "id": "hermit_s3",
+      "pathway": "pathway_hermit"
+    },
+    {
+      "seq": 2,
+      "name": "贤者",
+      "tier": "天使",
+      "effects": "贤者。知识、智慧与真理的化身。",
+      "abilities": [
+        {
+          "name": "贤者",
+          "kind": "transform",
+          "type": "active",
+          "desc": "将身体虚化，分解成庞杂的知识，变成纯粹的信息流生物。",
+          "cooldown": 50.0,
+          "cost": 55.0,
+          "params": {},
+          "id": "hermit_s2_00",
+          "tags": [],
+          "icon": "ab_transform",
+          "element": "arcane",
+          "radius": 0.0,
+          "fx": "transform",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 2
+        },
+        {
+          "name": "信息洪流",
+          "kind": "damage",
+          "type": "active",
+          "desc": "以庞杂的信息洪流冲刷敌人。",
+          "cooldown": 50.0,
+          "cost": 55.0,
+          "params": {},
+          "id": "hermit_s2_01",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "arcane",
+          "radius": 1.56,
+          "fx": "damage",
+          "range": 11.6,
+          "power": 2.6,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 2
+        },
+        {
+          "name": "信息流化身",
+          "kind": "transform",
+          "type": "active",
+          "desc": "将身体虚化解成一股股庞杂的知识，变成纯粹的信息流生物。",
+          "cooldown": 22,
+          "cost": 24,
+          "params": {},
+          "icon": "ab_transform",
+          "element": "arcane",
+          "radius": 0.0,
+          "range": 6.0,
+          "fx": "transform",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 2,
+          "id": "hermit_s2_02"
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "study",
+            "desc": "追求真理",
+            "weight": 1.5
+          },
+          {
+            "tag": "social",
+            "desc": "教导他人",
+            "weight": 1.2
+          },
+          {
+            "tag": "ritual",
+            "desc": "举行智慧的仪式",
+            "weight": 1.1
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": {
+        "required": false,
+        "recommended": true,
+        "name": "贤者晋升仪式",
+        "steps": [
+          "阻止一场涉及高层次力量的灾难。仪式本质是需要与该行为产生的灵界信息建立起某种联系，这样的信息有鲜明的烙印以及舍弃很高层次而显得异常坚固，短时间内不会被其余信息冲散，帮助晋升者初步稳定住自身的意识，一点点收拢起发散淡化的本体信息洪流。"
+        ],
+        "items": [],
+        "condition": "序列1至5的仪式用于稳定状态，存在替代方法；序列0必须完成成神仪式。",
+        "failure": "仪式不足会增加魔药失控风险。",
+        "source": "https://h5.if.qidian.com/h5/workSet/main?bookId=1010868264&albumId=131&catelogId=69153"
+      },
+      "loss_of_control": "你知道得越多，越说不出话。真理太大了，语言装不下。",
+      "recipe": {
+        "main": [
+          "贤者的书",
+          "真理的碎片"
+        ],
+        "aux": [
+          "灰雾结晶",
+          "无影之灯",
+          "星盐",
+          "白蜡"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 336,
+        "atk": 109,
+        "spirit": 304,
+        "def": 72
+      },
+      "potion": {
+        "name": "贤者魔药",
+        "main": [
+          "贤者的书",
+          "真理的碎片"
+        ],
+        "aux": [
+          "灰雾结晶",
+          "无影之灯",
+          "星盐",
+          "白蜡"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 24
+      },
+      "id": "hermit_s2",
+      "pathway": "pathway_hermit"
+    },
+    {
+      "seq": 1,
+      "name": "知识皇帝",
+      "tier": "天使",
+      "effects": "知识的皇帝。所有知识都是你的领土。",
+      "abilities": [
+        {
+          "name": "知识赋能",
+          "kind": "buff",
+          "type": "active",
+          "desc": "能将实质的力量赋予抽象的知识。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "hermit_s1_00",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "arcane",
+          "radius": 0.0,
+          "fx": "buff",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 1
+        },
+        {
+          "name": "知识灌注",
+          "kind": "mind",
+          "type": "active",
+          "desc": "在眼眸内凝聚符号，把大量无用知识灌入目标脑海撑爆其脑袋。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "hermit_s1_01",
+          "tags": [],
+          "icon": "ab_mind",
+          "element": "arcane",
+          "radius": 3.28,
+          "fx": "mind",
+          "range": 12.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 1
+        },
+        {
+          "name": "伪造信息",
+          "kind": "mind",
+          "type": "active",
+          "desc": "伪造正常的信息，沿着灵体之线传播。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "hermit_s1_02",
+          "tags": [],
+          "icon": "ab_mind",
+          "element": "arcane",
+          "radius": 3.28,
+          "fx": "mind",
+          "range": 12.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 1
+        },
+        {
+          "name": "信息光球",
+          "kind": "damage",
+          "type": "active",
+          "desc": "把周围的信息吸聚到掌心，凝成一团虚幻的光球。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "hermit_s1_03",
+          "tags": [],
+          "icon": "ab_fire",
+          "element": "arcane",
+          "radius": 1.64,
+          "fx": "damage",
+          "range": 12.4,
+          "power": 3.35,
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 1
+        },
+        {
+          "name": "赋予知识力量",
+          "kind": "buff",
+          "type": "active",
+          "desc": "将实质的力量赋予抽象的知识，纳入自身信息流。",
+          "cooldown": 20,
+          "cost": 26,
+          "params": {},
+          "icon": "ab_shield",
+          "element": "arcane",
+          "radius": 0.0,
+          "range": 6.0,
+          "fx": "buff",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 1,
+          "id": "hermit_s1_04"
+        },
+        {
+          "name": "知识灌输",
+          "kind": "mind",
+          "type": "active",
+          "desc": "将庞杂无用的知识灌入目标脑海，撑爆其脑袋。",
+          "cooldown": 14,
+          "cost": 24,
+          "params": {},
+          "icon": "ab_mind",
+          "element": "mind",
+          "radius": 4.0,
+          "range": 8.0,
+          "fx": "mind",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "power": 2.2,
+          "origin_seq": 1,
+          "id": "hermit_s1_05"
+        },
+        {
+          "name": "信息伪造",
+          "kind": "mind",
+          "type": "active",
+          "desc": "伪造正常的信息，沿着灵体之线传播，误导目标。",
+          "cooldown": 16,
+          "cost": 22,
+          "params": {},
+          "icon": "ab_mind",
+          "element": "mind",
+          "radius": 4.0,
+          "range": 9.0,
+          "fx": "mind",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "power": 1.4,
+          "origin_seq": 1,
+          "id": "hermit_s1_06"
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "study",
+            "desc": "掌握一切知识",
+            "weight": 1.5
+          },
+          {
+            "tag": "ritual",
+            "desc": "主持知识的仪式",
+            "weight": 1.3
+          },
+          {
+            "tag": "social",
+            "desc": "传授或隐藏知识",
+            "weight": 1.1
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你知道一切。你开始怀念还有东西可以学的时候。",
+      "recipe": {
+        "main": [
+          "知识皇帝的冠",
+          "全知的书页"
+        ],
+        "aux": [
+          "灰雾结晶",
+          "无影之灯",
+          "星盐",
+          "源堡的尘埃"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 560,
+        "atk": 172,
+        "spirit": 493,
+        "def": 120
+      },
+      "potion": {
+        "name": "知识皇帝魔药",
+        "main": [
+          "知识皇帝的冠",
+          "全知的书页"
+        ],
+        "aux": [
+          "灰雾结晶",
+          "无影之灯",
+          "星盐",
+          "源堡的尘埃"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 26
+      },
+      "id": "hermit_s1",
+      "pathway": "pathway_hermit"
+    },
+    {
+      "seq": 0,
+      "name": "隐者",
+      "tier": "真神",
+      "effects": "隐者。隐秘、知识与真理的化身。",
+      "abilities": [
+        {
+          "name": "信息洪流",
+          "kind": "damage",
+          "type": "active",
+          "desc": "化身成由庞杂信息组成的虚幻洪流，淹没一切。",
+          "cooldown": 180.0,
+          "cost": 160.0,
+          "params": {},
+          "id": "hermit_s0_00",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "arcane",
+          "radius": 1.72,
+          "fx": "damage",
+          "range": 13.2,
+          "power": 7.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 2
+        },
+        {
+          "name": "全知之秘",
+          "kind": "divination",
+          "type": "active",
+          "desc": "洞悉一切知识与秘密。",
+          "cooldown": 180.0,
+          "cost": 160.0,
+          "params": {},
+          "id": "hermit_s0_01",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "arcane",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 0
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "study",
+            "desc": "独自研究",
+            "weight": 1.5
+          },
+          {
+            "tag": "ritual",
+            "desc": "举行隐秘的仪式",
+            "weight": 1.4
+          },
+          {
+            "tag": "stealth",
+            "desc": "隐藏自己",
+            "weight": 1.3
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你成了隐者。世界还在运转，只是不再有你的位置。",
+      "recipe": {
+        "main": [
+          "隐者的唯一性",
+          "知识荒野的沙"
+        ],
+        "aux": [
+          "源堡的尘埃",
+          "灰雾结晶",
+          "无影之灯",
+          "星盐"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 960,
+        "atk": 299,
+        "spirit": 870,
+        "def": 208
+      },
+      "potion": {
+        "name": "隐者魔药",
+        "main": [
+          "隐者的唯一性",
+          "知识荒野的沙"
+        ],
+        "aux": [
+          "源堡的尘埃",
+          "灰雾结晶",
+          "无影之灯",
+          "星盐"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 28
+      },
+      "id": "hermit_s0",
+      "pathway": "pathway_hermit"
+    }
+  ],
+  "uniqueness": {
+    "id": "item_unique_hermit",
+    "name": "隐者途径的唯一性",
+    "desc": "一本合着的书。书页上的字只在你不看的时候移动。",
+    "note": "原著未逐条给出唯一性的外形与能力细节，此处为游戏化呈现。"
+  }
+}

@@ -1,0 +1,643 @@
+[
+ {
+  "id": "npc_dunn",
+  "name": "邓恩·史密斯",
+  "faction": "faction_police",
+  "region": "tingen",
+  "role": "值夜者小队长",
+  "personality": "沉稳、迟钝于情感、可靠",
+  "goal": "保护廷根的普通人，守住值夜者的底线",
+  "schedule": [
+   {
+    "start": 8,
+    "end": 12,
+    "place": "tingen_police"
+   },
+   {
+    "start": 13,
+    "end": 18,
+    "place": "tingen_police"
+   },
+   {
+    "start": 20,
+    "end": 23,
+    "place": "tingen_tavern"
+   }
+  ],
+  "knowledge": [
+   "lore_22_pathways",
+   "lore_loss_control"
+  ],
+  "seq": "黑暗途径·守夜人",
+  "level": 4
+ },
+ {
+  "id": "npc_old_neil",
+  "name": "老尼尔",
+  "faction": "faction_police",
+  "region": "tingen",
+  "role": "值夜者成员，仪式专家",
+  "personality": "健忘、唠叨、善良",
+  "goal": "攒钱结婚，研究仪式",
+  "schedule": [
+   {
+    "start": 9,
+    "end": 17,
+    "place": "tingen_police"
+   }
+  ],
+  "knowledge": [
+   "lore_acting",
+   "lore_divination_basic"
+  ],
+  "seq": "学徒途径·记录官",
+  "level": 6
+ },
+ {
+  "id": "npc_frye",
+  "name": "弗雷",
+  "faction": "faction_police",
+  "region": "tingen",
+  "role": "值夜者成员",
+  "personality": "沉默、嗜睡、忠诚",
+  "goal": "活下去",
+  "schedule": [
+   {
+    "start": 10,
+    "end": 18,
+    "place": "tingen_police"
+   }
+  ],
+  "knowledge": [
+   "lore_loss_control"
+  ],
+  "seq": "收尸人途径·掘墓人",
+  "level": 8
+ },
+ {
+  "id": "npc_azik",
+  "name": "阿兹克·艾格斯",
+  "faction": "",
+  "region": "tingen",
+  "role": "霍伊大学历史系讲师",
+  "personality": "温和、神秘、记忆缺失",
+  "goal": "找回失去的记忆",
+  "schedule": [
+   {
+    "start": 9,
+    "end": 16,
+    "place": "tingen_university"
+   }
+  ],
+  "knowledge": [
+   "lore_roselle_diary"
+  ],
+  "seq": "死神途径·不死者",
+  "level": 4
+ },
+ {
+  "id": "npc_tris",
+  "name": "特莉丝",
+  "faction": "faction_aurora",
+  "region": "backlund",
+  "role": "极光会成员",
+  "personality": "狂热、优雅、危险",
+  "goal": "迎接真实的造物主",
+  "schedule": [
+   {
+    "start": 20,
+    "end": 4,
+    "place": "backlund_east"
+   }
+  ],
+  "knowledge": [
+   "lore_loss_control"
+  ],
+  "seq": "魔女途径·女巫",
+  "level": 7
+ },
+ {
+  "id": "npc_audrey",
+  "name": "奥黛丽·霍尔",
+  "faction": "",
+  "region": "backlund",
+  "role": "霍尔家族千金",
+  "personality": "好奇、善良、聪慧",
+  "goal": "理解这个世界的真相",
+  "schedule": [
+   {
+    "start": 9,
+    "end": 17,
+    "place": "backlund_west"
+   }
+  ],
+  "knowledge": [
+   "lore_22_pathways"
+  ],
+  "seq": "观众途径·观众",
+  "level": 9
+ },
+ {
+  "id": "npc_alger",
+  "name": "阿尔杰·威尔逊",
+  "faction": "faction_sea",
+  "region": "bayam",
+  "role": "船长",
+  "personality": "野心、谨慎、贪婪",
+  "goal": "成为海上之王",
+  "schedule": [
+   {
+    "start": 6,
+    "end": 20,
+    "place": "bayam_port"
+   }
+  ],
+  "knowledge": [
+   "lore_spirit_world"
+  ],
+  "seq": "水手途径·航海家",
+  "level": 7
+ },
+ {
+  "id": "npc_rosago",
+  "name": "罗萨戈",
+  "faction": "faction_aurora",
+  "region": "backlund",
+  "role": "秘偶大师",
+  "personality": "阴沉、算计",
+  "goal": "完成仪式，晋升序列 5",
+  "schedule": [
+   {
+    "start": 21,
+    "end": 3,
+    "place": "backlund_east"
+   }
+  ],
+  "knowledge": [
+   "lore_acting"
+  ],
+  "seq": "占卜家途径·秘偶大师",
+  "level": 5
+ },
+ {
+  "id": "npc_shopkeeper",
+  "name": "贝克太太",
+  "faction": "",
+  "region": "tingen",
+  "role": "杂货店老板",
+  "personality": "精明、八卦",
+  "goal": "把店传给女儿",
+  "schedule": [
+   {
+    "start": 7,
+    "end": 19,
+    "place": "tingen_market"
+   }
+  ],
+  "knowledge": [],
+  "seq": "",
+  "level": 10
+ },
+ {
+  "id": "npc_priest",
+  "name": "卡尔神父",
+  "faction": "faction_church_storm",
+  "region": "tingen",
+  "role": "风暴教堂神父",
+  "personality": "严厉、虔诚",
+  "goal": "守住教区",
+  "schedule": [
+   {
+    "start": 6,
+    "end": 18,
+    "place": "tingen_church"
+   }
+  ],
+  "knowledge": [
+   "lore_22_pathways"
+  ],
+  "seq": "水手途径·水手",
+  "level": 9
+ },
+ {
+  "id": "npc_daly",
+  "name": "戴莉·西蒙妮",
+  "faction": "faction_police",
+  "region": "tingen",
+  "role": "值夜者资深队员·通灵者",
+  "personality": "慵懒、敏锐、爱调侃",
+  "goal": "守住廷根，也守住那个迟钝的队长",
+  "schedule": [
+   {
+    "start": 9,
+    "end": 12,
+    "place": "tingen_police"
+   },
+   {
+    "start": 14,
+    "end": 18,
+    "place": "tingen_police"
+   },
+   {
+    "start": 20,
+    "end": 23,
+    "place": "tingen_tavern"
+   }
+  ],
+  "knowledge": [
+   "lore_22_pathways",
+   "lore_loss_control"
+  ],
+  "seq": "死神途径·看门人",
+  "level": 5
+ },
+ {
+  "id": "npc_leonard",
+  "name": "伦纳德·米切尔",
+  "faction": "faction_police",
+  "region": "tingen",
+  "role": "值夜者队员·午夜诗人",
+  "personality": "散漫、讲义气、爱写诗",
+  "goal": "成为能独当一面的值夜者",
+  "schedule": [
+   {
+    "start": 8,
+    "end": 12,
+    "place": "tingen_police"
+   },
+   {
+    "start": 13,
+    "end": 17,
+    "place": "tingen_library"
+   },
+   {
+    "start": 19,
+    "end": 23,
+    "place": "tingen_tavern"
+   }
+  ],
+  "knowledge": [
+   "lore_22_pathways"
+  ],
+  "seq": "黑暗途径·午夜诗人",
+  "level": 8
+ },
+ {
+  "id": "npc_roseanne",
+  "name": "罗珊",
+  "faction": "faction_police",
+  "region": "tingen",
+  "role": "值夜者文职",
+  "personality": "话多、热心、记性好",
+  "goal": "把每个人的档案都整理清楚",
+  "schedule": [
+   {
+    "start": 9,
+    "end": 12,
+    "place": "tingen_police"
+   },
+   {
+    "start": 13,
+    "end": 18,
+    "place": "tingen_police"
+   }
+  ],
+  "knowledge": [],
+  "seq": "凡人",
+  "level": 0
+ },
+ {
+  "id": "npc_ciel",
+  "name": "西迦·特昂",
+  "faction": "faction_police",
+  "region": "tingen",
+  "role": "值夜者队员·不眠者",
+  "personality": "安静、果决",
+  "goal": "不再让同伴独自死在夜里",
+  "schedule": [
+   {
+    "start": 20,
+    "end": 23,
+    "place": "tingen_police"
+   },
+   {
+    "start": 0,
+    "end": 4,
+    "place": "tingen_church"
+   }
+  ],
+  "knowledge": [
+   "lore_loss_control"
+  ],
+  "seq": "黑暗途径·不眠者",
+  "level": 9
+ },
+ {
+  "id": "npc_law",
+  "name": "洛耀·莱汀",
+  "faction": "faction_police",
+  "region": "tingen",
+  "role": "值夜者队员·不眠者",
+  "personality": "谨慎、寡言",
+  "goal": "查清每一桩失踪案",
+  "schedule": [
+   {
+    "start": 18,
+    "end": 23,
+    "place": "tingen_police"
+   }
+  ],
+  "knowledge": [],
+  "seq": "黑暗途径·不眠者",
+  "level": 9
+ },
+ {
+  "id": "npc_roy",
+  "name": "罗伊·威灵",
+  "faction": "faction_punisher",
+  "region": "loen",
+  "role": "代罚者执事",
+  "personality": "严厉、干脆、对海上规矩近乎固执",
+  "goal": "查清东区河底的钟声，给死者一个交代",
+  "schedule": [
+   {
+    "start": 8,
+    "end": 12,
+    "place": "tingen_east_church"
+   },
+   {
+    "start": 13,
+    "end": 18,
+    "place": "tingen_east_dock"
+   },
+   {
+    "start": 20,
+    "end": 23,
+    "place": "tingen_east_tavern"
+   }
+  ],
+  "knowledge": [
+   "lore_official_beyonders",
+   "lore_red_glove"
+  ],
+  "seq": "暴君途径·航海家",
+  "level": 7,
+  "lines": [
+   "「东区归代罚者管。你在北区那套规矩，到了码头不好使。」",
+   "「河底的钟不是自然响的。它在叫什么东西上来。」",
+   "「先去码头看看。别一个人下水。」"
+  ]
+ },
+ {
+  "id": "npc_old_salt",
+  "name": "老盐",
+  "faction": "faction_sea",
+  "region": "loen",
+  "role": "退休引航员",
+  "personality": "嘴硬、迷信、记得每一场溺亡",
+  "goal": "把最后一次引航的真相说完",
+  "schedule": [
+   {
+    "start": 9,
+    "end": 12,
+    "place": "tingen_east_fish"
+   },
+   {
+    "start": 14,
+    "end": 22,
+    "place": "tingen_east_tavern"
+   }
+  ],
+  "knowledge": [
+   "lore_spirit_world"
+  ],
+  "seq": "凡人",
+  "level": 0,
+  "lines": [
+   "「我引了四十年船。河底那口钟，四十年前也响过一次。」",
+   "「别看水面平。水下有东西在跟着你的桨。」",
+   "「你要真想知道，去七号仓库。别走正门。」"
+  ]
+ },
+ {
+  "id": "npc_fish_aunt",
+  "name": "鱼市阿婆",
+  "faction": "",
+  "region": "loen",
+  "role": "鱼市摊主",
+  "personality": "精明、嘴碎、心不坏",
+  "goal": "把今天的鱼卖完，顺便活着回家",
+  "schedule": [
+   {
+    "start": 5,
+    "end": 15,
+    "place": "tingen_east_fish"
+   },
+   {
+    "start": 16,
+    "end": 19,
+    "place": "tingen_east_tavern"
+   }
+  ],
+  "knowledge": [],
+  "seq": "凡人",
+  "level": 0,
+  "lines": [
+   "「今天的鱼眼睛都朝一个方向看。你说邪门不邪门？」",
+   "「代罚者来了也没用。他们只会在水上走。」",
+   "「买条鱼吧，新鲜。刚从那边的水里捞上来的。」"
+  ]
+ },
+ {
+  "id": "npc_fors",
+  "name": "佛尔思·沃尔",
+  "faction": "faction_tarot",
+  "region": "backlund",
+  "role": "塔罗会「魔术师」· 小说家",
+  "personality": "温和随性、重度拖延，关键时刻重情可靠",
+  "goal": "写出下一本书，并弄清亚伯拉罕家族诅咒的秘密",
+  "schedule": [
+   {
+    "start": 8,
+    "end": 13,
+    "place": "backlund_east_outer_tavern"
+   },
+   {
+    "start": 14,
+    "end": 18,
+    "place": "backlund_east_market"
+   },
+   {
+    "start": 19,
+    "end": 22,
+    "place": "backlund_east_church"
+   }
+  ],
+  "knowledge": [
+   "lore_22_pathways",
+   "lore_acting"
+  ],
+  "seq": "门途径·秘法师",
+  "level": 4
+ },
+ {
+  "id": "npc_xiu",
+  "name": "休·迪尔查",
+  "faction": "faction_police",
+  "region": "backlund",
+  "role": "塔罗会「审判」· 地下仲裁者",
+  "personality": "正义、执着、外表严厉内心柔软",
+  "goal": "查清父亲当年卷入的叛乱真相",
+  "schedule": [
+   {
+    "start": 8,
+    "end": 13,
+    "place": "backlund_east_outer_tavern"
+   },
+   {
+    "start": 14,
+    "end": 18,
+    "place": "backlund_east_market"
+   },
+   {
+    "start": 19,
+    "end": 22,
+    "place": "backlund_east_church"
+   }
+  ],
+  "knowledge": [
+   "lore_advance",
+   "lore_adjacent"
+  ],
+  "seq": "审判者（仲裁人）途径·律令法师",
+  "level": 4
+ },
+ {
+  "id": "npc_katarina",
+  "name": "嘉德丽雅",
+  "faction": "faction_sea",
+  "region": "bayam",
+  "role": "塔罗会「隐者」· 星之上将",
+  "personality": "成熟老练、好奇心旺盛",
+  "goal": "摆脱隐匿贤者的低语，探索星空隐秘",
+  "schedule": [
+   {
+    "start": 8,
+    "end": 13,
+    "place": "bayam_tavern"
+   },
+   {
+    "start": 14,
+    "end": 18,
+    "place": "bayam_market"
+   },
+   {
+    "start": 19,
+    "end": 22,
+    "place": "bayam_temple"
+   }
+  ],
+  "knowledge": [
+   "lore_divination_basic",
+   "lore_loen_folklore"
+  ],
+  "seq": "隐者（窥秘人）途径·预言大师",
+  "level": 3
+ },
+ {
+  "id": "npc_derrick",
+  "name": "戴里克·伯格",
+  "faction": "faction_tarot",
+  "region": "forsaken_land",
+  "role": "白银城少年·塔罗会「太阳」",
+  "personality": "纯真质朴、坚韧勇敢",
+  "goal": "成为白银城的太阳，拯救仍在黑暗中的人们",
+  "schedule": [
+   {
+    "start": 8,
+    "end": 13,
+    "place": "white_river_auto_7"
+   },
+   {
+    "start": 14,
+    "end": 18,
+    "place": "white_river_auto_8"
+   },
+   {
+    "start": 19,
+    "end": 22,
+    "place": "white_river_auto_5"
+   }
+  ],
+  "knowledge": [
+   "lore_spirit_world",
+   "lore_roselle_diary"
+  ],
+  "seq": "太阳（歌颂者）途径·无暗者",
+  "level": 4
+ },
+ {
+  "id": "npc_emlyn",
+  "name": "埃姆林·怀特",
+  "faction": "faction_church_earth",
+  "region": "backlund",
+  "role": "大地母神教会神父·血族",
+  "personality": "高傲自负、本质单纯，爱收藏人偶",
+  "goal": "寻找让血族重振的救赎之路",
+  "schedule": [
+   {
+    "start": 8,
+    "end": 13,
+    "place": "backlund_north_auto_8"
+   },
+   {
+    "start": 14,
+    "end": 18,
+    "place": "backlund_north_auto_9"
+   },
+   {
+    "start": 19,
+    "end": 22,
+    "place": "backlund_north_church_night2"
+   }
+  ],
+  "knowledge": [
+   "lore_loss_control",
+   "lore_pathway_fool"
+  ],
+  "seq": "月亮（药师）途径·巫王",
+  "level": 4
+ },
+ {
+  "id": "npc_sharon",
+  "name": "莎伦",
+  "faction": "faction_church_night",
+  "region": "backlund",
+  "role": "玫瑰学派节制派成员",
+  "personality": "沉静寡言、克制坚忍",
+  "goal": "与马里奇一起摆脱玫瑰学派纵欲派的追杀",
+  "schedule": [
+   {
+    "start": 8,
+    "end": 13,
+    "place": "backlund_east_outer_tavern"
+   },
+   {
+    "start": 14,
+    "end": 18,
+    "place": "backlund_east_market"
+   },
+   {
+    "start": 19,
+    "end": 22,
+    "place": "backlund_east_church"
+   }
+  ],
+  "knowledge": [
+   "lore_pathway_door",
+   "lore_pathway_error"
+  ],
+  "seq": "被缚者（异种）途径·怨魂",
+  "level": 5
+ }
+]

@@ -1,0 +1,1133 @@
+{
+  "id": "pathway_tower",
+  "short": "tower",
+  "name": "白塔途径",
+  "common_name": "阅读者途径",
+  "tarot": "白塔",
+  "group": "god",
+  "group_name": "上帝",
+  "sefirah": "混沌海",
+  "sefirah_confidence": "高",
+  "god": "白塔（上帝）",
+  "adjacent": [
+    "pathway_sun",
+    "pathway_tyrant",
+    "pathway_hanged",
+    "pathway_spectator"
+  ],
+  "theme": "知识、推理与全知。读懂一切，然后成为一切知识的容器。",
+  "combat_style": "分析 + 预判 + 复合秘术。靠标记弱点与知识增益打出高额精准伤害，怕被近身。",
+  "profile": {
+    "hp": 0.85,
+    "atk": 1.05,
+    "spirit": 1.35,
+    "def": 0.9
+  },
+  "source": "原著序列名 + 游戏化演绎",
+  "confidence": "高",
+  "sequences": [
+    {
+      "seq": 9,
+      "name": "阅读者",
+      "tier": "低序列",
+      "effects": "阅读速度与记忆力大幅提升，能理解晦涩的文本；能进行基础的仪式魔法。",
+      "abilities": [
+        {
+          "name": "记忆提升",
+          "kind": "buff",
+          "type": "active",
+          "desc": "主动激发：记忆的提升和理解能力的增强。",
+          "cooldown": 18.0,
+          "cost": 10.0,
+          "params": {},
+          "id": "tower_s9_00",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "truth",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "原著设定集 / 小说正文及诡秘 Wiki 能力条目（官方设定集未单列编号）（原著身体/感知特质做成可主动激发）",
+          "origin_seq": 9
+        },
+        {
+          "name": "仪式魔法",
+          "kind": "ritual",
+          "type": "active",
+          "desc": "能使用仪式魔法，大量阅读会有丰厚知识储备。",
+          "cooldown": 14.5,
+          "cost": 8.0,
+          "params": {},
+          "id": "tower_s9_01",
+          "tags": [],
+          "icon": "ab_ritual",
+          "element": "truth",
+          "radius": 0.0,
+          "fx": "ritual",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 9
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "study",
+            "desc": "阅读、做笔记、整理知识",
+            "weight": 1.3
+          },
+          {
+            "tag": "observe",
+            "desc": "观察并记录细节",
+            "weight": 0.8
+          },
+          {
+            "tag": "craft",
+            "desc": "抄写与制作书籍",
+            "weight": 0.5
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你会不自觉地读起一切：招牌、报纸、别人摊开的信。有些内容你宁愿没读过。",
+      "recipe": {
+        "main": [
+          "阅读者的书签",
+          "速读的镜片"
+        ],
+        "aux": [
+          "白蜡",
+          "银粉",
+          "纸灰"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 0,
+        "atk": 2,
+        "spirit": 7,
+        "def": 1
+      },
+      "potion": {
+        "name": "阅读者魔药",
+        "main": [
+          "阅读者的书签",
+          "速读的镜片"
+        ],
+        "aux": [
+          "白蜡",
+          "银粉",
+          "纸灰"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 10
+      },
+      "id": "tower_s9",
+      "pathway": "pathway_tower"
+    },
+    {
+      "seq": 8,
+      "name": "推理学员",
+      "tier": "低序列",
+      "effects": "观察力与逻辑能力超乎常人，能从蛛丝马迹还原真相。",
+      "abilities": [
+        {
+          "name": "推理",
+          "kind": "divination",
+          "type": "active",
+          "desc": "观察力提升，逻辑思维能力提升。",
+          "cooldown": 18.0,
+          "cost": 12.0,
+          "params": {},
+          "id": "tower_s8_00",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "truth",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 8
+        },
+        {
+          "name": "仪式魔法专家",
+          "kind": "ritual",
+          "type": "active",
+          "desc": "成为仪式魔法的专家。",
+          "cooldown": 18.0,
+          "cost": 12.0,
+          "params": {},
+          "id": "tower_s8_01",
+          "tags": [],
+          "icon": "ab_ritual",
+          "element": "truth",
+          "radius": 0.0,
+          "fx": "ritual",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 8
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "study",
+            "desc": "研究案件与资料",
+            "weight": 1.3
+          },
+          {
+            "tag": "observe",
+            "desc": "观察并推理",
+            "weight": 1.2
+          },
+          {
+            "tag": "social",
+            "desc": "询问与取证",
+            "weight": 0.6
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你开始把所有人都当成嫌疑人。包括镜子里的那个。",
+      "recipe": {
+        "main": [
+          "推理学员的笔记",
+          "逻辑的锁"
+        ],
+        "aux": [
+          "白蜡",
+          "银粉",
+          "铁粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 8,
+        "atk": 4,
+        "spirit": 11,
+        "def": 2
+      },
+      "potion": {
+        "name": "推理学员魔药",
+        "main": [
+          "推理学员的笔记",
+          "逻辑的锁"
+        ],
+        "aux": [
+          "白蜡",
+          "银粉",
+          "铁粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 12
+      },
+      "id": "tower_s8",
+      "pathway": "pathway_tower"
+    },
+    {
+      "seq": 7,
+      "name": "守知者",
+      "tier": "中序列",
+      "effects": "守护知识，也被知识守护；能用禁书中的内容攻击敌人。",
+      "abilities": [
+        {
+          "name": "解析还原",
+          "kind": "divination",
+          "type": "active",
+          "desc": "借助非凡手段解析并还原一定区域内所发生过的事件。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "tower_s7_00",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "truth",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "武器精通",
+          "kind": "buff",
+          "type": "active",
+          "desc": "武器精通、格斗大师、推理大师。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "tower_s7_01",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "truth",
+          "radius": 0.0,
+          "fx": "buff",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "行动力",
+          "kind": "passive",
+          "type": "passive",
+          "desc": "行动力变强，附带不错的格斗和器械使用能力。",
+          "cooldown": 0.0,
+          "cost": 0.0,
+          "params": {},
+          "id": "tower_s7_02",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "truth",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "study",
+            "desc": "守护、整理、抄录知识",
+            "weight": 1.4
+          },
+          {
+            "tag": "ritual",
+            "desc": "以知识举行仪式",
+            "weight": 0.9
+          },
+          {
+            "tag": "social",
+            "desc": "向他人传授知识",
+            "weight": 0.6
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你会梦见书页在翻动。醒来时手指上沾着墨。",
+      "recipe": {
+        "main": [
+          "守知者的书锁",
+          "禁书的书页"
+        ],
+        "aux": [
+          "白蜡",
+          "银粉",
+          "黑蜡烛"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 21,
+        "atk": 8,
+        "spirit": 20,
+        "def": 4
+      },
+      "potion": {
+        "name": "守知者魔药",
+        "main": [
+          "守知者的书锁",
+          "禁书的书页"
+        ],
+        "aux": [
+          "白蜡",
+          "银粉",
+          "黑蜡烛"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 14
+      },
+      "id": "tower_s7",
+      "pathway": "pathway_tower"
+    },
+    {
+      "seq": 6,
+      "name": "博学者",
+      "tier": "中序列",
+      "effects": "通晓多个领域的知识，能快速学习任何技能。",
+      "abilities": [
+        {
+          "name": "解析",
+          "kind": "divination",
+          "type": "active",
+          "desc": "在具备前置知识时解析对手的非凡能力，辨识擅长与缺陷。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "tower_s6_00",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "truth",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "模仿",
+          "kind": "copy",
+          "type": "active",
+          "desc": "有几率模仿解析过的非凡能力，同序列时始终不如原版。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "tower_s6_01",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "truth",
+          "radius": 1.5,
+          "fx": "copy",
+          "range": 8.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "博学",
+          "kind": "passive",
+          "type": "passive",
+          "desc": "知识越全面，解析与模拟的效果越好。",
+          "cooldown": 0.0,
+          "cost": 0.0,
+          "params": {},
+          "id": "tower_s6_02",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "truth",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "study",
+            "desc": "系统学习一门新学问",
+            "weight": 1.4
+          },
+          {
+            "tag": "craft",
+            "desc": "把知识变成实物",
+            "weight": 0.8
+          },
+          {
+            "tag": "observe",
+            "desc": "观察并归纳规律",
+            "weight": 0.8
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你知道的越多，越觉得无知。那种无知有重量。",
+      "recipe": {
+        "main": [
+          "博学者的笔记",
+          "全科的书页"
+        ],
+        "aux": [
+          "白蜡",
+          "银粉",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 42,
+        "atk": 15,
+        "spirit": 38,
+        "def": 9
+      },
+      "potion": {
+        "name": "博学者魔药",
+        "main": [
+          "博学者的笔记",
+          "全科的书页"
+        ],
+        "aux": [
+          "白蜡",
+          "银粉",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 16
+      },
+      "id": "tower_s6",
+      "pathway": "pathway_tower"
+    },
+    {
+      "seq": 5,
+      "name": "秘术导师",
+      "tier": "中序列",
+      "effects": "能组合多种秘术，创造出临时的复合法术；能传授他人非凡知识。",
+      "abilities": [
+        {
+          "name": "秘术",
+          "kind": "damage",
+          "type": "active",
+          "desc": "掌握神奇多样、独特罕见的秘术。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "tower_s5_00",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "arcane",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 9.2,
+          "power": 1.8,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "自创秘术",
+          "kind": "craft",
+          "type": "active",
+          "desc": "能自行发明创造属于自己的奇怪却有效的法术。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "tower_s5_01",
+          "tags": [],
+          "icon": "ab_book",
+          "element": "truth",
+          "radius": 0.0,
+          "fx": "craft",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "延缓失控",
+          "kind": "heal",
+          "type": "active",
+          "desc": "可以用秘术延缓非凡者自身的失控。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "tower_s5_02",
+          "tags": [],
+          "icon": "ab_heal",
+          "element": "truth",
+          "radius": 0.0,
+          "fx": "heal",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "study",
+            "desc": "研究并组合秘术",
+            "weight": 1.4
+          },
+          {
+            "tag": "social",
+            "desc": "教导学生",
+            "weight": 1.0
+          },
+          {
+            "tag": "craft",
+            "desc": "制作秘术道具",
+            "weight": 0.7
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你开始把人也当成知识：可以拆解、归类、传授。",
+      "recipe": {
+        "main": [
+          "秘术导师的教鞭",
+          "复合秘术的核"
+        ],
+        "aux": [
+          "白蜡",
+          "银粉",
+          "灰雾结晶",
+          "黑蜡烛"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 76,
+        "atk": 23,
+        "spirit": 61,
+        "def": 16
+      },
+      "potion": {
+        "name": "秘术导师魔药",
+        "main": [
+          "秘术导师的教鞭",
+          "复合秘术的核"
+        ],
+        "aux": [
+          "白蜡",
+          "银粉",
+          "灰雾结晶",
+          "黑蜡烛"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 18
+      },
+      "id": "tower_s5",
+      "pathway": "pathway_tower"
+    },
+    {
+      "seq": 4,
+      "name": "预言家",
+      "tier": "圣者",
+      "effects": "能看见未来的多条分支，并选择其中一条。",
+      "abilities": [
+        {
+          "name": "预言",
+          "kind": "divination",
+          "type": "active",
+          "desc": "开始掌握命运领域较高层次的神秘学知识，获得预言能力。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "tower_s4_00",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "truth",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "预言干涉",
+          "kind": "debuff",
+          "type": "active",
+          "desc": "序列4层次：预言并干涉敌人的行动。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "tower_s4_01",
+          "tags": [],
+          "icon": "ab_curse",
+          "element": "truth",
+          "radius": 2.8,
+          "fx": "debuff",
+          "range": 10.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "divination",
+            "desc": "观测未来",
+            "weight": 1.4
+          },
+          {
+            "tag": "study",
+            "desc": "整理预言与历史",
+            "weight": 1.1
+          },
+          {
+            "tag": "observe",
+            "desc": "验证预言的准确性",
+            "weight": 0.7
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你看见的未来太多，以至于现在变得不重要。",
+      "recipe": {
+        "main": [
+          "预言家的眼",
+          "命运线的线轴"
+        ],
+        "aux": [
+          "灰雾结晶",
+          "星盐",
+          "银粉",
+          "黑蜡烛"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 136,
+        "atk": 40,
+        "spirit": 108,
+        "def": 29
+      },
+      "potion": {
+        "name": "预言家魔药",
+        "main": [
+          "预言家的眼",
+          "命运线的线轴"
+        ],
+        "aux": [
+          "灰雾结晶",
+          "星盐",
+          "银粉",
+          "黑蜡烛"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 20
+      },
+      "id": "tower_s4",
+      "pathway": "pathway_tower"
+    },
+    {
+      "seq": 3,
+      "name": "洞悉者",
+      "tier": "圣者",
+      "effects": "能洞悉事物的结构与本质，看穿一切伪装与机制。",
+      "abilities": [
+        {
+          "name": "洞悉",
+          "kind": "divination",
+          "type": "active",
+          "desc": "敌人在其面前很难有秘密可言，弱点与强项都暴露无遗。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "tower_s3_00",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "truth",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 3
+        },
+        {
+          "name": "撬动杠杆",
+          "kind": "buff",
+          "type": "active",
+          "desc": "掌握撬动世界撬动目标的杠杆，可用非常轻松的方式解决问题。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "tower_s3_01",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "truth",
+          "radius": 0.0,
+          "fx": "buff",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 3
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "study",
+            "desc": "拆解并理解复杂系统",
+            "weight": 1.4
+          },
+          {
+            "tag": "observe",
+            "desc": "观察事物的结构",
+            "weight": 1.1
+          },
+          {
+            "tag": "craft",
+            "desc": "按结构图复制造物",
+            "weight": 0.8
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你看人时会先看见骨头、血管和神经。这让你很难爱上谁。",
+      "recipe": {
+        "main": [
+          "洞悉者的镜片",
+          "结构的核心"
+        ],
+        "aux": [
+          "灰雾结晶",
+          "银粉",
+          "无影之灯",
+          "白蜡"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 221,
+        "atk": 63,
+        "spirit": 176,
+        "def": 50
+      },
+      "potion": {
+        "name": "洞悉者魔药",
+        "main": [
+          "洞悉者的镜片",
+          "结构的核心"
+        ],
+        "aux": [
+          "灰雾结晶",
+          "银粉",
+          "无影之灯",
+          "白蜡"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 22
+      },
+      "id": "tower_s3",
+      "pathway": "pathway_tower"
+    },
+    {
+      "seq": 2,
+      "name": "智天使",
+      "tier": "天使",
+      "effects": "知识的天使。拥有多重视野与近乎无穷的信息处理能力。",
+      "abilities": [
+        {
+          "name": "智天使",
+          "kind": "divination",
+          "type": "active",
+          "desc": "序列2层次：全知的智慧，洞悉一切知识与答案。",
+          "cooldown": 50.0,
+          "cost": 55.0,
+          "params": {},
+          "id": "tower_s2_00",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "truth",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 2
+        },
+        {
+          "name": "解析",
+          "kind": "divination",
+          "type": "active",
+          "desc": "序列2层次：瞬间解析半神以下的一切能力。",
+          "cooldown": 50.0,
+          "cost": 55.0,
+          "params": {},
+          "id": "tower_s2_01",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "truth",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "study",
+            "desc": "研究世界的底层规律",
+            "weight": 1.4
+          },
+          {
+            "tag": "ritual",
+            "desc": "举行知识的仪式",
+            "weight": 1.3
+          },
+          {
+            "tag": "observe",
+            "desc": "观察并记录一切",
+            "weight": 1.0
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你知道一切，因此无法再对任何事感到惊讶。包括自己的死亡。",
+      "recipe": {
+        "main": [
+          "智天使的羽翼",
+          "知识洪流的核"
+        ],
+        "aux": [
+          "灰雾结晶",
+          "无影之灯",
+          "星盐",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全",
+      "combat_profile": {
+        "hp": 357,
+        "atk": 100,
+        "spirit": 284,
+        "def": 81
+      },
+      "potion": {
+        "name": "智天使魔药",
+        "main": [
+          "智天使的羽翼",
+          "知识洪流的核"
+        ],
+        "aux": [
+          "灰雾结晶",
+          "无影之灯",
+          "星盐",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 24
+      },
+      "id": "tower_s2",
+      "pathway": "pathway_tower"
+    },
+    {
+      "seq": 1,
+      "name": "全知之眼",
+      "tier": "天使",
+      "effects": "一只眼睛看见所有时间与空间。",
+      "abilities": [
+        {
+          "name": "全知之眼",
+          "kind": "divination",
+          "type": "active",
+          "desc": "序列1层次：全知之眼，洞悉过去、现在与未来。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "tower_s1_00",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "truth",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 1
+        },
+        {
+          "name": "知识洪流",
+          "kind": "mind",
+          "type": "active",
+          "desc": "序列1层次：以全知的知识冲垮敌人的心智。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "tower_s1_01",
+          "tags": [],
+          "icon": "ab_mind",
+          "element": "truth",
+          "radius": 3.28,
+          "fx": "mind",
+          "range": 12.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 1
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "study",
+            "desc": "研究禁忌知识",
+            "weight": 1.4
+          },
+          {
+            "tag": "ritual",
+            "desc": "举行全知仪式",
+            "weight": 1.4
+          },
+          {
+            "tag": "observe",
+            "desc": "观察世界的真相",
+            "weight": 1.1
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你不再需要眼睛。整个世界都摊开在你面前，包括你自己的结局。",
+      "recipe": {
+        "main": [
+          "全知之眼",
+          "禁忌的知识"
+        ],
+        "aux": [
+          "灰雾结晶",
+          "无影之灯",
+          "星盐",
+          "源堡的尘埃"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全",
+      "combat_profile": {
+        "hp": 595,
+        "atk": 158,
+        "spirit": 459,
+        "def": 135
+      },
+      "potion": {
+        "name": "全知之眼魔药",
+        "main": [
+          "全知之眼",
+          "禁忌的知识"
+        ],
+        "aux": [
+          "灰雾结晶",
+          "无影之灯",
+          "星盐",
+          "源堡的尘埃"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 26
+      },
+      "id": "tower_s1",
+      "pathway": "pathway_tower"
+    },
+    {
+      "seq": 0,
+      "name": "白塔",
+      "tier": "真神",
+      "effects": "白塔。知识、真理与全知的化身。",
+      "abilities": [
+        {
+          "name": "白塔",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "全知即全能：一切知识与规则皆在掌握之中。",
+          "cooldown": 180.0,
+          "cost": 160.0,
+          "params": {},
+          "id": "tower_s0_00",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "truth",
+          "radius": 6.02,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 0
+        },
+        {
+          "name": "全能",
+          "kind": "buff",
+          "type": "active",
+          "desc": "序列0层次：全知带来的全能，可改写现实。",
+          "cooldown": 180.0,
+          "cost": 160.0,
+          "params": {},
+          "id": "tower_s0_01",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "truth",
+          "radius": 0.0,
+          "fx": "buff",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 0
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "study",
+            "desc": "理解世界的一切",
+            "weight": 1.5
+          },
+          {
+            "tag": "ritual",
+            "desc": "举行揭示真理的仪式",
+            "weight": 1.5
+          },
+          {
+            "tag": "observe",
+            "desc": "记录并传播知识",
+            "weight": 1.2
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你成了知识本身。没有人能再教你任何东西，也没有人能再理解你。",
+      "recipe": {
+        "main": [
+          "白塔的唯一性",
+          "真理的基石"
+        ],
+        "aux": [
+          "源堡的尘埃",
+          "星盐",
+          "无影之灯",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全",
+      "combat_profile": {
+        "hp": 1020,
+        "atk": 273,
+        "spirit": 810,
+        "def": 234
+      },
+      "potion": {
+        "name": "白塔魔药",
+        "main": [
+          "白塔的唯一性",
+          "真理的基石"
+        ],
+        "aux": [
+          "源堡的尘埃",
+          "星盐",
+          "无影之灯",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 28
+      },
+      "id": "tower_s0",
+      "pathway": "pathway_tower"
+    }
+  ],
+  "uniqueness": {
+    "id": "item_unique_tower",
+    "name": "白塔途径的唯一性",
+    "desc": "一座只有一层、却永远走不到尽头的图书馆。",
+    "note": "原著未逐条给出唯一性的外形与能力细节，此处为游戏化呈现。"
+  }
+}

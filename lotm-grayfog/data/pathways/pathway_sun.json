@@ -1,0 +1,1586 @@
+{
+  "id": "pathway_sun",
+  "short": "sun",
+  "name": "太阳途径",
+  "common_name": "歌颂者途径",
+  "tarot": "太阳",
+  "group": "god",
+  "group_name": "上帝",
+  "sefirah": "混沌海",
+  "sefirah_confidence": "高",
+  "god": "太阳（上帝）",
+  "adjacent": [
+    "pathway_tyrant",
+    "pathway_tower",
+    "pathway_hanged",
+    "pathway_spectator"
+  ],
+  "theme": "光、净化与契约。以歌声与圣光驱散黑暗，以公证约束世界。",
+  "combat_style": "高爆发神圣伤害 + 团队增益。对邪祟与不死有额外克制，但灵性消耗大。",
+  "profile": {
+    "hp": 1.0,
+    "atk": 1.25,
+    "spirit": 1.1,
+    "def": 1.05
+  },
+  "source": "原著序列名 + 游戏化演绎",
+  "confidence": "高",
+  "sequences": [
+    {
+      "seq": 9,
+      "name": "歌颂者",
+      "tier": "低序列",
+      "effects": "歌声能鼓舞人心、驱散恐惧，也能对邪祟造成伤害。",
+      "abilities": [
+        {
+          "name": "赞美太阳",
+          "kind": "buff",
+          "type": "active",
+          "desc": "用歌声带来勇气和力量，增强自己和同伴。",
+          "cooldown": 14.5,
+          "cost": 8.0,
+          "params": {},
+          "id": "sun_s9_00",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "holy",
+          "radius": 0.0,
+          "fx": "buff",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 9
+        },
+        {
+          "name": "体质增强",
+          "kind": "buff",
+          "type": "passive",
+          "desc": "歌颂者的体质得到增强。",
+          "cooldown": 0,
+          "cost": 0,
+          "params": {},
+          "icon": "ab_shield",
+          "element": "physical",
+          "radius": 0.0,
+          "range": 6.0,
+          "fx": "buff",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 9,
+          "id": "sun_s9_01"
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "perform",
+            "desc": "公开演唱或演奏",
+            "weight": 1.2
+          },
+          {
+            "tag": "preach",
+            "desc": "在教堂或街头宣讲",
+            "weight": 0.9
+          },
+          {
+            "tag": "heal",
+            "desc": "照顾伤病者",
+            "weight": 0.6
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你的歌声会让人流泪。有时候你自己也不知道为什么。",
+      "recipe": {
+        "main": [
+          "颂歌的乐谱",
+          "圣光的尘埃"
+        ],
+        "aux": [
+          "白蜡",
+          "银粉",
+          "圣盐"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 0,
+        "atk": 2,
+        "spirit": 6,
+        "def": 1
+      },
+      "potion": {
+        "name": "歌颂者魔药",
+        "main": [
+          "颂歌的乐谱",
+          "圣光的尘埃"
+        ],
+        "aux": [
+          "白蜡",
+          "银粉",
+          "圣盐"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 10
+      },
+      "id": "sun_s9",
+      "pathway": "pathway_sun"
+    },
+    {
+      "seq": 8,
+      "name": "祈光人",
+      "tier": "低序列",
+      "effects": "能引导太阳的光芒，净化污染与诅咒。",
+      "abilities": [
+        {
+          "name": "太阳法术",
+          "kind": "damage",
+          "type": "active",
+          "desc": "能施展太阳领域内的法术和仪式，非常克制死尸和鬼魂。",
+          "cooldown": 18.0,
+          "cost": 12.0,
+          "params": {},
+          "id": "sun_s8_00",
+          "tags": [],
+          "icon": "ab_holy",
+          "element": "holy",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 6.8,
+          "power": 1.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 8
+        },
+        {
+          "name": "白昼",
+          "kind": "aura",
+          "type": "active",
+          "desc": "让周围十米获得光照，这光明会自然地向更远处发散。",
+          "cooldown": 14,
+          "cost": 12,
+          "params": {},
+          "icon": "ab_aura",
+          "element": "holy",
+          "radius": 5.0,
+          "range": 5.0,
+          "fx": "aura",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "power": 1.0,
+          "origin_seq": 8,
+          "id": "sun_s8_01"
+        },
+        {
+          "name": "祝福",
+          "kind": "buff",
+          "type": "active",
+          "desc": "给予自身和同伴祝福，降低恐惧、寒冷、黑暗、死亡的影响，提升对不死生物的伤害。",
+          "cooldown": 18,
+          "cost": 14,
+          "params": {},
+          "icon": "ab_shield",
+          "element": "holy",
+          "radius": 0.0,
+          "range": 6.0,
+          "fx": "buff",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 8,
+          "id": "sun_s8_02"
+        },
+        {
+          "name": "日照",
+          "kind": "damage",
+          "type": "active",
+          "desc": "创造仿佛正午烈阳的光芒，给予死尸和鬼魂极大伤害并影响其余生物视觉。",
+          "cooldown": 12,
+          "cost": 14,
+          "params": {},
+          "icon": "ab_fire",
+          "element": "holy",
+          "radius": 5.0,
+          "range": 7.0,
+          "fx": "damage",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "power": 1.8,
+          "origin_seq": 8,
+          "id": "sun_s8_03"
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "heal",
+            "desc": "用光治疗他人",
+            "weight": 1.2
+          },
+          {
+            "tag": "ritual",
+            "desc": "在日光下祈祷",
+            "weight": 0.9
+          },
+          {
+            "tag": "preach",
+            "desc": "传播太阳的教义",
+            "weight": 0.7
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你开始怕黑。不是心理上的怕，是身体在拒绝阴影。",
+      "recipe": {
+        "main": [
+          "祈光人的圣徽",
+          "日光棱镜"
+        ],
+        "aux": [
+          "白蜡",
+          "圣盐",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 10,
+        "atk": 5,
+        "spirit": 9,
+        "def": 2
+      },
+      "potion": {
+        "name": "祈光人魔药",
+        "main": [
+          "祈光人的圣徽",
+          "日光棱镜"
+        ],
+        "aux": [
+          "白蜡",
+          "圣盐",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 12
+      },
+      "id": "sun_s8",
+      "pathway": "pathway_sun"
+    },
+    {
+      "seq": 7,
+      "name": "太阳神官",
+      "tier": "中序列",
+      "effects": "主持太阳领域的仪式，能召唤日珥焚烧敌人。",
+      "abilities": [
+        {
+          "name": "召唤圣光",
+          "kind": "damage",
+          "type": "active",
+          "desc": "召唤从天而降的明净温暖光芒，净化死灵类生物并伤害其他目标。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {
+            "purify": true
+          },
+          "id": "sun_s7_00",
+          "tags": [],
+          "icon": "ab_holy",
+          "element": "holy",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 7.6,
+          "power": 1.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "制造圣水",
+          "kind": "craft",
+          "type": "active",
+          "desc": "制造少量太阳圣水，驱除邪灵、赶走寒冷、净化怨魂。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "sun_s7_01",
+          "tags": [],
+          "icon": "ab_book",
+          "element": "holy",
+          "radius": 0.0,
+          "fx": "craft",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "光明之火",
+          "kind": "damage",
+          "type": "active",
+          "desc": "凭空产生金色的虚幻火焰，密集时连成海洋。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "sun_s7_02",
+          "tags": [],
+          "icon": "ab_fire",
+          "element": "fire",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 7.6,
+          "power": 1.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "净化之斩",
+          "kind": "damage",
+          "type": "active",
+          "desc": "针对邪灵怨魂的有效打击，可以附加于武器上。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {
+            "purify": true
+          },
+          "id": "sun_s7_03",
+          "tags": [],
+          "icon": "ab_holy",
+          "element": "holy",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 7.6,
+          "power": 1.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "免疫恐惧",
+          "kind": "buff",
+          "type": "active",
+          "desc": "温暖的力量瞬间充满身体，自身不再感觉害怕。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "sun_s7_04",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "holy",
+          "radius": 0.0,
+          "fx": "buff",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "神圣誓约",
+          "kind": "buff",
+          "type": "active",
+          "desc": "默念古赫密斯语单词，为自身或武器短暂增加力量与神圣伤害。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "sun_s7_05",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "holy",
+          "radius": 0.0,
+          "fx": "buff",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "太阳光环",
+          "kind": "aura",
+          "type": "active",
+          "desc": "二十米范围内的同伴勇气提升，体内邪异力量被净化。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "sun_s7_06",
+          "tags": [],
+          "icon": "ab_aura",
+          "element": "holy",
+          "radius": 3.0,
+          "fx": "aura",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "ritual",
+            "desc": "主持太阳仪式",
+            "weight": 1.4
+          },
+          {
+            "tag": "preach",
+            "desc": "在教堂布道",
+            "weight": 1.0
+          },
+          {
+            "tag": "heal",
+            "desc": "救治病人",
+            "weight": 0.7
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你身上开始有灼烧的味道。别人靠近你会觉得温暖，久了会烫伤。",
+      "recipe": {
+        "main": [
+          "太阳神官的圣徽",
+          "日珥的余烬"
+        ],
+        "aux": [
+          "圣盐",
+          "白蜡",
+          "银粉",
+          "硫磺"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 25,
+        "atk": 10,
+        "spirit": 16,
+        "def": 5
+      },
+      "potion": {
+        "name": "太阳神官魔药",
+        "main": [
+          "太阳神官的圣徽",
+          "日珥的余烬"
+        ],
+        "aux": [
+          "圣盐",
+          "白蜡",
+          "银粉",
+          "硫磺"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 14
+      },
+      "id": "sun_s7",
+      "pathway": "pathway_sun"
+    },
+    {
+      "seq": 6,
+      "name": "公证人",
+      "tier": "中序列",
+      "effects": "能让契约具有神秘学效力，能鉴别真伪、宣判罪行。",
+      "abilities": [
+        {
+          "name": "公证",
+          "kind": "buff",
+          "type": "active",
+          "desc": "对非凡知识的真实性做出公证：有效的能力短暂提升，无效的会被削弱或驱散。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "sun_s6_00",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "holy",
+          "radius": 0.0,
+          "fx": "buff",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "契约",
+          "kind": "ritual",
+          "type": "active",
+          "desc": "擅于制作契约，一旦签名认可，序列5也无法违背。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "sun_s6_01",
+          "tags": [],
+          "icon": "ab_ritual",
+          "element": "holy",
+          "radius": 0.0,
+          "fx": "ritual",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "体质增强",
+          "kind": "passive",
+          "type": "passive",
+          "desc": "获得体质上的极大增强，但依旧偏辅助。",
+          "cooldown": 0.0,
+          "cost": 0.0,
+          "params": {},
+          "id": "sun_s6_02",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "holy",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 9
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "ritual",
+            "desc": "见证并公证契约",
+            "weight": 1.4
+          },
+          {
+            "tag": "study",
+            "desc": "研读法典与判例",
+            "weight": 1.0
+          },
+          {
+            "tag": "social",
+            "desc": "调解纠纷",
+            "weight": 0.7
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你会不自觉地给别人定罪。哪怕只是在心里。",
+      "recipe": {
+        "main": [
+          "公证人的印章",
+          "律令的锁链"
+        ],
+        "aux": [
+          "白蜡",
+          "圣盐",
+          "银粉",
+          "铁粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 50,
+        "atk": 18,
+        "spirit": 31,
+        "def": 10
+      },
+      "potion": {
+        "name": "公证人魔药",
+        "main": [
+          "公证人的印章",
+          "律令的锁链"
+        ],
+        "aux": [
+          "白蜡",
+          "圣盐",
+          "银粉",
+          "铁粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 16
+      },
+      "id": "sun_s6",
+      "pathway": "pathway_sun"
+    },
+    {
+      "seq": 5,
+      "name": "光之祭司",
+      "tier": "中序列",
+      "effects": "能召唤光之洪流、建立圣域、群体治疗。",
+      "abilities": [
+        {
+          "name": "神圣之光",
+          "kind": "damage",
+          "type": "active",
+          "desc": "天降恢弘纯净的炽烈光柱笼罩敌人，令其身体蒸发，并获得夜视。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "sun_s5_00",
+          "tags": [],
+          "icon": "ab_holy",
+          "element": "holy",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 9.2,
+          "power": 1.8,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "净化光环",
+          "kind": "aura",
+          "type": "active",
+          "desc": "金色光环层层扩散，温暖同伴并净化体内邪异。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {
+            "purify": true
+          },
+          "id": "sun_s5_01",
+          "tags": [],
+          "icon": "ab_aura",
+          "element": "holy",
+          "radius": 3.0,
+          "fx": "aura",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "净化污秽",
+          "kind": "dispel",
+          "type": "active",
+          "desc": "净化一定范围内的死灵和污秽类生物。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {
+            "purify": true
+          },
+          "id": "sun_s5_02",
+          "tags": [],
+          "icon": "ab_dispel",
+          "element": "holy",
+          "radius": 3.0,
+          "fx": "dispel",
+          "range": 9.2,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "heal",
+            "desc": "救助伤者与病人",
+            "weight": 1.4
+          },
+          {
+            "tag": "ritual",
+            "desc": "主持大型弥撒",
+            "weight": 1.2
+          },
+          {
+            "tag": "preach",
+            "desc": "向信徒宣讲",
+            "weight": 0.8
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": {
+        "required": false,
+        "recommended": true,
+        "name": "光之祭司晋升仪式",
+        "steps": [
+          "纯粹的黑暗中，将全身埋入正常不会融化的冰块里，然后服食魔药。"
+        ],
+        "items": [],
+        "condition": "序列1至5的仪式用于稳定状态，存在替代方法；序列0必须完成成神仪式。",
+        "failure": "仪式不足会增加魔药失控风险。",
+        "source": "https://h5.if.qidian.com/h5/workSet/main?bookId=1010868264&albumId=131&catelogId=69153"
+      },
+      "loss_of_control": "你的影子越来越淡。有人说这是圣洁的象征，你只觉得冷。",
+      "recipe": {
+        "main": [
+          "光之祭司的圣袍",
+          "洪流的碎片"
+        ],
+        "aux": [
+          "圣盐",
+          "白蜡",
+          "银粉",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 90,
+        "atk": 28,
+        "spirit": 50,
+        "def": 19
+      },
+      "potion": {
+        "name": "光之祭司魔药",
+        "main": [
+          "光之祭司的圣袍",
+          "洪流的碎片"
+        ],
+        "aux": [
+          "圣盐",
+          "白蜡",
+          "银粉",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 18
+      },
+      "id": "sun_s5",
+      "pathway": "pathway_sun"
+    },
+    {
+      "seq": 4,
+      "name": "无暗者",
+      "tier": "圣者",
+      "effects": "自身成为光源，领域内没有黑暗，也没有阴影可以藏身。",
+      "abilities": [
+        {
+          "name": "净化",
+          "kind": "dispel",
+          "type": "active",
+          "desc": "核心能力：驱散堕落、污秽、腐蚀、黑暗、邪恶与疾病领域的力量。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {
+            "purify": true
+          },
+          "id": "sun_s4_00",
+          "tags": [],
+          "icon": "ab_dispel",
+          "element": "holy",
+          "radius": 4.2,
+          "fx": "dispel",
+          "range": 10.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "无暗之域",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "迸发纯净光芒照亮每个角落，不留一丝阴影与隐藏。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "sun_s4_01",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "holy",
+          "radius": 4.9,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "无暗之枪",
+          "kind": "damage",
+          "type": "active",
+          "desc": "凝聚纯净炽白的长枪投向敌人，膨胀成足以照亮城市的微缩太阳。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "sun_s4_02",
+          "tags": [],
+          "icon": "ab_holy",
+          "element": "holy",
+          "radius": 1.4,
+          "fx": "damage",
+          "range": 10.0,
+          "power": 2.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "纯白射线",
+          "kind": "damage",
+          "type": "active",
+          "desc": "亮起光芒，凝聚成灼热刺眼的射线攻击。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "sun_s4_03",
+          "tags": [],
+          "icon": "ab_holy",
+          "element": "holy",
+          "radius": 1.4,
+          "fx": "damage",
+          "range": 10.0,
+          "power": 2.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "阳炎",
+          "kind": "damage",
+          "type": "active",
+          "desc": "浮现缠绕神圣火焰的巨大光球，消融敌人并点燃其血肉。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {
+            "burn_undead": true
+          },
+          "id": "sun_s4_04",
+          "tags": [],
+          "icon": "ab_fire",
+          "element": "fire",
+          "radius": 1.4,
+          "fx": "damage",
+          "range": 10.0,
+          "power": 2.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "神圣盔甲",
+          "kind": "shield",
+          "type": "active",
+          "desc": "纯净金黄光芒涌出，凝聚为光之盔甲覆盖体表。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "sun_s4_05",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "holy",
+          "radius": 0.0,
+          "fx": "shield",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "太阳誓约",
+          "kind": "buff",
+          "type": "active",
+          "desc": "为自身和范围内同伴附加太阳领域的各种增益。",
+          "cooldown": 18,
+          "cost": 20,
+          "params": {},
+          "icon": "ab_shield",
+          "element": "holy",
+          "radius": 0.0,
+          "range": 6.0,
+          "fx": "buff",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 4,
+          "id": "sun_s4_06"
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "heal",
+            "desc": "以光治愈他人",
+            "weight": 1.3
+          },
+          {
+            "tag": "ritual",
+            "desc": "在无光之地传播光",
+            "weight": 1.1
+          },
+          {
+            "tag": "protect",
+            "desc": "为他人挡下黑暗",
+            "weight": 0.8
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": {
+        "required": false,
+        "recommended": true,
+        "name": "无暗者晋升仪式",
+        "steps": [
+          "将最强烈最不愿意舍弃的情感剥离出来，然后服食魔药，并在过程中回输这些情感。"
+        ],
+        "items": [],
+        "condition": "序列1至5的仪式用于稳定状态，存在替代方法；序列0必须完成成神仪式。",
+        "failure": "仪式不足会增加魔药失控风险。",
+        "source": "https://h5.if.qidian.com/h5/workSet/main?bookId=1010868264&albumId=131&catelogId=69153"
+      },
+      "loss_of_control": "你不再有影子。夜里你也是一盏灯，睡着的时候也亮着。",
+      "recipe": {
+        "main": [
+          "无暗者的核心",
+          "凝固的光"
+        ],
+        "aux": [
+          "圣盐",
+          "灰雾结晶",
+          "白蜡",
+          "无影之灯"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 160,
+        "atk": 48,
+        "spirit": 88,
+        "def": 34
+      },
+      "potion": {
+        "name": "无暗者魔药",
+        "main": [
+          "无暗者的核心",
+          "凝固的光"
+        ],
+        "aux": [
+          "圣盐",
+          "灰雾结晶",
+          "白蜡",
+          "无影之灯"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 20
+      },
+      "id": "sun_s4",
+      "pathway": "pathway_sun"
+    },
+    {
+      "seq": 3,
+      "name": "正义导师",
+      "tier": "圣者",
+      "effects": "以正义之名审判，以感化之力降服。",
+      "abilities": [
+        {
+          "name": "神圣之光",
+          "kind": "damage",
+          "type": "active",
+          "desc": "序列3层次的太阳神术，威力与范围大幅提升。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "sun_s3_00",
+          "tags": [],
+          "icon": "ab_holy",
+          "element": "holy",
+          "radius": 1.48,
+          "fx": "damage",
+          "range": 10.8,
+          "power": 2.2,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "净化光环",
+          "kind": "aura",
+          "type": "active",
+          "desc": "序列3层次的净化光环，可精准操纵。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "sun_s3_01",
+          "tags": [],
+          "icon": "ab_aura",
+          "element": "holy",
+          "radius": 4.44,
+          "fx": "aura",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "公证",
+          "kind": "buff",
+          "type": "active",
+          "desc": "序列3层次的公证，可同时公证复数能力。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "sun_s3_02",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "holy",
+          "radius": 0.0,
+          "fx": "buff",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "正义光环",
+          "kind": "aura",
+          "type": "active",
+          "desc": "周围内符合自身正义认知的行为被增强，违背正义准则者遭受削弱甚至失效。",
+          "cooldown": 20,
+          "cost": 28,
+          "params": {},
+          "icon": "ab_aura",
+          "element": "holy",
+          "radius": 8.0,
+          "range": 8.0,
+          "fx": "aura",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "power": 2.2,
+          "origin_seq": 3,
+          "id": "sun_s3_03"
+        },
+        {
+          "name": "正义审判",
+          "kind": "dispel",
+          "type": "active",
+          "desc": "指定单个目标，让其不符合正义准则的力量被极大削弱乃至驱散，连天使都会受影响。",
+          "cooldown": 16,
+          "cost": 28,
+          "params": {},
+          "icon": "ab_dispel",
+          "element": "holy",
+          "radius": 3.0,
+          "range": 9.0,
+          "fx": "dispel",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "power": 3.0,
+          "origin_seq": 3,
+          "id": "sun_s3_04"
+        },
+        {
+          "name": "神圣契约",
+          "kind": "buff",
+          "type": "active",
+          "desc": "签订连天使都不敢违反的契约；只要唯一性存在，秩序与契约权柄便自然维护其执行。",
+          "cooldown": 26,
+          "cost": 24,
+          "params": {},
+          "icon": "ab_shield",
+          "element": "order",
+          "radius": 0.0,
+          "range": 6.0,
+          "fx": "buff",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 3,
+          "id": "sun_s3_05"
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "ritual",
+            "desc": "主持审判",
+            "weight": 1.4
+          },
+          {
+            "tag": "heal",
+            "desc": "救赎罪人",
+            "weight": 1.1
+          },
+          {
+            "tag": "preach",
+            "desc": "宣讲正义",
+            "weight": 1.0
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你开始看见每个人身上的罪。它们像污渍，洗不掉。",
+      "recipe": {
+        "main": [
+          "正义的天平",
+          "审判的剑"
+        ],
+        "aux": [
+          "圣盐",
+          "灰雾结晶",
+          "无影之灯",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全",
+      "combat_profile": {
+        "hp": 260,
+        "atk": 75,
+        "spirit": 143,
+        "def": 58
+      },
+      "potion": {
+        "name": "正义导师魔药",
+        "main": [
+          "正义的天平",
+          "审判的剑"
+        ],
+        "aux": [
+          "圣盐",
+          "灰雾结晶",
+          "无影之灯",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 22
+      },
+      "id": "sun_s3",
+      "pathway": "pathway_sun"
+    },
+    {
+      "seq": 2,
+      "name": "逐光者",
+      "tier": "天使",
+      "effects": "追逐光本身，能化作光、以光速穿行。",
+      "abilities": [
+        {
+          "name": "无暗之域",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "序列2层次的无暗之域，光辉可覆盖整片战场。",
+          "cooldown": 50.0,
+          "cost": 55.0,
+          "params": {},
+          "id": "sun_s2_00",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "holy",
+          "radius": 5.46,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "阳炎",
+          "kind": "damage",
+          "type": "active",
+          "desc": "序列2层次的阳炎，范围与威力大幅提升。",
+          "cooldown": 50.0,
+          "cost": 55.0,
+          "params": {},
+          "id": "sun_s2_01",
+          "tags": [],
+          "icon": "ab_fire",
+          "element": "fire",
+          "radius": 1.56,
+          "fx": "damage",
+          "range": 11.6,
+          "power": 2.6,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "太阳使者",
+          "kind": "transform",
+          "type": "active",
+          "desc": "化身微缩的太阳，洒下炽烈恐怖的光和热，并带来可怕的净化。",
+          "cooldown": 20,
+          "cost": 30,
+          "params": {},
+          "icon": "ab_transform",
+          "element": "holy",
+          "radius": 7.0,
+          "range": 7.0,
+          "fx": "transform",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "power": 3.0,
+          "origin_seq": 2,
+          "id": "sun_s2_02"
+        },
+        {
+          "name": "正义审判",
+          "kind": "damage",
+          "type": "active",
+          "desc": "明确核心正义后，对违反核心正义的目标制造三倍至五倍于正义光环的伤害。",
+          "cooldown": 12,
+          "cost": 28,
+          "params": {},
+          "icon": "ab_fire",
+          "element": "holy",
+          "radius": 4.0,
+          "range": 9.0,
+          "fx": "damage",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "power": 3.4,
+          "origin_seq": 3,
+          "id": "sun_s2_03"
+        },
+        {
+          "name": "化光",
+          "kind": "movement",
+          "type": "active",
+          "desc": "化光飞行；可化为光芒承受伤害，再重组出身体。",
+          "cooldown": 14,
+          "cost": 22,
+          "params": {},
+          "icon": "ab_wind",
+          "element": "light",
+          "radius": 0.0,
+          "range": 6.0,
+          "fx": "movement",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 2,
+          "id": "sun_s2_04"
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "travel",
+            "desc": "追逐地平线上的光",
+            "weight": 1.3
+          },
+          {
+            "tag": "ritual",
+            "desc": "在极昼或极夜中修行",
+            "weight": 1.1
+          },
+          {
+            "tag": "protect",
+            "desc": "以光庇护他人",
+            "weight": 0.9
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你在白天会感到安心，夜里会焦躁。你开始想住在永远有光的地方。",
+      "recipe": {
+        "main": [
+          "逐光者的羽翼",
+          "第一缕晨光"
+        ],
+        "aux": [
+          "圣盐",
+          "无影之灯",
+          "灰雾结晶",
+          "白蜡"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全",
+      "combat_profile": {
+        "hp": 420,
+        "atk": 119,
+        "spirit": 231,
+        "def": 94
+      },
+      "potion": {
+        "name": "逐光者魔药",
+        "main": [
+          "逐光者的羽翼",
+          "第一缕晨光"
+        ],
+        "aux": [
+          "圣盐",
+          "无影之灯",
+          "灰雾结晶",
+          "白蜡"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 24
+      },
+      "id": "sun_s2",
+      "pathway": "pathway_sun"
+    },
+    {
+      "seq": 1,
+      "name": "纯白天使",
+      "tier": "天使",
+      "effects": "纯白的天使，光与秩序的代行者。",
+      "abilities": [
+        {
+          "name": "纯白之翼",
+          "kind": "buff",
+          "type": "active",
+          "desc": "天使位格：光之领域权柄，净化与神圣伤害大幅提升。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "sun_s1_00",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "holy",
+          "radius": 0.0,
+          "fx": "buff",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 1
+        },
+        {
+          "name": "神圣之光",
+          "kind": "damage",
+          "type": "active",
+          "desc": "序列1层次的神圣之光，可蒸发半神。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "sun_s1_01",
+          "tags": [],
+          "icon": "ab_holy",
+          "element": "holy",
+          "radius": 1.64,
+          "fx": "damage",
+          "range": 12.4,
+          "power": 3.35,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "神圣之国",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "创造一个布满太阳光芒、充满神圣力量的虚幻国度，让不死与黑暗无法存留。",
+          "cooldown": 30,
+          "cost": 42,
+          "params": {},
+          "icon": "ab_terrain",
+          "element": "holy",
+          "radius": 10.0,
+          "range": 10.0,
+          "fx": "terrain",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "power": 3.2,
+          "origin_seq": 1,
+          "id": "sun_s1_02"
+        },
+        {
+          "name": "秩序化身",
+          "kind": "heal",
+          "type": "active",
+          "desc": "与自身有关的商业活动和整体秩序尚未崩坏时，从中汲取力量、获得创伤补偿并保持状态。",
+          "cooldown": 24,
+          "cost": 32,
+          "params": {},
+          "icon": "ab_heal",
+          "element": "order",
+          "radius": 0.0,
+          "range": 6.0,
+          "fx": "heal",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 1,
+          "id": "sun_s1_03"
+        },
+        {
+          "name": "纯白之光",
+          "kind": "damage",
+          "type": "active",
+          "desc": "毁灭是一种净化，净化同样带来毁灭：除了纯白与太阳，一切都在光照下分崩离析。",
+          "cooldown": 16,
+          "cost": 36,
+          "params": {},
+          "icon": "ab_fire",
+          "element": "holy",
+          "radius": 7.0,
+          "range": 10.0,
+          "fx": "damage",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "power": 3.6,
+          "origin_seq": 1,
+          "id": "sun_s1_04"
+        },
+        {
+          "name": "信仰之仆",
+          "kind": "buff",
+          "type": "active",
+          "desc": "让自身或信徒变得狂热，短时间免疫黑暗、污秽、死亡等伤害，或使目标感受到神圣。",
+          "cooldown": 22,
+          "cost": 30,
+          "params": {},
+          "icon": "ab_shield",
+          "element": "holy",
+          "radius": 0.0,
+          "range": 6.0,
+          "fx": "buff",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 1,
+          "id": "sun_s1_05"
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "heal",
+            "desc": "拯救他人",
+            "weight": 1.3
+          },
+          {
+            "tag": "ritual",
+            "desc": "主持神圣仪式",
+            "weight": 1.3
+          },
+          {
+            "tag": "protect",
+            "desc": "守护弱者",
+            "weight": 1.1
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你记不起自己作为人的名字。你只记得光。",
+      "recipe": {
+        "main": [
+          "纯白之翼",
+          "天使的冠冕"
+        ],
+        "aux": [
+          "圣盐",
+          "无影之灯",
+          "源堡的尘埃",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全",
+      "combat_profile": {
+        "hp": 700,
+        "atk": 188,
+        "spirit": 374,
+        "def": 158
+      },
+      "potion": {
+        "name": "纯白天使魔药",
+        "main": [
+          "纯白之翼",
+          "天使的冠冕"
+        ],
+        "aux": [
+          "圣盐",
+          "无影之灯",
+          "源堡的尘埃",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 26
+      },
+      "id": "sun_s1",
+      "pathway": "pathway_sun"
+    },
+    {
+      "seq": 0,
+      "name": "太阳",
+      "tier": "真神",
+      "effects": "太阳。光、热与秩序的本源。",
+      "abilities": [
+        {
+          "name": "灼热光芒",
+          "kind": "aura",
+          "type": "active",
+          "desc": "散发出可以照亮整个世界、整个星系的灼热光芒。",
+          "cooldown": 180.0,
+          "cost": 160.0,
+          "params": {},
+          "id": "sun_s0_00",
+          "tags": [],
+          "icon": "ab_aura",
+          "element": "holy",
+          "radius": 5.16,
+          "fx": "aura",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 0
+        },
+        {
+          "name": "超高温火焰",
+          "kind": "damage",
+          "type": "active",
+          "desc": "挥洒能量，制造出超高温火焰。",
+          "cooldown": 180.0,
+          "cost": 160.0,
+          "params": {},
+          "id": "sun_s0_01",
+          "tags": [],
+          "icon": "ab_fire",
+          "element": "fire",
+          "radius": 1.72,
+          "fx": "damage",
+          "range": 13.2,
+          "power": 7.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 0
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "ritual",
+            "desc": "主持改变天象的仪式",
+            "weight": 1.5
+          },
+          {
+            "tag": "heal",
+            "desc": "以光普照众生",
+            "weight": 1.3
+          },
+          {
+            "tag": "protect",
+            "desc": "庇护世界免受黑暗",
+            "weight": 1.2
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你成了太阳。你照亮一切，也灼烧一切。你无法再靠近任何人。",
+      "recipe": {
+        "main": [
+          "太阳的唯一性",
+          "恒星的核心"
+        ],
+        "aux": [
+          "源堡的尘埃",
+          "圣盐",
+          "无影之灯",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 1200,
+        "atk": 325,
+        "spirit": 660,
+        "def": 273
+      },
+      "potion": {
+        "name": "太阳魔药",
+        "main": [
+          "太阳的唯一性",
+          "恒星的核心"
+        ],
+        "aux": [
+          "源堡的尘埃",
+          "圣盐",
+          "无影之灯",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 28
+      },
+      "id": "sun_s0",
+      "pathway": "pathway_sun"
+    }
+  ],
+  "uniqueness": {
+    "id": "item_unique_sun",
+    "name": "太阳途径的唯一性",
+    "desc": "一团不会熄灭的火。靠近它会感到温暖，久留会被晒成影子。",
+    "note": "原著未逐条给出唯一性的外形与能力细节，此处为游戏化呈现。"
+  }
+}

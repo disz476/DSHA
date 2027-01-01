@@ -1,0 +1,1488 @@
+{
+  "id": "pathway_mother",
+  "short": "mother",
+  "name": "母亲途径",
+  "common_name": "耕种者途径",
+  "tarot": "母亲",
+  "group": "mother",
+  "group_name": "堕落母神",
+  "sefirah": "母巢",
+  "sefirah_confidence": "高",
+  "god": "母亲（堕落母神）",
+  "adjacent": [
+    "pathway_moon"
+  ],
+  "theme": "生长、滋养与大地。以生命对抗死亡，以丰收对抗荒芜。",
+  "combat_style": "治疗 + 召唤植物 + 持续恢复。输出平缓但极难被杀死，擅长消耗战。",
+  "profile": {
+    "hp": 1.15,
+    "atk": 0.95,
+    "spirit": 1.2,
+    "def": 1.1
+  },
+  "source": "原著序列名 + 游戏化演绎",
+  "confidence": "高",
+  "sequences": [
+    {
+      "seq": 9,
+      "name": "耕种者",
+      "tier": "低序列",
+      "effects": "能分辨种子与土壤，力量比看起来大得多。",
+      "abilities": [
+        {
+          "name": "分辨种子",
+          "kind": "utility",
+          "type": "active",
+          "desc": "能分辨不同种子。",
+          "cooldown": 14.5,
+          "cost": 8.0,
+          "params": {},
+          "id": "mother_s9_00",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "nature",
+          "radius": 0.0,
+          "fx": "utility",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 9
+        },
+        {
+          "name": "力量",
+          "kind": "buff",
+          "type": "active",
+          "desc": "主动激发：拥有很高的力量。",
+          "cooldown": 18.0,
+          "cost": 10.0,
+          "params": {},
+          "id": "mother_s9_01",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "nature",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "原著设定集 / 小说正文及诡秘 Wiki 能力条目（官方设定集未单列编号）（原著身体/感知特质做成可主动激发）",
+          "origin_seq": 9
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "farm",
+            "desc": "耕种、照料作物",
+            "weight": 1.3
+          },
+          {
+            "tag": "gather",
+            "desc": "采集种子与草药",
+            "weight": 0.9
+          },
+          {
+            "tag": "cook",
+            "desc": "用收获的东西做饭",
+            "weight": 0.6
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你开始觉得泥土是暖的。离开土地太久会心慌。",
+      "recipe": {
+        "main": [
+          "种子袋",
+          "肥沃的土"
+        ],
+        "aux": [
+          "泥土",
+          "白蜡",
+          "草籽"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 0,
+        "atk": 2,
+        "spirit": 6,
+        "def": 1
+      },
+      "potion": {
+        "name": "耕种者魔药",
+        "main": [
+          "种子袋",
+          "肥沃的土"
+        ],
+        "aux": [
+          "泥土",
+          "白蜡",
+          "草籽"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 10
+      },
+      "id": "mother_s9",
+      "pathway": "pathway_mother"
+    },
+    {
+      "seq": 8,
+      "name": "医师",
+      "tier": "低序列",
+      "effects": "能用草药与简单的神术治疗疾病与伤口。",
+      "abilities": [
+        {
+          "name": "分辨天时",
+          "kind": "divination",
+          "type": "active",
+          "desc": "预测天气。",
+          "cooldown": 18.0,
+          "cost": 12.0,
+          "params": {},
+          "id": "mother_s8_00",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "nature",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 8
+        },
+        {
+          "name": "治疗恶疾",
+          "kind": "heal",
+          "type": "active",
+          "desc": "医师能力：治疗恶疾，驱散病痛。",
+          "cooldown": 18.0,
+          "cost": 12.0,
+          "params": {},
+          "id": "mother_s8_01",
+          "tags": [],
+          "icon": "ab_heal",
+          "element": "nature",
+          "radius": 0.0,
+          "fx": "heal",
+          "range": 0.0,
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 8
+        },
+        {
+          "name": "缝合灵魂",
+          "kind": "heal",
+          "type": "active",
+          "desc": "医师能力：缝合受创的灵魂与精神创伤。",
+          "cooldown": 18.0,
+          "cost": 12.0,
+          "params": {},
+          "id": "mother_s8_02",
+          "tags": [],
+          "icon": "ab_heal",
+          "element": "spirit",
+          "radius": 0.0,
+          "fx": "heal",
+          "range": 0.0,
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 8
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "heal",
+            "desc": "治疗病人",
+            "weight": 1.3
+          },
+          {
+            "tag": "gather",
+            "desc": "采集草药",
+            "weight": 1.0
+          },
+          {
+            "tag": "cook",
+            "desc": "熬制药汤",
+            "weight": 0.6
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你能看见别人身上的病。它们像阴影，附在骨头里。",
+      "recipe": {
+        "main": [
+          "医师的药箱",
+          "草药"
+        ],
+        "aux": [
+          "草药",
+          "白蜡",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 12,
+        "atk": 4,
+        "spirit": 10,
+        "def": 2
+      },
+      "potion": {
+        "name": "医师魔药",
+        "main": [
+          "医师的药箱",
+          "草药"
+        ],
+        "aux": [
+          "草药",
+          "白蜡",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 12
+      },
+      "id": "mother_s8",
+      "pathway": "pathway_mother"
+    },
+    {
+      "seq": 7,
+      "name": "丰收祭司",
+      "tier": "中序列",
+      "effects": "能让作物迅速生长，也能让藤蔓缠住敌人。",
+      "abilities": [
+        {
+          "name": "催化生长",
+          "kind": "buff",
+          "type": "active",
+          "desc": "能催化生物的生长与繁衍。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "mother_s7_00",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "nature",
+          "radius": 0.0,
+          "fx": "buff",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "变异植物",
+          "kind": "damage",
+          "type": "active",
+          "desc": "通过疯狂滋长的变异植物刺破大地对付敌人。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "mother_s7_01",
+          "tags": [],
+          "icon": "ab_wind",
+          "element": "nature",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 7.6,
+          "power": 1.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "farm",
+            "desc": "让土地丰收",
+            "weight": 1.4
+          },
+          {
+            "tag": "ritual",
+            "desc": "主持丰收仪式",
+            "weight": 1.1
+          },
+          {
+            "tag": "heal",
+            "desc": "用植物治疗他人",
+            "weight": 0.8
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你走过的地方会长出草。你睡着时，藤蔓会爬上床脚。",
+      "recipe": {
+        "main": [
+          "丰收的穗",
+          "藤蔓的种子"
+        ],
+        "aux": [
+          "草籽",
+          "泥土",
+          "白蜡"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 29,
+        "atk": 8,
+        "spirit": 18,
+        "def": 6
+      },
+      "potion": {
+        "name": "丰收祭司魔药",
+        "main": [
+          "丰收的穗",
+          "藤蔓的种子"
+        ],
+        "aux": [
+          "草籽",
+          "泥土",
+          "白蜡"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 14
+      },
+      "id": "mother_s7",
+      "pathway": "pathway_mother"
+    },
+    {
+      "seq": 6,
+      "name": "生物学家",
+      "tier": "中序列",
+      "effects": "能改造生物的结构，催生、变异、治愈。",
+      "abilities": [
+        {
+          "name": "生物杂交",
+          "kind": "craft",
+          "type": "active",
+          "desc": "能杂交各种生物，产生奇奇怪怪的产物。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "mother_s6_00",
+          "tags": [],
+          "icon": "ab_book",
+          "element": "nature",
+          "radius": 0.0,
+          "fx": "craft",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "生物特性",
+          "kind": "passive",
+          "type": "passive",
+          "desc": "对生物的特性都有深刻的了解。",
+          "cooldown": 0.0,
+          "cost": 0.0,
+          "params": {},
+          "id": "mother_s6_01",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "nature",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "催化生长",
+          "kind": "buff",
+          "type": "active",
+          "desc": "序列6层面强化：能催化生物的生长与繁衍。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "mother_s6_02",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "nature",
+          "radius": 0.0,
+          "fx": "buff",
+          "range": 0.0,
+          "source_note": "原著规则：晋升后原能力随序列层面增强（本序列层面强化）",
+          "tier_boost": true,
+          "origin_seq": 7
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "study",
+            "desc": "研究生物的结构",
+            "weight": 1.3
+          },
+          {
+            "tag": "farm",
+            "desc": "培育新的物种",
+            "weight": 1.0
+          },
+          {
+            "tag": "heal",
+            "desc": "治疗与改造",
+            "weight": 0.9
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你开始用看标本的眼神看人。他们的结构真有趣。",
+      "recipe": {
+        "main": [
+          "生物学家的笔记",
+          "共生体"
+        ],
+        "aux": [
+          "草药",
+          "泥土",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 57,
+        "atk": 13,
+        "spirit": 34,
+        "def": 11
+      },
+      "potion": {
+        "name": "生物学家魔药",
+        "main": [
+          "生物学家的笔记",
+          "共生体"
+        ],
+        "aux": [
+          "草药",
+          "泥土",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 16
+      },
+      "id": "mother_s6",
+      "pathway": "pathway_mother"
+    },
+    {
+      "seq": 5,
+      "name": "德鲁伊",
+      "tier": "中序列",
+      "effects": "能化身野兽，也能召唤自然之力。",
+      "abilities": [
+        {
+          "name": "地底潜行",
+          "kind": "movement",
+          "type": "active",
+          "desc": "脚下大地软化成沼泽，身体飞快沉入地底。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "mother_s5_00",
+          "tags": [],
+          "icon": "ab_wind",
+          "element": "nature",
+          "radius": 0.0,
+          "fx": "movement",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "化身巨熊",
+          "kind": "transform",
+          "type": "active",
+          "desc": "能化身为巨熊，汲取泥土里的养分和空气。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "mother_s5_01",
+          "tags": [],
+          "icon": "ab_transform",
+          "element": "nature",
+          "radius": 0.0,
+          "fx": "transform",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "沼泽",
+          "kind": "control",
+          "type": "active",
+          "desc": "让目标脚底或三十米范围内一片区域沼泽化，限制其行动甚至埋葬对方。",
+          "cooldown": 12,
+          "cost": 16,
+          "params": {},
+          "icon": "ab_chains",
+          "element": "earth",
+          "radius": 4.5,
+          "range": 8.0,
+          "fx": "control",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "power": 1.3,
+          "origin_seq": 5,
+          "id": "mother_s5_02"
+        },
+        {
+          "name": "自然憎恶",
+          "kind": "curse",
+          "type": "active",
+          "desc": "指定敌人，使周围自然环境憎恶他们，环境因素极大可能对敌人爆发危险。",
+          "cooldown": 18,
+          "cost": 20,
+          "params": {},
+          "icon": "ab_curse",
+          "element": "nature",
+          "radius": 5.0,
+          "range": 9.0,
+          "fx": "curse",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "power": 1.6,
+          "origin_seq": 5,
+          "id": "mother_s5_03"
+        },
+        {
+          "name": "橡树之子",
+          "kind": "shield",
+          "type": "active",
+          "desc": "制造一层石头或木质皮肤来保护自己。",
+          "cooldown": 18,
+          "cost": 16,
+          "params": {},
+          "icon": "ab_shield",
+          "element": "nature",
+          "radius": 0.0,
+          "range": 6.0,
+          "fx": "shield",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 5,
+          "id": "mother_s5_04"
+        },
+        {
+          "name": "巨熊化身",
+          "kind": "transform",
+          "type": "active",
+          "desc": "化身为巨熊战斗，汲取泥土里的养分和空气。",
+          "cooldown": 22,
+          "cost": 20,
+          "params": {},
+          "icon": "ab_transform",
+          "element": "nature",
+          "radius": 0.0,
+          "range": 6.0,
+          "fx": "transform",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 5,
+          "id": "mother_s5_05"
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "farm",
+            "desc": "与土地共处",
+            "weight": 1.3
+          },
+          {
+            "tag": "transform",
+            "desc": "化身为兽",
+            "weight": 1.1
+          },
+          {
+            "tag": "ritual",
+            "desc": "举行自然仪式",
+            "weight": 0.9
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": {
+        "required": false,
+        "recommended": true,
+        "name": "德鲁伊晋升仪式",
+        "steps": [
+          "掌握多种普通动物三种超凡生物的生活习性、肉体结构"
+        ],
+        "items": [],
+        "condition": "序列1至5的仪式用于稳定状态，存在替代方法；序列0必须完成成神仪式。",
+        "failure": "仪式不足会增加魔药失控风险。",
+        "source": "https://h5.if.qidian.com/h5/workSet/main?bookId=1010868264&albumId=131&catelogId=69153"
+      },
+      "loss_of_control": "你开始听得懂动物的语言。它们说的东西比人简单，也比人诚实。",
+      "recipe": {
+        "main": [
+          "德鲁伊的角",
+          "荆棘的心"
+        ],
+        "aux": [
+          "草药",
+          "泥土",
+          "灰雾结晶",
+          "白蜡"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 103,
+        "atk": 21,
+        "spirit": 54,
+        "def": 20
+      },
+      "potion": {
+        "name": "德鲁伊魔药",
+        "main": [
+          "德鲁伊的角",
+          "荆棘的心"
+        ],
+        "aux": [
+          "草药",
+          "泥土",
+          "灰雾结晶",
+          "白蜡"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 18
+      },
+      "id": "mother_s5",
+      "pathway": "pathway_mother"
+    },
+    {
+      "seq": 4,
+      "name": "古代炼金师",
+      "tier": "圣者",
+      "effects": "能把物质转化为另一种物质，也能炼制生命。",
+      "abilities": [
+        {
+          "name": "驱使生物",
+          "kind": "control",
+          "type": "active",
+          "desc": "能驱使智慧不高的超凡生物，短时间内降低它们的疯狂程度。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "mother_s4_00",
+          "tags": [],
+          "icon": "ab_chains",
+          "element": "nature",
+          "radius": 2.1,
+          "fx": "control",
+          "range": 10.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "生命炼成",
+          "kind": "craft",
+          "type": "active",
+          "desc": "以残缺的灵和材料完成极致的生命炼成，创造长久存在的人类与魔像。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "mother_s4_01",
+          "tags": [],
+          "icon": "ab_book",
+          "element": "nature",
+          "radius": 0.0,
+          "fx": "craft",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "魔像",
+          "kind": "summon",
+          "type": "active",
+          "desc": "制造石魔像、土魔像与钢铁魔像用于战斗。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "mother_s4_02",
+          "tags": [],
+          "icon": "ab_summon",
+          "element": "nature",
+          "radius": 1.4,
+          "fx": "summon",
+          "range": 10.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "疯狂异变",
+          "kind": "curse",
+          "type": "active",
+          "desc": "让被攻击者的疯狂与失控倾向增加，身体有概率异变。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "mother_s4_03",
+          "tags": [],
+          "icon": "ab_curse",
+          "element": "nature",
+          "radius": 2.8,
+          "fx": "curse",
+          "range": 10.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "治愈之触",
+          "kind": "heal",
+          "type": "active",
+          "desc": "触碰的生灵无论伤势多重都能痊愈，已失控的除外。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "mother_s4_04",
+          "tags": [],
+          "icon": "ab_heal",
+          "element": "nature",
+          "radius": 0.0,
+          "fx": "heal",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "生命领域",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "让周围充满生命力，植物与动物蓬勃生长。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "mother_s4_05",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "nature",
+          "radius": 4.9,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "craft",
+            "desc": "炼制物质",
+            "weight": 1.4
+          },
+          {
+            "tag": "study",
+            "desc": "研究物质的结构",
+            "weight": 1.1
+          },
+          {
+            "tag": "heal",
+            "desc": "用炼金术救人",
+            "weight": 0.8
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": {
+        "required": false,
+        "recommended": true,
+        "name": "古代炼金师晋升仪式",
+        "steps": [
+          "亲自炼制一颗“生命之石”"
+        ],
+        "items": [],
+        "condition": "序列1至5的仪式用于稳定状态，存在替代方法；序列0必须完成成神仪式。",
+        "failure": "仪式不足会增加魔药失控风险。",
+        "source": "https://h5.if.qidian.com/h5/workSet/main?bookId=1010868264&albumId=131&catelogId=69153"
+      },
+      "loss_of_control": "你看东西时会先看见它的成分。包括人。",
+      "recipe": {
+        "main": [
+          "古代炼金师的金",
+          "转化的媒"
+        ],
+        "aux": [
+          "硫磺",
+          "白蜡",
+          "银粉",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 184,
+        "atk": 36,
+        "spirit": 96,
+        "def": 35
+      },
+      "potion": {
+        "name": "古代炼金师魔药",
+        "main": [
+          "古代炼金师的金",
+          "转化的媒"
+        ],
+        "aux": [
+          "硫磺",
+          "白蜡",
+          "银粉",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 20
+      },
+      "id": "mother_s4",
+      "pathway": "pathway_mother"
+    },
+    {
+      "seq": 3,
+      "name": "抬棺人",
+      "tier": "圣者",
+      "effects": "为死者抬棺的人。能把死亡的重量压在活人身上。",
+      "abilities": [
+        {
+          "name": "抬棺人",
+          "kind": "summon",
+          "type": "active",
+          "desc": "序列3层次：与死亡相邻，抬棺送葬，执掌生与死的界限。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "mother_s3_00",
+          "tags": [],
+          "icon": "ab_summon",
+          "element": "nature",
+          "radius": 1.48,
+          "fx": "summon",
+          "range": 10.8,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 3
+        },
+        {
+          "name": "生命炼成",
+          "kind": "craft",
+          "type": "active",
+          "desc": "序列3层次：创造更完美持久的生命造物。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "mother_s3_01",
+          "tags": [],
+          "icon": "ab_book",
+          "element": "nature",
+          "radius": 0.0,
+          "fx": "craft",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "恶灵化",
+          "kind": "summon_minion",
+          "type": "active",
+          "desc": "让十公里范围内的死者变成可怕的恶灵并为自己战斗。",
+          "cooldown": 28,
+          "cost": 28,
+          "params": {},
+          "icon": "ab_summon",
+          "element": "death",
+          "radius": 0.0,
+          "range": 6.0,
+          "fx": "summon_minion",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "power": 1.0,
+          "origin_seq": 3,
+          "id": "mother_s3_02"
+        },
+        {
+          "name": "剥夺生命",
+          "kind": "drain",
+          "type": "active",
+          "desc": "每一次击中目标都使其接受死亡的考验，并承受生命的较大损失。",
+          "cooldown": 10,
+          "cost": 22,
+          "params": {},
+          "icon": "ab_drain",
+          "element": "death",
+          "radius": 3.0,
+          "range": 6.0,
+          "fx": "drain",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "power": 2.2,
+          "origin_seq": 3,
+          "id": "mother_s3_03"
+        },
+        {
+          "name": "回归大地",
+          "kind": "dispel",
+          "type": "active",
+          "desc": "范围内死灵类生物迅速消散，回归大地、回归母亲的怀抱。",
+          "cooldown": 18,
+          "cost": 24,
+          "params": {},
+          "icon": "ab_dispel",
+          "element": "nature",
+          "radius": 8.0,
+          "range": 8.0,
+          "fx": "dispel",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "power": 2.4,
+          "origin_seq": 3,
+          "id": "mother_s3_04"
+        },
+        {
+          "name": "母性拥抱",
+          "kind": "shield",
+          "type": "active",
+          "desc": "以母亲怀抱具象的棺材与大地保护自身，并封印死灵类存在。",
+          "cooldown": 24,
+          "cost": 24,
+          "params": {},
+          "icon": "ab_shield",
+          "element": "nature",
+          "radius": 0.0,
+          "range": 6.0,
+          "fx": "shield",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 3,
+          "id": "mother_s3_05"
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "ritual",
+            "desc": "为死者送葬",
+            "weight": 1.4
+          },
+          {
+            "tag": "gather",
+            "desc": "处理尸体与棺木",
+            "weight": 1.0
+          },
+          {
+            "tag": "mercy",
+            "desc": "让亡者安息",
+            "weight": 1.0
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你肩上总像压着什么。别人看不见，但你弯着腰。",
+      "recipe": {
+        "main": [
+          "抬棺人的杠",
+          "坟土"
+        ],
+        "aux": [
+          "泥土",
+          "白蜡",
+          "黑蜡烛",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全",
+      "combat_profile": {
+        "hp": 299,
+        "atk": 57,
+        "spirit": 156,
+        "def": 61
+      },
+      "potion": {
+        "name": "抬棺人魔药",
+        "main": [
+          "抬棺人的杠",
+          "坟土"
+        ],
+        "aux": [
+          "泥土",
+          "白蜡",
+          "黑蜡烛",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 22
+      },
+      "id": "mother_s3",
+      "pathway": "pathway_mother"
+    },
+    {
+      "seq": 2,
+      "name": "荒芜主母",
+      "tier": "天使",
+      "effects": "生命与荒芜的两面。能让土地丰收，也能让它寸草不生。",
+      "abilities": [
+        {
+          "name": "荒芜主母",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "序列2层次：让大地荒芜、生命凋零的领域。",
+          "cooldown": 50.0,
+          "cost": 55.0,
+          "params": {},
+          "id": "mother_s2_00",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "nature",
+          "radius": 5.46,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 2
+        },
+        {
+          "name": "生命凋零",
+          "kind": "dot",
+          "type": "active",
+          "desc": "序列2层次：抽干范围内的生命。",
+          "cooldown": 50.0,
+          "cost": 55.0,
+          "params": {},
+          "id": "mother_s2_01",
+          "tags": [],
+          "icon": "ab_wind",
+          "element": "nature",
+          "radius": 1.56,
+          "fx": "dot",
+          "range": 11.6,
+          "power": 2.6,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 2
+        },
+        {
+          "name": "荒芜",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "使范围内所有生命飞快流逝直至死亡，相近领域的能力也逐渐凋零削弱。",
+          "cooldown": 22,
+          "cost": 32,
+          "params": {},
+          "icon": "ab_terrain",
+          "element": "death",
+          "radius": 9.0,
+          "range": 9.0,
+          "fx": "terrain",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "power": 2.8,
+          "origin_seq": 2,
+          "id": "mother_s2_02"
+        },
+        {
+          "name": "大地权柄",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "部分「大地」权柄：肥沃或荒芜土地，令岩石与泥土听命于你。",
+          "cooldown": 20,
+          "cost": 30,
+          "params": {},
+          "icon": "ab_terrain",
+          "element": "earth",
+          "radius": 7.0,
+          "range": 9.0,
+          "fx": "terrain",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "power": 2.2,
+          "origin_seq": 2,
+          "id": "mother_s2_03"
+        },
+        {
+          "name": "生命权柄",
+          "kind": "heal",
+          "type": "active",
+          "desc": "部分「生命」权柄：促进生命繁衍与生长，治愈周围生灵。",
+          "cooldown": 18,
+          "cost": 28,
+          "params": {},
+          "icon": "ab_heal",
+          "element": "nature",
+          "radius": 0.0,
+          "range": 6.0,
+          "fx": "heal",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 2,
+          "id": "mother_s2_04"
+        },
+        {
+          "name": "丰收权柄",
+          "kind": "buff",
+          "type": "active",
+          "desc": "部分「丰收」权柄：让植物疯长并产出可食用的果实，增益同伴。",
+          "cooldown": 20,
+          "cost": 24,
+          "params": {},
+          "icon": "ab_shield",
+          "element": "nature",
+          "radius": 0.0,
+          "range": 6.0,
+          "fx": "buff",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 2,
+          "id": "mother_s2_05"
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "farm",
+            "desc": "让土地丰饶或荒芜",
+            "weight": 1.4
+          },
+          {
+            "tag": "ritual",
+            "desc": "主持荒芜的仪式",
+            "weight": 1.3
+          },
+          {
+            "tag": "observe",
+            "desc": "观察生命的枯荣",
+            "weight": 1.0
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你能让土地丰收，也能让它死。你开始怀疑自己更享受后者。",
+      "recipe": {
+        "main": [
+          "荒芜的冠",
+          "枯死的种子"
+        ],
+        "aux": [
+          "泥土",
+          "黑蜡烛",
+          "灰雾结晶",
+          "苦艾"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全",
+      "combat_profile": {
+        "hp": 483,
+        "atk": 90,
+        "spirit": 252,
+        "def": 99
+      },
+      "potion": {
+        "name": "荒芜主母魔药",
+        "main": [
+          "荒芜的冠",
+          "枯死的种子"
+        ],
+        "aux": [
+          "泥土",
+          "黑蜡烛",
+          "灰雾结晶",
+          "苦艾"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 24
+      },
+      "id": "mother_s2",
+      "pathway": "pathway_mother"
+    },
+    {
+      "seq": 1,
+      "name": "自然行者",
+      "tier": "天使",
+      "effects": "自然本身的行者。风吹过的地方你都能到达。",
+      "abilities": [
+        {
+          "name": "自然行者",
+          "kind": "transform",
+          "type": "active",
+          "desc": "序列1层次：与自然合一，行走于万物之中。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "mother_s1_00",
+          "tags": [],
+          "icon": "ab_transform",
+          "element": "nature",
+          "radius": 0.0,
+          "fx": "transform",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 1
+        },
+        {
+          "name": "自然屏障",
+          "kind": "shield",
+          "type": "active",
+          "desc": "序列1层次：植物疯长形成屏障。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "mother_s1_01",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "nature",
+          "radius": 0.0,
+          "fx": "shield",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 1
+        },
+        {
+          "name": "自然之子",
+          "kind": "buff",
+          "type": "active",
+          "desc": "与大地、树林、水流、山峰、矿石等自然要素成为一体，借助它们穿梭并利用它们的力量。",
+          "cooldown": 20,
+          "cost": 30,
+          "params": {},
+          "icon": "ab_shield",
+          "element": "nature",
+          "radius": 0.0,
+          "range": 6.0,
+          "fx": "buff",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 1,
+          "id": "mother_s1_02"
+        },
+        {
+          "name": "创造世界",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "孕育和创造一个属于「自然」概念的世界（异度空间）。",
+          "cooldown": 40,
+          "cost": 40,
+          "params": {},
+          "icon": "ab_terrain",
+          "element": "nature",
+          "radius": 8.0,
+          "range": 8.0,
+          "fx": "terrain",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "power": 1.0,
+          "origin_seq": 1,
+          "id": "mother_s1_03"
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "farm",
+            "desc": "照料整个世界",
+            "weight": 1.4
+          },
+          {
+            "tag": "travel",
+            "desc": "走遍山川",
+            "weight": 1.3
+          },
+          {
+            "tag": "heal",
+            "desc": "治愈大地",
+            "weight": 1.2
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你走过的地方都会长出东西。你开始害怕自己的脚印。",
+      "recipe": {
+        "main": [
+          "自然行者的杖",
+          "大地的根"
+        ],
+        "aux": [
+          "泥土",
+          "草籽",
+          "灰雾结晶",
+          "无影之灯"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全",
+      "combat_profile": {
+        "hp": 805,
+        "atk": 142,
+        "spirit": 408,
+        "def": 165
+      },
+      "potion": {
+        "name": "自然行者魔药",
+        "main": [
+          "自然行者的杖",
+          "大地的根"
+        ],
+        "aux": [
+          "泥土",
+          "草籽",
+          "灰雾结晶",
+          "无影之灯"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 26
+      },
+      "id": "mother_s1",
+      "pathway": "pathway_mother"
+    },
+    {
+      "seq": 0,
+      "name": "母亲",
+      "tier": "真神",
+      "effects": "母亲。生命、丰饶与滋养的本源。",
+      "abilities": [
+        {
+          "name": "自然屏障",
+          "kind": "shield",
+          "type": "active",
+          "desc": "能令植物疯长，形成能够隔绝真神攻击的自然屏障。",
+          "cooldown": 180.0,
+          "cost": 160.0,
+          "params": {},
+          "id": "mother_s0_00",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "nature",
+          "radius": 0.0,
+          "fx": "shield",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 1
+        },
+        {
+          "name": "回归母亲",
+          "kind": "damage",
+          "type": "active",
+          "desc": "能将敌人变成植物同时凋零，回归母亲的怀抱。",
+          "cooldown": 180.0,
+          "cost": 160.0,
+          "params": {},
+          "id": "mother_s0_01",
+          "tags": [],
+          "icon": "ab_wind",
+          "element": "nature",
+          "radius": 1.72,
+          "fx": "damage",
+          "range": 13.2,
+          "power": 7.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 0
+        },
+        {
+          "name": "母亲权柄",
+          "kind": "aura",
+          "type": "active",
+          "desc": "「母亲」权柄：孕育万物与概念，一切生命在你怀中循环。",
+          "cooldown": 24,
+          "cost": 40,
+          "params": {},
+          "icon": "ab_aura",
+          "element": "nature",
+          "radius": 10.0,
+          "range": 10.0,
+          "fx": "aura",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "power": 3.0,
+          "origin_seq": 0,
+          "id": "mother_s0_02"
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "heal",
+            "desc": "滋养众生",
+            "weight": 1.5
+          },
+          {
+            "tag": "farm",
+            "desc": "让世界生长",
+            "weight": 1.4
+          },
+          {
+            "tag": "ritual",
+            "desc": "主持生命的仪式",
+            "weight": 1.4
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你成了万物的母亲。所有人都在你怀里，而你没有怀抱。",
+      "recipe": {
+        "main": [
+          "母亲的唯一性",
+          "万物之种"
+        ],
+        "aux": [
+          "源堡的尘埃",
+          "泥土",
+          "无影之灯",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 1380,
+        "atk": 247,
+        "spirit": 720,
+        "def": 286
+      },
+      "potion": {
+        "name": "母亲魔药",
+        "main": [
+          "母亲的唯一性",
+          "万物之种"
+        ],
+        "aux": [
+          "源堡的尘埃",
+          "泥土",
+          "无影之灯",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 28
+      },
+      "id": "mother_s0",
+      "pathway": "pathway_mother"
+    }
+  ],
+  "uniqueness": {
+    "id": "item_unique_mother",
+    "name": "母亲途径的唯一性",
+    "desc": "一枚温热的种子。它记得所有被它养大又吃掉的东西。",
+    "note": "原著未逐条给出唯一性的外形与能力细节，此处为游戏化呈现。"
+  }
+}

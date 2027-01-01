@@ -1,0 +1,436 @@
+[
+ {
+  "id": "loen",
+  "name": "鲁恩王国",
+  "kind": "nation",
+  "danger": 2,
+  "biomes": {
+   "grassland": 40,
+   "forest": 20,
+   "hills": 15,
+   "moor": 15,
+   "river": 10
+  },
+  "palette": [
+   "#3c4a34",
+   "#2f3a2a"
+  ],
+  "factions": [
+   "faction_police",
+   "faction_church_storm"
+  ],
+  "rules": {
+   "ruins_density": 0.08,
+   "road_density": 0.5,
+   "settlement_density": 0.15
+  },
+  "desc": "蒸汽与机械轰鸣的岛国，雾气常年盘踞在贝克兰德上空。",
+  "fixed_maps": [
+   "tingen",
+   "backlund_bridge",
+   "constantin",
+   "pridemoor",
+   "aurora_hq",
+   "psych_alchemy",
+   "winter_sanctuary"
+  ],
+  "capital": "贝克兰德"
+ },
+ {
+  "id": "backlund",
+  "name": "贝克兰德",
+  "kind": "city",
+  "danger": 3,
+  "biomes": {
+   "urban": 70,
+   "park": 15,
+   "river": 15
+  },
+  "palette": [
+   "#4a4038",
+   "#2a2521"
+  ],
+  "factions": [
+   "faction_police",
+   "faction_church_storm",
+   "faction_machinery"
+  ],
+  "rules": {
+   "ruins_density": 0.02,
+   "road_density": 0.9,
+   "settlement_density": 0.6
+  },
+  "desc": "万都之城。东区的煤烟与西区的煤气灯，隔着一条河。",
+  "fixed_maps": [
+   "backlund_bridge",
+   "backlund_south",
+   "backlund_north"
+  ]
+ },
+ {
+  "id": "tingen",
+  "name": "廷根市",
+  "kind": "city",
+  "danger": 1,
+  "biomes": {
+   "urban": 50,
+   "grassland": 30,
+   "forest": 20
+  },
+  "palette": [
+   "#4a4438",
+   "#33301f"
+  ],
+  "factions": [
+   "faction_police",
+   "faction_church_storm"
+  ],
+  "rules": {
+   "ruins_density": 0.03,
+   "road_density": 0.7,
+   "settlement_density": 0.4
+  },
+  "desc": "鲁恩中部的小城，有大学、教堂和一条安静的河。",
+  "fixed_maps": [
+   "tingen"
+  ]
+ },
+ {
+  "id": "intis",
+  "name": "因蒂斯共和国",
+  "kind": "nation",
+  "danger": 3,
+  "biomes": {
+   "hills": 35,
+   "vineyard": 25,
+   "forest": 20,
+   "urban": 20
+  },
+  "palette": [
+   "#4a3a2c",
+   "#2e241a"
+  ],
+  "factions": [
+   "faction_intis_army"
+  ],
+  "rules": {
+   "ruins_density": 0.12,
+   "road_density": 0.6,
+   "settlement_density": 0.25
+  },
+  "desc": "曾经的帝国，如今是共和国。阳光、葡萄酒与断头台。",
+  "fixed_maps": [
+   "trier"
+  ],
+  "capital": "特里尔"
+ },
+ {
+  "id": "feysac",
+  "name": "弗萨克帝国",
+  "kind": "nation",
+  "danger": 4,
+  "biomes": {
+   "snow": 45,
+   "mountain": 30,
+   "pine": 20,
+   "ice": 5
+  },
+  "palette": [
+   "#3a4250",
+   "#20262f"
+  ],
+  "factions": [
+   "faction_feysac"
+  ],
+  "rules": {
+   "ruins_density": 0.06,
+   "road_density": 0.3,
+   "settlement_density": 0.1
+  },
+  "desc": "北境的雪原与永冻的港口，战士们信仰风暴。",
+  "fixed_maps": [
+   "st_millom"
+  ],
+  "capital": "圣密隆"
+ },
+ {
+  "id": "feynapotter",
+  "name": "费内波特王国",
+  "kind": "nation",
+  "danger": 3,
+  "biomes": {
+   "jungle": 40,
+   "river": 20,
+   "hills": 20,
+   "plantation": 20
+  },
+  "palette": [
+   "#2f4030",
+   "#1c2a1e"
+  ],
+  "factions": [
+   "faction_feynapotter"
+  ],
+  "rules": {
+   "ruins_density": 0.14,
+   "road_density": 0.35,
+   "settlement_density": 0.12
+  },
+  "desc": "雨林深处的王国，据说那里的人仍向古老的东西献祭。",
+  "fixed_maps": [
+   "feynapotter_city"
+  ],
+  "capital": "费内波特城"
+ },
+ {
+  "id": "lunburg",
+  "name": "伦堡",
+  "kind": "city",
+  "danger": 2,
+  "biomes": {
+   "urban": 45,
+   "grassland": 30,
+   "forest": 25
+  },
+  "palette": [
+   "#453a30",
+   "#2b241c"
+  ],
+  "factions": [
+   "faction_machinery"
+  ],
+  "rules": {
+   "ruins_density": 0.1,
+   "road_density": 0.6,
+   "settlement_density": 0.3
+  },
+  "desc": "机械与蒸汽的城市，工匠与学者的聚集地。",
+  "fixed_maps": [
+   "lenburg_city"
+  ],
+  "capital": "伦堡"
+ },
+ {
+  "id": "bayam",
+  "name": "拜亚姆",
+  "kind": "city",
+  "danger": 4,
+  "biomes": {
+   "coast": 40,
+   "urban": 30,
+   "jungle": 20,
+   "sea": 10
+  },
+  "palette": [
+   "#3a4438",
+   "#233028"
+  ],
+  "factions": [
+   "faction_sea"
+  ],
+  "rules": {
+   "ruins_density": 0.15,
+   "road_density": 0.4,
+   "settlement_density": 0.2
+  },
+  "desc": "殖民者、海盗与土著混居的港口，法律在这里很薄。",
+  "fixed_maps": [
+   "bayam_port"
+  ]
+ },
+ {
+  "id": "sunia_sea",
+  "name": "苏尼亚海",
+  "kind": "sea",
+  "danger": 5,
+  "biomes": {
+   "sea": 80,
+   "island": 20
+  },
+  "palette": [
+   "#1c2f3a",
+   "#152430"
+  ],
+  "factions": [
+   "faction_sea"
+  ],
+  "rules": {
+   "ruins_density": 0.2,
+   "road_density": 0.0,
+   "settlement_density": 0.05
+  },
+  "desc": "风暴与海怪的领域。航海家在这里比国王更有权威。",
+  "fixed_maps": [
+   "storm_abyss",
+   "black_emperor"
+  ]
+ },
+ {
+  "id": "forsaken_land",
+  "name": "神弃之地",
+  "kind": "wasteland",
+  "danger": 9,
+  "biomes": {
+   "ash": 40,
+   "ruin": 30,
+   "corruption": 30
+  },
+  "palette": [
+   "#3a2f30",
+   "#221a1c"
+  ],
+  "factions": [],
+  "rules": {
+   "ruins_density": 0.35,
+   "road_density": 0.05,
+   "settlement_density": 0.02
+  },
+  "desc": "被神遗弃的土地。在这里，黑暗本身会呼吸。",
+  "fixed_maps": [
+   "white_river",
+   "moon_city"
+  ]
+ },
+ {
+  "id": "spirit_world",
+  "name": "灵界",
+  "kind": "spirit",
+  "danger": 7,
+  "biomes": {
+   "void": 50,
+   "mist": 30,
+   "crystal": 20
+  },
+  "palette": [
+   "#2a2a35",
+   "#191a22"
+  ],
+  "factions": [],
+  "rules": {
+   "ruins_density": 0.25,
+   "road_density": 0.1,
+   "settlement_density": 0.0
+  },
+  "desc": "与物质世界重叠的另一面。这里的距离不按英里计算。",
+  "fixed_maps": [
+   "kaldorain"
+  ]
+ },
+ {
+  "id": "masi",
+  "name": "马锡公国",
+  "kind": "nation",
+  "danger": 2,
+  "biomes": {
+   "grassland": 45,
+   "forest": 25,
+   "hills": 20,
+   "river": 10
+  },
+  "palette": [
+   "#424a34",
+   "#2e3a28"
+  ],
+  "factions": [
+   "faction_police",
+   "faction_church_earth"
+  ],
+  "rules": {
+   "ruins_density": 0.05,
+   "road_density": 0.55,
+   "settlement_density": 0.2
+  },
+  "desc": "鲁恩西南的内陆公国，牧场、麦田与古老的石砌教堂。",
+  "fixed_maps": [
+   "masi_city"
+  ],
+  "capital": "马锡"
+ },
+ {
+  "id": "segall",
+  "name": "塞加尔",
+  "kind": "nation",
+  "danger": 3,
+  "biomes": {
+   "hills": 35,
+   "desert": 25,
+   "grassland": 25,
+   "urban": 15
+  },
+  "palette": [
+   "#4a4230",
+   "#32291a"
+  ],
+  "factions": [
+   "faction_police",
+   "faction_church_sun"
+  ],
+  "rules": {
+   "ruins_density": 0.12,
+   "road_density": 0.5,
+   "settlement_density": 0.18
+  },
+  "desc": "南方的商队之国，烈日、香料与驼铃。",
+  "fixed_maps": [
+   "segall_city"
+  ],
+  "capital": "塞加尔"
+ },
+ {
+  "id": "south_continent",
+  "name": "南大陆",
+  "kind": "continent",
+  "danger": 4,
+  "biomes": {
+   "jungle": 40,
+   "savanna": 25,
+   "hills": 20,
+   "ruins": 15
+  },
+  "palette": [
+   "#36482c",
+   "#24301c"
+  ],
+  "factions": [
+   "faction_colonial",
+   "faction_rose_school"
+  ],
+  "rules": {
+   "ruins_density": 0.2,
+   "road_density": 0.35,
+   "settlement_density": 0.12
+  },
+  "desc": "拜朗帝国的故土，被殖民者与玫瑰学派分割的古老大陆。",
+  "fixed_maps": [
+   "gold_coast",
+   "star_plateau",
+   "rose_school"
+  ],
+  "capital": "黄金海岸"
+ },
+ {
+  "id": "dream",
+  "name": "梦境与异空间",
+  "kind": "dream",
+  "danger": 4,
+  "biomes": {
+   "dream": 60,
+   "void": 40
+  },
+  "palette": [
+   "#3a3048",
+   "#221a2c"
+  ],
+  "factions": [],
+  "rules": {
+   "ruins_density": 0.1,
+   "road_density": 0.2,
+   "settlement_density": 0.0
+  },
+  "desc": "梦与灵界交叠的夹缝，只在仪式、失控或被拉入时才能抵达。",
+  "fixed_maps": [
+   "dream_arena",
+   "rift_arena"
+  ]
+ }
+]

@@ -1,0 +1,86 @@
+; Engine configuration file.
+; 诡秘之主：灰雾之下 —— 基于 Godot 4.6 的 2D 开放世界 RPG
+; 项目结构见 docs/architecture.md
+
+config_version=5
+
+[application]
+
+config/name="诡秘之主：灰雾之下"
+config/description="以《诡秘之主》世界观为基础的 2D 俯视角开放世界 RPG：22 条途径、无限区块地图、值夜者任职、世界模拟与自由剧情。"
+config/version="1.2.7"
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.6", "GL Compatibility")
+config/icon="res://assets/art/ui/app_icon.png"
+boot_splash/bg_color=Color(0.05, 0.06, 0.09, 1)
+boot_splash/show_image=false
+
+[autoload]
+
+EventBus="*res://scripts/core/event_bus.gd"
+GameData="*res://scripts/core/game_data.gd"
+MetaProgress="*res://scripts/core/meta_progress.gd"
+Art="*res://scripts/core/asset_library.gd"
+WorldClock="*res://scripts/core/world_clock.gd"
+GameState="*res://scripts/core/game_state.gd"
+DeitySystem="*res://scripts/systems/deity_system.gd"
+CharacteristicSystem="*res://scripts/systems/characteristic_system.gd"
+CultSystem="*res://scripts/systems/cult_system.gd"
+RogueBoon="*res://scripts/systems/rogue_boon.gd"
+DivinitySystem="*res://scripts/systems/divinity_system.gd"
+SaveManager="*res://scripts/core/save_manager.gd"
+WorldSim="*res://scripts/systems/world_sim.gd"
+Net="*res://scripts/systems/net_manager.gd"
+GatheringSystem="*res://scripts/systems/gathering_system.gd"
+SurvivalSystem="*res://scripts/systems/survival_system.gd"
+Sfx="*res://scripts/core/sfx.gd"
+EstateSystem="*res://scripts/systems/estate_system.gd"
+TransitSystem="*res://scripts/systems/transit_system.gd"
+SecretOrgSystem="*res://scripts/systems/secret_org_system.gd"
+ServerBridge="*res://scripts/core/server_bridge.gd"
+DailyLifeSystem="*res://scripts/systems/daily_life_system.gd"
+EconomicLife="*res://scripts/systems/economic_life_system.gd"
+DetectiveSystem="*res://scripts/systems/detective_system.gd"
+LootRollSystem="*res://scripts/systems/loot_roll_system.gd"
+CanonStorySystem="*res://scripts/systems/canon_story_system.gd"
+DepartmentSystem="*res://scripts/systems/department_system.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/size/resizable=true
+window/handheld/orientation=0
+window/stretch/scale_mode="fractional"
+
+[gui]
+
+theme/default_font_multichannel_signed_distance_field=false
+
+[layer_names]
+
+2d_physics/layer_1="world"
+2d_physics/layer_2="player"
+2d_physics/layer_3="enemy"
+2d_physics/layer_4="npc"
+2d_physics/layer_5="projectile"
+2d_physics/layer_6="trigger"
+2d_physics/layer_7="interact"
+
+[rendering]
+
+textures/vram_compression/import_etc2_astc=true
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/canvas_textures/default_texture_filter=0
+environment/defaults/default_clear_color=Color(0.04, 0.045, 0.06, 1)
+anti_aliasing/quality/msaa_2d=1
+
+[input_devices]
+
+pointing/emulate_touch_from_mouse=false

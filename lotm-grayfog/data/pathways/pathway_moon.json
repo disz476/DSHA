@@ -1,0 +1,1419 @@
+{
+  "id": "pathway_moon",
+  "short": "moon",
+  "name": "月亮途径",
+  "common_name": "药师途径",
+  "tarot": "月亮",
+  "group": "mother",
+  "group_name": "堕落母神",
+  "sefirah": "母巢",
+  "sefirah_confidence": "高",
+  "god": "月亮（堕落母神）",
+  "adjacent": [
+    "pathway_mother"
+  ],
+  "theme": "药剂、血液与月夜。以血与药改变生命形态。",
+  "combat_style": "吸血鬼式续航 + 毒素。靠吸血与药剂维持，越打越难死。",
+  "profile": {
+    "hp": 1.0,
+    "atk": 1.15,
+    "spirit": 1.15,
+    "def": 1.0
+  },
+  "source": "原著序列名 + 游戏化演绎",
+  "confidence": "高",
+  "sequences": [
+    {
+      "seq": 9,
+      "name": "药师",
+      "tier": "低序列",
+      "effects": "精通药剂调配，能辨认药草，也能配置毒药。",
+      "abilities": [
+        {
+          "name": "调配药剂",
+          "kind": "craft",
+          "type": "active",
+          "desc": "擅长调配药剂，给人治病。",
+          "cooldown": 14.5,
+          "cost": 8.0,
+          "params": {},
+          "id": "moon_s9_00",
+          "tags": [],
+          "icon": "ab_book",
+          "element": "blood",
+          "radius": 0.0,
+          "fx": "craft",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 9
+        },
+        {
+          "name": "驯化植物",
+          "kind": "craft",
+          "type": "active",
+          "desc": "驯化并使用植物和失去生命的动物某部分。",
+          "cooldown": 14.5,
+          "cost": 8.0,
+          "params": {},
+          "id": "moon_s9_01",
+          "tags": [],
+          "icon": "ab_book",
+          "element": "blood",
+          "radius": 0.0,
+          "fx": "craft",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 9
+        },
+        {
+          "name": "毒素抗性",
+          "kind": "passive",
+          "type": "passive",
+          "desc": "对毒素的抗性比较强。",
+          "cooldown": 0.0,
+          "cost": 0.0,
+          "params": {},
+          "id": "moon_s9_02",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "blood",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 9
+        },
+        {
+          "name": "健康灵视",
+          "kind": "divination",
+          "type": "active",
+          "desc": "偏健康领域的灵视，对终末期绝症只能缓解症状。",
+          "cooldown": 14.5,
+          "cost": 8.0,
+          "params": {},
+          "id": "moon_s9_03",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "blood",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 9
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "craft",
+            "desc": "调配药剂",
+            "weight": 1.3
+          },
+          {
+            "tag": "gather",
+            "desc": "采集药草",
+            "weight": 0.9
+          },
+          {
+            "tag": "heal",
+            "desc": "为他人配药",
+            "weight": 0.7
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你尝一口就知道成分。这让你对食物越来越挑。",
+      "recipe": {
+        "main": [
+          "药师的研钵",
+          "月光草"
+        ],
+        "aux": [
+          "草药",
+          "白蜡",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 0,
+        "atk": 2,
+        "spirit": 6,
+        "def": 1
+      },
+      "potion": {
+        "name": "药师魔药",
+        "main": [
+          "药师的研钵",
+          "月光草"
+        ],
+        "aux": [
+          "草药",
+          "白蜡",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 10
+      },
+      "id": "moon_s9",
+      "pathway": "pathway_moon"
+    },
+    {
+      "seq": 8,
+      "name": "驯兽师",
+      "tier": "低序列",
+      "effects": "能驯化野兽与非凡生物，与它们共享感官。",
+      "abilities": [
+        {
+          "name": "驯化动物",
+          "kind": "control",
+          "type": "active",
+          "desc": "驯化并使用活着的动物，包括超凡生物。",
+          "cooldown": 18.0,
+          "cost": 12.0,
+          "params": {},
+          "id": "moon_s8_00",
+          "tags": [],
+          "icon": "ab_chains",
+          "element": "blood",
+          "radius": 1.5,
+          "fx": "control",
+          "range": 6.8,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 8
+        },
+        {
+          "name": "魔药辅助",
+          "kind": "craft",
+          "type": "active",
+          "desc": "能辅助动物承受魔药成为超凡生物。",
+          "cooldown": 18.0,
+          "cost": 12.0,
+          "params": {},
+          "id": "moon_s8_01",
+          "tags": [],
+          "icon": "ab_book",
+          "element": "blood",
+          "radius": 0.0,
+          "fx": "craft",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 8
+        },
+        {
+          "name": "动物感官",
+          "kind": "divination",
+          "type": "active",
+          "desc": "读懂野兽的想法，沟通驱使并分享它们的感官。",
+          "cooldown": 18.0,
+          "cost": 12.0,
+          "params": {},
+          "id": "moon_s8_02",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "blood",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 8
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "tame",
+            "desc": "驯养动物",
+            "weight": 1.3
+          },
+          {
+            "tag": "gather",
+            "desc": "在野外追踪猎物",
+            "weight": 0.9
+          },
+          {
+            "tag": "social",
+            "desc": "与动物相处",
+            "weight": 0.7
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "动物开始主动靠近你。它们比人更懂你。",
+      "recipe": {
+        "main": [
+          "驯兽师的口哨",
+          "兽牙"
+        ],
+        "aux": [
+          "皮革",
+          "草药",
+          "白蜡"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 10,
+        "atk": 5,
+        "spirit": 9,
+        "def": 2
+      },
+      "potion": {
+        "name": "驯兽师魔药",
+        "main": [
+          "驯兽师的口哨",
+          "兽牙"
+        ],
+        "aux": [
+          "皮革",
+          "草药",
+          "白蜡"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 12
+      },
+      "id": "moon_s8",
+      "pathway": "pathway_moon"
+    },
+    {
+      "seq": 7,
+      "name": "吸血鬼",
+      "tier": "中序列",
+      "effects": "以血为食。获得超常的力量、速度与恢复力，但畏惧阳光。",
+      "abilities": [
+        {
+          "name": "血族体质",
+          "kind": "passive",
+          "type": "passive",
+          "desc": "生命提升可活三百岁，速度与敏捷超强，拥有超强自愈。",
+          "cooldown": 0.0,
+          "cost": 0.0,
+          "params": {},
+          "id": "moon_s7_00",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "blood",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "深渊枷锁",
+          "kind": "control",
+          "type": "active",
+          "desc": "让黑暗或阴影凝成虚幻的枷锁，限制或控制敌人。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "moon_s7_01",
+          "tags": [],
+          "icon": "ab_chains",
+          "element": "shadow",
+          "radius": 1.5,
+          "fx": "control",
+          "range": 7.6,
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 7
+        },
+        {
+          "name": "黑暗之翼",
+          "kind": "buff",
+          "type": "active",
+          "desc": "形成虚幻蝙蝠翅膀提升速度、短暂飞行，也可化为吸血蝙蝠攻击敌人或制造黑色火焰。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "moon_s7_02",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "shadow",
+          "radius": 0.0,
+          "fx": "movement",
+          "range": 0.0,
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 7
+        },
+        {
+          "name": "吸血蝙蝠群",
+          "kind": "damage",
+          "type": "active",
+          "desc": "化为一群虚幻吸血蝙蝠攻击敌人。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "moon_s7_03",
+          "tags": [],
+          "icon": "ab_blood",
+          "element": "blood",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 7.6,
+          "power": 1.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "腐蚀之爪",
+          "kind": "damage",
+          "type": "active",
+          "desc": "指甲长出带着神秘符号的一截，足以划破钢铁并自带强大腐蚀能力。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "moon_s7_04",
+          "tags": [],
+          "icon": "ab_fire",
+          "element": "corruption",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 7.6,
+          "power": 1.4,
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 7
+        },
+        {
+          "name": "血仆转化",
+          "kind": "summon_minion",
+          "type": "active",
+          "desc": "将人类转化为血仆，增强其体质并使其无法违背你的命令。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "moon_s7_05",
+          "tags": [],
+          "icon": "ab_summon",
+          "element": "blood",
+          "radius": 1.0,
+          "fx": "summon",
+          "range": 7.6,
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 7
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "drain",
+            "desc": "饮血",
+            "weight": 1.3
+          },
+          {
+            "tag": "charm",
+            "desc": "引诱猎物",
+            "weight": 1.0
+          },
+          {
+            "tag": "observe",
+            "desc": "在夜里狩猎",
+            "weight": 0.8
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你开始怕阳光。不是不舒服，是真正的恐惧。",
+      "recipe": {
+        "main": [
+          "吸血鬼的牙",
+          "血瓶"
+        ],
+        "aux": [
+          "血",
+          "银粉",
+          "黑蜡烛"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 25,
+        "atk": 9,
+        "spirit": 17,
+        "def": 5
+      },
+      "potion": {
+        "name": "吸血鬼魔药",
+        "main": [
+          "吸血鬼的牙",
+          "血瓶"
+        ],
+        "aux": [
+          "血",
+          "银粉",
+          "黑蜡烛"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 14
+      },
+      "id": "moon_s7",
+      "pathway": "pathway_moon"
+    },
+    {
+      "seq": 6,
+      "name": "魔药教授",
+      "tier": "中序列",
+      "effects": "能制作各种效果的魔药，也能把药剂当武器投掷。",
+      "abilities": [
+        {
+          "name": "魔药调配",
+          "kind": "craft",
+          "type": "active",
+          "desc": "能分辨灵性材料，调配带超凡效果的各种药剂和香水。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "moon_s6_00",
+          "tags": [],
+          "icon": "ab_book",
+          "element": "blood",
+          "radius": 0.0,
+          "fx": "craft",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "隐身药剂",
+          "kind": "stealth",
+          "type": "active",
+          "desc": "服下预先调配的隐身药剂，进入隐身状态。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "moon_s6_01",
+          "tags": [],
+          "icon": "ab_shadow",
+          "element": "shadow",
+          "radius": 0.0,
+          "fx": "stealth",
+          "range": 0.0,
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 6
+        },
+        {
+          "name": "火龙吐息",
+          "kind": "damage",
+          "type": "active",
+          "desc": "服下火龙吐息药剂，喷吐出烈焰焚烧前方敌人。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "moon_s6_02",
+          "tags": [],
+          "icon": "ab_fire",
+          "element": "fire",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 8.4,
+          "power": 1.5,
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 6
+        },
+        {
+          "name": "血族男爵",
+          "kind": "passive",
+          "type": "passive",
+          "desc": "寿命、速度、敏捷和力量都有一定提升。",
+          "cooldown": 0.0,
+          "cost": 0.0,
+          "params": {},
+          "id": "moon_s6_03",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "blood",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "无味香水",
+          "kind": "buff",
+          "type": "active",
+          "desc": "喷洒无味香水掩盖自身气味与痕迹，规避追踪。",
+          "cooldown": 18,
+          "cost": 10,
+          "params": {},
+          "icon": "ab_shield",
+          "element": "nature",
+          "radius": 0.0,
+          "range": 6.0,
+          "fx": "buff",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 6,
+          "id": "moon_s6_04"
+        },
+        {
+          "name": "阴影魔药",
+          "kind": "buff",
+          "type": "active",
+          "desc": "服下阴影魔药，身周缠绕暗影并获得庇护。",
+          "cooldown": 20,
+          "cost": 14,
+          "params": {},
+          "icon": "ab_shield",
+          "element": "shadow",
+          "radius": 0.0,
+          "range": 6.0,
+          "fx": "buff",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 6,
+          "id": "moon_s6_05"
+        },
+        {
+          "name": "夜幕香水",
+          "kind": "aura",
+          "type": "active",
+          "desc": "洒出夜幕香水营造阴冷的夜幕氛围，削弱周围邪异感知。",
+          "cooldown": 20,
+          "cost": 16,
+          "params": {},
+          "icon": "ab_aura",
+          "element": "shadow",
+          "radius": 5.0,
+          "range": 5.0,
+          "fx": "aura",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "power": 1.0,
+          "origin_seq": 6,
+          "id": "moon_s6_06"
+        },
+        {
+          "name": "调配药剂",
+          "kind": "craft",
+          "type": "passive",
+          "desc": "分辨灵性材料并调配超凡药剂与香水；魔药教授身份与知识的体现。",
+          "cooldown": 0,
+          "cost": 0,
+          "params": {},
+          "icon": "ab_book",
+          "element": "nature",
+          "radius": 0.0,
+          "range": 6.0,
+          "fx": "craft",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 9,
+          "id": "moon_s6_07"
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "craft",
+            "desc": "研究并制作魔药",
+            "weight": 1.4
+          },
+          {
+            "tag": "study",
+            "desc": "研究配方",
+            "weight": 1.0
+          },
+          {
+            "tag": "trade",
+            "desc": "出售药剂",
+            "weight": 0.7
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你的血里有太多药。割破手指流出来的是绿色的。",
+      "recipe": {
+        "main": [
+          "魔药教授的配方",
+          "催化剂"
+        ],
+        "aux": [
+          "草药",
+          "硫磺",
+          "银粉",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 50,
+        "atk": 16,
+        "spirit": 32,
+        "def": 10
+      },
+      "potion": {
+        "name": "魔药教授魔药",
+        "main": [
+          "魔药教授的配方",
+          "催化剂"
+        ],
+        "aux": [
+          "草药",
+          "硫磺",
+          "银粉",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 16
+      },
+      "id": "moon_s6",
+      "pathway": "pathway_moon"
+    },
+    {
+      "seq": 5,
+      "name": "深红学者",
+      "tier": "中序列",
+      "effects": "以血为媒介施展魔法，能操控他人的血液。",
+      "abilities": [
+        {
+          "name": "满月",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "让一定范围内的区域处于满月状态，灵性滋生、灵感增强。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "moon_s5_00",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "blood",
+          "radius": 3.5,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "闪现",
+          "kind": "teleport",
+          "type": "active",
+          "desc": "在月光照耀的一定范围内获得瞬移闪现能力。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "moon_s5_01",
+          "tags": [],
+          "icon": "ab_portal",
+          "element": "blood",
+          "radius": 0.0,
+          "fx": "teleport",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "月光化",
+          "kind": "transform",
+          "type": "active",
+          "desc": "身体虚化染上淡红，化为朦胧月光躲避攻击。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "moon_s5_02",
+          "tags": [],
+          "icon": "ab_transform",
+          "element": "moon",
+          "radius": 0.0,
+          "fx": "transform",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "drain",
+            "desc": "研究并操控血液",
+            "weight": 1.4
+          },
+          {
+            "tag": "study",
+            "desc": "研究血液的奥秘",
+            "weight": 1.1
+          },
+          {
+            "tag": "ritual",
+            "desc": "举行血的仪式",
+            "weight": 0.9
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": {
+        "required": false,
+        "recommended": true,
+        "name": "深红学者（血族子爵）晋升仪式",
+        "steps": [
+          "在满月的照耀之下，凑够代表不同月亮状态的金属、宝石，以及超凡生物的血液"
+        ],
+        "items": [],
+        "condition": "序列1至5的仪式用于稳定状态，存在替代方法；序列0必须完成成神仪式。",
+        "failure": "仪式不足会增加魔药失控风险。",
+        "source": "https://h5.if.qidian.com/h5/workSet/main?bookId=1010868264&albumId=131&catelogId=69153"
+      },
+      "loss_of_control": "你能听见别人血管里的声音。它们像潮水。",
+      "recipe": {
+        "main": [
+          "深红学者的血",
+          "血液的契"
+        ],
+        "aux": [
+          "血",
+          "银粉",
+          "黑蜡烛",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 90,
+        "atk": 25,
+        "spirit": 52,
+        "def": 18
+      },
+      "potion": {
+        "name": "深红学者魔药",
+        "main": [
+          "深红学者的血",
+          "血液的契"
+        ],
+        "aux": [
+          "血",
+          "银粉",
+          "黑蜡烛",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 18
+      },
+      "id": "moon_s5",
+      "pathway": "pathway_moon"
+    },
+    {
+      "seq": 4,
+      "name": "巫王",
+      "tier": "圣者",
+      "effects": "血的巫王。能诅咒、变形、操控血月。",
+      "abilities": [
+        {
+          "name": "巫王",
+          "kind": "buff",
+          "type": "active",
+          "desc": "掌控黑暗、月亮与诡异领域，寿命可达一千岁。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "moon_s4_00",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "blood",
+          "radius": 0.0,
+          "fx": "buff",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "月亮纸人",
+          "kind": "revive",
+          "type": "active",
+          "desc": "以绯红月光凝聚的纸人充当替身，在致命伤害到来时替死换位。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "moon_s4_01",
+          "tags": [],
+          "icon": "ab_revive",
+          "element": "moon",
+          "radius": 0.0,
+          "fx": "clone",
+          "range": 0.0,
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 4
+        },
+        {
+          "name": "黑暗凝视",
+          "kind": "curse",
+          "type": "active",
+          "desc": "目标映入眼球后，握住眼球等于遮挡目标，捏碎等于重创。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "moon_s4_02",
+          "tags": [],
+          "icon": "ab_curse",
+          "element": "blood",
+          "radius": 2.8,
+          "fx": "curse",
+          "range": 10.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "吸血蝙蝠化",
+          "kind": "transform",
+          "type": "active",
+          "desc": "分解成介于真实与虚幻之间的蝙蝠群，杀光才能重组。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "moon_s4_03",
+          "tags": [],
+          "icon": "ab_transform",
+          "element": "blood",
+          "radius": 0.0,
+          "fx": "transform",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "血月之箭",
+          "kind": "damage",
+          "type": "active",
+          "desc": "凝聚血月之力射出绯红箭矢，贯穿目标。",
+          "cooldown": 10,
+          "cost": 20,
+          "params": {},
+          "icon": "ab_fire",
+          "element": "moon",
+          "radius": 2.0,
+          "range": 10.0,
+          "fx": "damage",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "power": 2.4,
+          "origin_seq": 4,
+          "id": "moon_s4_04"
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "ritual",
+            "desc": "主持血的巫术",
+            "weight": 1.4
+          },
+          {
+            "tag": "curse",
+            "desc": "诅咒他人",
+            "weight": 1.2
+          },
+          {
+            "tag": "drain",
+            "desc": "以血为食",
+            "weight": 1.0
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你的眼睛在夜里会发红。你已经很久没见过自己的倒影了。",
+      "recipe": {
+        "main": [
+          "巫王的冠",
+          "血月的碎片"
+        ],
+        "aux": [
+          "血",
+          "银粉",
+          "黑蜡烛",
+          "无影之灯"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 160,
+        "atk": 44,
+        "spirit": 92,
+        "def": 32
+      },
+      "potion": {
+        "name": "巫王魔药",
+        "main": [
+          "巫王的冠",
+          "血月的碎片"
+        ],
+        "aux": [
+          "血",
+          "银粉",
+          "黑蜡烛",
+          "无影之灯"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 20
+      },
+      "id": "moon_s4",
+      "pathway": "pathway_moon"
+    },
+    {
+      "seq": 3,
+      "name": "召唤大师",
+      "tier": "圣者",
+      "effects": "能打开异界之门，召唤不属于这个世界的存在。",
+      "abilities": [
+        {
+          "name": "召唤大师",
+          "kind": "summon",
+          "type": "active",
+          "desc": "借助月亮对灵界的影响，从灵界深处召唤强大生物帮助自己。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "moon_s3_00",
+          "tags": [],
+          "icon": "ab_summon",
+          "element": "blood",
+          "radius": 1.48,
+          "fx": "summon",
+          "range": 10.8,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 3
+        },
+        {
+          "name": "召唤之门",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "拉伸出一扇虚幻的门，让灵界生物来到现实并签订协议。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "moon_s3_01",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "blood",
+          "radius": 5.18,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 3
+        },
+        {
+          "name": "月亮黑暗法术",
+          "kind": "damage",
+          "type": "active",
+          "desc": "序列3层次：精通月亮与黑暗领域的各种法术。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "moon_s3_02",
+          "tags": [],
+          "icon": "ab_fire",
+          "element": "moon",
+          "radius": 1.48,
+          "fx": "damage",
+          "range": 10.8,
+          "power": 2.2,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 3
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "ritual",
+            "desc": "举行召唤仪式",
+            "weight": 1.5
+          },
+          {
+            "tag": "study",
+            "desc": "研究异界的存在",
+            "weight": 1.2
+          },
+          {
+            "tag": "command",
+            "desc": "驱使召唤物",
+            "weight": 1.0
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你能听见门后面的东西在呼吸。它们也在听你。",
+      "recipe": {
+        "main": [
+          "召唤大师的阵",
+          "异界的门环"
+        ],
+        "aux": [
+          "灰雾结晶",
+          "血",
+          "黑蜡烛",
+          "无影之灯"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 260,
+        "atk": 69,
+        "spirit": 150,
+        "def": 55
+      },
+      "potion": {
+        "name": "召唤大师魔药",
+        "main": [
+          "召唤大师的阵",
+          "异界的门环"
+        ],
+        "aux": [
+          "灰雾结晶",
+          "血",
+          "黑蜡烛",
+          "无影之灯"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 22
+      },
+      "id": "moon_s3",
+      "pathway": "pathway_moon"
+    },
+    {
+      "seq": 2,
+      "name": "创生者",
+      "tier": "天使",
+      "effects": "能创造生命，也能重塑血肉。",
+      "abilities": [
+        {
+          "name": "创生",
+          "kind": "heal",
+          "type": "active",
+          "desc": "掌握创造之力，让周围生命感受到万物滋长、新生降临的喜悦。",
+          "cooldown": 50.0,
+          "cost": 55.0,
+          "params": {},
+          "id": "moon_s2_00",
+          "tags": [],
+          "icon": "ab_heal",
+          "element": "blood",
+          "radius": 0.0,
+          "fx": "heal",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 2
+        },
+        {
+          "name": "创造之力",
+          "kind": "summon",
+          "type": "active",
+          "desc": "序列2层次：凭空创造生命与造物。",
+          "cooldown": 50.0,
+          "cost": 55.0,
+          "params": {},
+          "id": "moon_s2_01",
+          "tags": [],
+          "icon": "ab_summon",
+          "element": "blood",
+          "radius": 1.56,
+          "fx": "summon",
+          "range": 11.6,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 2
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "heal",
+            "desc": "创造并滋养生命",
+            "weight": 1.4
+          },
+          {
+            "tag": "craft",
+            "desc": "塑造血肉",
+            "weight": 1.3
+          },
+          {
+            "tag": "ritual",
+            "desc": "举行创生仪式",
+            "weight": 1.2
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你能造出生命。但你造不出愿意留下来的生命。",
+      "recipe": {
+        "main": [
+          "创生者的心脏",
+          "血肉的泥"
+        ],
+        "aux": [
+          "血",
+          "泥土",
+          "灰雾结晶",
+          "无影之灯"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 420,
+        "atk": 109,
+        "spirit": 241,
+        "def": 90
+      },
+      "potion": {
+        "name": "创生者魔药",
+        "main": [
+          "创生者的心脏",
+          "血肉的泥"
+        ],
+        "aux": [
+          "血",
+          "泥土",
+          "灰雾结晶",
+          "无影之灯"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 24
+      },
+      "id": "moon_s2",
+      "pathway": "pathway_moon"
+    },
+    {
+      "seq": 1,
+      "name": "美神",
+      "tier": "天使",
+      "effects": "以美为权柄。看见你的人会失去抵抗的意志。",
+      "abilities": [
+        {
+          "name": "美神",
+          "kind": "buff",
+          "type": "active",
+          "desc": "序列1层次：执掌美与魅惑的权柄，容貌即是最强武器。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "moon_s1_00",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "blood",
+          "radius": 0.0,
+          "fx": "buff",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 1
+        },
+        {
+          "name": "魅惑领域",
+          "kind": "mind",
+          "type": "active",
+          "desc": "序列1层次：范围内一切生灵皆为其倾倒。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "moon_s1_01",
+          "tags": [],
+          "icon": "ab_mind",
+          "element": "blood",
+          "radius": 3.28,
+          "fx": "mind",
+          "range": 12.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 1
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "charm",
+            "desc": "成为美的化身",
+            "weight": 1.5
+          },
+          {
+            "tag": "ritual",
+            "desc": "在月光下举行仪式",
+            "weight": 1.3
+          },
+          {
+            "tag": "observe",
+            "desc": "欣赏美",
+            "weight": 0.8
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你美得不像人。人们不敢直视你，包括你自己。",
+      "recipe": {
+        "main": [
+          "美神的镜",
+          "月华的纱"
+        ],
+        "aux": [
+          "月光水",
+          "银粉",
+          "无影之灯",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全",
+      "combat_profile": {
+        "hp": 700,
+        "atk": 172,
+        "spirit": 391,
+        "def": 150
+      },
+      "potion": {
+        "name": "美神魔药",
+        "main": [
+          "美神的镜",
+          "月华的纱"
+        ],
+        "aux": [
+          "月光水",
+          "银粉",
+          "无影之灯",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 26
+      },
+      "id": "moon_s1",
+      "pathway": "pathway_moon"
+    },
+    {
+      "seq": 0,
+      "name": "月亮",
+      "tier": "真神",
+      "effects": "月亮。血、月夜与生命的本源。",
+      "abilities": [
+        {
+          "name": "月亮权柄",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "执掌月亮、黑暗与生命创造的权柄。",
+          "cooldown": 180.0,
+          "cost": 160.0,
+          "params": {},
+          "id": "moon_s0_00",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "blood",
+          "radius": 6.02,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 0
+        },
+        {
+          "name": "红月降临",
+          "kind": "damage",
+          "type": "active",
+          "desc": "序列0层次：让绯红之月降临，笼罩大地。",
+          "cooldown": 180.0,
+          "cost": 160.0,
+          "params": {},
+          "id": "moon_s0_01",
+          "tags": [],
+          "icon": "ab_fire",
+          "element": "moon",
+          "radius": 1.72,
+          "fx": "damage",
+          "range": 13.2,
+          "power": 7.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 0
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "ritual",
+            "desc": "主持月相的仪式",
+            "weight": 1.5
+          },
+          {
+            "tag": "drain",
+            "desc": "以血与月为食",
+            "weight": 1.4
+          },
+          {
+            "tag": "heal",
+            "desc": "滋养众生",
+            "weight": 1.2
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你成了月亮。人们仰望你，而你只能看着他们，什么也做不了。",
+      "recipe": {
+        "main": [
+          "月亮的唯一性",
+          "血月的核心"
+        ],
+        "aux": [
+          "源堡的尘埃",
+          "血",
+          "月光水",
+          "无影之灯"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全",
+      "combat_profile": {
+        "hp": 1200,
+        "atk": 299,
+        "spirit": 690,
+        "def": 260
+      },
+      "potion": {
+        "name": "月亮魔药",
+        "main": [
+          "月亮的唯一性",
+          "血月的核心"
+        ],
+        "aux": [
+          "源堡的尘埃",
+          "血",
+          "月光水",
+          "无影之灯"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 28
+      },
+      "id": "moon_s0",
+      "pathway": "pathway_moon"
+    }
+  ],
+  "uniqueness": {
+    "id": "item_unique_moon",
+    "name": "月亮途径的唯一性",
+    "desc": "一片永远背对太阳的月相。它的背面住着别的东西。",
+    "note": "原著未逐条给出唯一性的外形与能力细节，此处为游戏化呈现。"
+  }
+}

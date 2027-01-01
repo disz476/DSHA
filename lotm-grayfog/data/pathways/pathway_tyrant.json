@@ -1,0 +1,1475 @@
+{
+  "id": "pathway_tyrant",
+  "short": "tyrant",
+  "name": "暴君途径",
+  "common_name": "水手途径",
+  "tarot": "暴君",
+  "group": "god",
+  "group_name": "上帝",
+  "sefirah": "混沌海",
+  "sefirah_confidence": "高",
+  "god": "暴君（上帝）",
+  "adjacent": [
+    "pathway_sun",
+    "pathway_tower",
+    "pathway_hanged",
+    "pathway_spectator"
+  ],
+  "theme": "风暴、海洋与统治。以绝对的力量碾压，以雷霆宣判。",
+  "combat_style": "近战爆发 + 范围雷暴。血量厚、伤害高，但灵性偏少，缺乏精细控制。",
+  "profile": {
+    "hp": 1.25,
+    "atk": 1.3,
+    "spirit": 0.8,
+    "def": 1.15
+  },
+  "source": "原著序列名 + 游戏化演绎",
+  "confidence": "高",
+  "sequences": [
+    {
+      "seq": 9,
+      "name": "水手",
+      "tier": "低序列",
+      "effects": "在水中行动自如，力量与耐力远超常人；对风与浪有直觉。",
+      "abilities": [
+        {
+          "name": "平衡",
+          "kind": "buff",
+          "type": "active",
+          "desc": "主动激发：拥有出色的平衡能力，在暴风雨笼罩的船上也能行走如大地。",
+          "cooldown": 18.0,
+          "cost": 10.0,
+          "params": {},
+          "id": "tyrant_s9_00",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "lightning",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "原著设定集 / 小说正文及诡秘 Wiki 能力条目（官方设定集未单列编号）（原著身体/感知特质做成可主动激发）",
+          "origin_seq": 9
+        },
+        {
+          "name": "幻鳞",
+          "kind": "passive",
+          "type": "passive",
+          "desc": "隐藏于皮肤下，让人像鱼一样难以被抓住。",
+          "cooldown": 0.0,
+          "cost": 0.0,
+          "params": {},
+          "id": "tyrant_s9_01",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "lightning",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 9
+        },
+        {
+          "name": "海族水性",
+          "kind": "movement",
+          "type": "active",
+          "desc": "在水中灵活得仿佛海族，不用任何装备也能潜水至少十分钟。",
+          "cooldown": 14.5,
+          "cost": 8.0,
+          "params": {},
+          "id": "tyrant_s9_02",
+          "tags": [],
+          "icon": "ab_wind",
+          "element": "lightning",
+          "radius": 0.0,
+          "fx": "movement",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 9
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "travel",
+            "desc": "在海上或河上讨生活",
+            "weight": 1.2
+          },
+          {
+            "tag": "fight",
+            "desc": "用拳头解决问题",
+            "weight": 1.0
+          },
+          {
+            "tag": "gather",
+            "desc": "打渔、搬运、做粗活",
+            "weight": 0.6
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你开始讨厌待在陆地上。风一停，你就烦躁。",
+      "recipe": {
+        "main": [
+          "海盐结晶",
+          "水手的指骨"
+        ],
+        "aux": [
+          "海盐",
+          "铁粉",
+          "白蜡"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 0,
+        "atk": 3,
+        "spirit": 4,
+        "def": 1
+      },
+      "potion": {
+        "name": "水手魔药",
+        "main": [
+          "海盐结晶",
+          "水手的指骨"
+        ],
+        "aux": [
+          "海盐",
+          "铁粉",
+          "白蜡"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 10
+      },
+      "id": "tyrant_s9",
+      "pathway": "pathway_tyrant"
+    },
+    {
+      "seq": 8,
+      "name": "暴怒之民",
+      "tier": "低序列",
+      "effects": "愤怒能化为实质的力量，越愤怒越强，也越难控制。",
+      "abilities": [
+        {
+          "name": "暴怒",
+          "kind": "buff",
+          "type": "active",
+          "desc": "愤怒时爆发超越正常许多的攻击，力量与速度极大提升。",
+          "cooldown": 18.0,
+          "cost": 12.0,
+          "params": {},
+          "id": "tyrant_s8_00",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "lightning",
+          "radius": 0.0,
+          "fx": "buff",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 8
+        },
+        {
+          "name": "风暴守卫",
+          "kind": "passive",
+          "type": "passive",
+          "desc": "古称风暴守卫：面对他们就像在面对一场风暴。",
+          "cooldown": 0.0,
+          "cost": 0.0,
+          "params": {},
+          "id": "tyrant_s8_01",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "lightning",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 8
+        },
+        {
+          "name": "平衡",
+          "kind": "buff",
+          "type": "active",
+          "desc": "序列8层面强化：主动激发：拥有出色的平衡能力，在暴风雨笼罩的船上也能行走如大地。",
+          "cooldown": 18.0,
+          "cost": 10.0,
+          "params": {},
+          "id": "tyrant_s8_02",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "lightning",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "原著规则：晋升后原能力随序列层面增强（本序列层面强化）",
+          "tier_boost": true,
+          "origin_seq": 9
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "fight",
+            "desc": "正面冲突，不退缩",
+            "weight": 1.3
+          },
+          {
+            "tag": "intimidate",
+            "desc": "用怒气压迫他人",
+            "weight": 0.9
+          },
+          {
+            "tag": "protect",
+            "desc": "为同伴出头",
+            "weight": 0.6
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你会在平静时也握着拳头。指甲掐进掌心，才发现自己一直在生气。",
+      "recipe": {
+        "main": [
+          "暴怒者的心脏",
+          "怒火的余烬"
+        ],
+        "aux": [
+          "海盐",
+          "铁粉",
+          "硫磺"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 12,
+        "atk": 5,
+        "spirit": 6,
+        "def": 2
+      },
+      "potion": {
+        "name": "暴怒之民魔药",
+        "main": [
+          "暴怒者的心脏",
+          "怒火的余烬"
+        ],
+        "aux": [
+          "海盐",
+          "铁粉",
+          "硫磺"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 12
+      },
+      "id": "tyrant_s8",
+      "pathway": "pathway_tyrant"
+    },
+    {
+      "seq": 7,
+      "name": "航海家",
+      "tier": "中序列",
+      "effects": "能读懂风与洋流，在风暴中掌舵；能在海上召唤小范围的风暴。",
+      "abilities": [
+        {
+          "name": "航海直觉",
+          "kind": "passive",
+          "type": "passive",
+          "desc": "对磁场、洋流、风向与云朵有直觉把握，船只在海上不会迷路。",
+          "cooldown": 0.0,
+          "cost": 0.0,
+          "params": {},
+          "id": "tyrant_s7_00",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "lightning",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "记忆与计算",
+          "kind": "passive",
+          "type": "passive",
+          "desc": "计算力、记忆力与对距离的判断力得到强化。",
+          "cooldown": 0.0,
+          "cost": 0.0,
+          "params": {},
+          "id": "tyrant_s7_01",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "lightning",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "海洋眷者",
+          "kind": "buff",
+          "type": "active",
+          "desc": "在大海之上获得全方位提升，可在水下自由活动超过半小时。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "tyrant_s7_02",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "lightning",
+          "radius": 0.0,
+          "fx": "buff",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "暴怒",
+          "kind": "buff",
+          "type": "active",
+          "desc": "序列7层面强化：愤怒时爆发超越正常许多的攻击，力量与速度极大提升。",
+          "cooldown": 18.0,
+          "cost": 12.0,
+          "params": {},
+          "id": "tyrant_s7_03",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "lightning",
+          "radius": 0.0,
+          "fx": "buff",
+          "range": 0.0,
+          "source_note": "原著规则：晋升后原能力随序列层面增强（本序列层面强化）",
+          "tier_boost": true,
+          "origin_seq": 8
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "travel",
+            "desc": "出海、掌舵、辨认星象",
+            "weight": 1.3
+          },
+          {
+            "tag": "explore",
+            "desc": "寻找新的航线",
+            "weight": 0.9
+          },
+          {
+            "tag": "trade",
+            "desc": "跑船做生意",
+            "weight": 0.6
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你做梦都在掌舵。醒来时手还在转那个不存在的舵轮。",
+      "recipe": {
+        "main": [
+          "航海家的罗盘",
+          "风暴的种子"
+        ],
+        "aux": [
+          "海盐",
+          "星盐",
+          "铁粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 31,
+        "atk": 10,
+        "spirit": 12,
+        "def": 6
+      },
+      "potion": {
+        "name": "航海家魔药",
+        "main": [
+          "航海家的罗盘",
+          "风暴的种子"
+        ],
+        "aux": [
+          "海盐",
+          "星盐",
+          "铁粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 14
+      },
+      "id": "tyrant_s7",
+      "pathway": "pathway_tyrant"
+    },
+    {
+      "seq": 6,
+      "name": "风眷者",
+      "tier": "中序列",
+      "effects": "风会主动避开你、托起你、替你传递声音与刀刃。",
+      "abilities": [
+        {
+          "name": "风压拍击",
+          "kind": "damage",
+          "type": "active",
+          "desc": "自体内刮出狂风，以风压拍击敌人。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "tyrant_s6_00",
+          "tags": [],
+          "icon": "ab_wind",
+          "element": "nature",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 8.4,
+          "power": 1.5,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "风刃",
+          "kind": "damage",
+          "type": "active",
+          "desc": "释放薄薄的风刃。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "tyrant_s6_01",
+          "tags": [],
+          "icon": "ab_wind",
+          "element": "nature",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 8.4,
+          "power": 1.5,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "滑翔",
+          "kind": "movement",
+          "type": "active",
+          "desc": "驾驭狂风，能够在空中短距离滑翔。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "tyrant_s6_02",
+          "tags": [],
+          "icon": "ab_wind",
+          "element": "wind",
+          "radius": 0.0,
+          "fx": "movement",
+          "range": 0.0,
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 6
+        },
+        {
+          "name": "飞行",
+          "kind": "movement",
+          "type": "active",
+          "desc": "短途飞行。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "tyrant_s6_03",
+          "tags": [],
+          "icon": "ab_wind",
+          "element": "lightning",
+          "radius": 0.0,
+          "fx": "movement",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "风压",
+          "kind": "damage",
+          "type": "active",
+          "desc": "自体内刮出狂风使出风压拍击，在四周盘绕起飓风。",
+          "cooldown": 7,
+          "cost": 12,
+          "params": {},
+          "icon": "ab_fire",
+          "element": "wind",
+          "radius": 3.5,
+          "range": 7.0,
+          "fx": "damage",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "power": 1.55,
+          "origin_seq": 6,
+          "id": "tyrant_s6_04"
+        },
+        {
+          "name": "飓风",
+          "kind": "control",
+          "type": "active",
+          "desc": "在身体部位附着高速旋转的狂风或在脚下生成狂风推进，也能掀起飓风。",
+          "cooldown": 13,
+          "cost": 14,
+          "params": {},
+          "icon": "ab_chains",
+          "element": "wind",
+          "radius": 4.0,
+          "range": 6.0,
+          "fx": "control",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "power": 1.3,
+          "origin_seq": 6,
+          "id": "tyrant_s6_05"
+        },
+        {
+          "name": "控水",
+          "kind": "damage",
+          "type": "active",
+          "desc": "水手与风眷者在水、天气领域的非凡能力，操纵水流冲击敌人。",
+          "cooldown": 8,
+          "cost": 12,
+          "params": {},
+          "icon": "ab_fire",
+          "element": "water",
+          "radius": 3.0,
+          "range": 7.0,
+          "fx": "damage",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "power": 1.5,
+          "origin_seq": 6,
+          "id": "tyrant_s6_06"
+        },
+        {
+          "name": "漂浮",
+          "kind": "buff",
+          "type": "active",
+          "desc": "借助风与气流的浮力使身体漂浮、滑行。",
+          "cooldown": 10,
+          "cost": 10,
+          "params": {},
+          "icon": "ab_shield",
+          "element": "wind",
+          "radius": 0.0,
+          "range": 6.0,
+          "fx": "buff",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 6,
+          "id": "tyrant_s6_07"
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "travel",
+            "desc": "在风中行走、攀登高处",
+            "weight": 1.2
+          },
+          {
+            "tag": "observe",
+            "desc": "倾听风带来的信息",
+            "weight": 0.9
+          },
+          {
+            "tag": "fight",
+            "desc": "以速度压制对手",
+            "weight": 0.8
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你说话时会有风从嘴里出来。有时候风比你先说完。",
+      "recipe": {
+        "main": [
+          "风眷者的羽饰",
+          "疾风的碎片"
+        ],
+        "aux": [
+          "海盐",
+          "星盐",
+          "白蜡"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 62,
+        "atk": 18,
+        "spirit": 22,
+        "def": 12
+      },
+      "potion": {
+        "name": "风眷者魔药",
+        "main": [
+          "风眷者的羽饰",
+          "疾风的碎片"
+        ],
+        "aux": [
+          "海盐",
+          "星盐",
+          "白蜡"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 16
+      },
+      "id": "tyrant_s6",
+      "pathway": "pathway_tyrant"
+    },
+    {
+      "seq": 5,
+      "name": "海洋歌者",
+      "tier": "中序列",
+      "effects": "歌声能操控洋流与潮汐，也能让听者陷入深海般的昏睡。",
+      "abilities": [
+        {
+          "name": "歌唱",
+          "kind": "mind",
+          "type": "active",
+          "desc": "用歌声干扰敌人灵体使其恍惚失神，或模拟雷鸣使人受到震慑。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "tyrant_s5_00",
+          "tags": [],
+          "icon": "ab_mind",
+          "element": "lightning",
+          "radius": 2.0,
+          "fx": "mind",
+          "range": 9.2,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "水幕",
+          "kind": "shield",
+          "type": "active",
+          "desc": "召来水幕护住自身。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "tyrant_s5_01",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "lightning",
+          "radius": 0.0,
+          "fx": "shield",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "风之束缚",
+          "kind": "control",
+          "type": "active",
+          "desc": "以风束缚目标。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "tyrant_s5_02",
+          "tags": [],
+          "icon": "ab_chains",
+          "element": "lightning",
+          "radius": 1.5,
+          "fx": "control",
+          "range": 9.2,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "雷电之矢",
+          "kind": "damage",
+          "type": "active",
+          "desc": "发丝缠绕电光，射出银白箭矢并引落粗大闪电。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {
+            "storm": true
+          },
+          "id": "tyrant_s5_03",
+          "tags": [],
+          "icon": "ab_lightning",
+          "element": "lightning",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 9.2,
+          "power": 1.8,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "perform",
+            "desc": "在海边或船上歌唱",
+            "weight": 1.3
+          },
+          {
+            "tag": "ritual",
+            "desc": "以歌声举行海之仪式",
+            "weight": 1.0
+          },
+          {
+            "tag": "travel",
+            "desc": "随船远航",
+            "weight": 0.8
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": {
+        "required": false,
+        "recommended": true,
+        "name": "海洋歌者晋升仪式",
+        "steps": [
+          "在一只奥布尼斯的肚子内服食魔药。"
+        ],
+        "items": [],
+        "condition": "序列1至5的仪式用于稳定状态，存在替代方法；序列0必须完成成神仪式。",
+        "failure": "仪式不足会增加魔药失控风险。",
+        "source": "https://h5.if.qidian.com/h5/workSet/main?bookId=1010868264&albumId=131&catelogId=69153"
+      },
+      "loss_of_control": "你的声音里开始有潮声。你说话时，别人会莫名想哭。",
+      "recipe": {
+        "main": [
+          "海洋歌者的喉骨",
+          "潮汐的回声"
+        ],
+        "aux": [
+          "海盐",
+          "星盐",
+          "灰雾结晶",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 112,
+        "atk": 29,
+        "spirit": 36,
+        "def": 21
+      },
+      "potion": {
+        "name": "海洋歌者魔药",
+        "main": [
+          "海洋歌者的喉骨",
+          "潮汐的回声"
+        ],
+        "aux": [
+          "海盐",
+          "星盐",
+          "灰雾结晶",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 18
+      },
+      "id": "tyrant_s5",
+      "pathway": "pathway_tyrant"
+    },
+    {
+      "seq": 4,
+      "name": "灾难主祭",
+      "tier": "圣者",
+      "effects": "能召唤灾难：风暴、海啸、地震与雷击。",
+      "abilities": [
+        {
+          "name": "龙卷风",
+          "kind": "damage",
+          "type": "active",
+          "desc": "恐怖飓风拔地而起，把地上的东西卷上半空。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "tyrant_s4_00",
+          "tags": [],
+          "icon": "ab_wind",
+          "element": "nature",
+          "radius": 1.4,
+          "fx": "damage",
+          "range": 10.0,
+          "power": 2.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "海啸",
+          "kind": "damage",
+          "type": "active",
+          "desc": "涌起接近十米的深黑海浪。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "tyrant_s4_01",
+          "tags": [],
+          "icon": "ab_ice",
+          "element": "ice",
+          "radius": 1.4,
+          "fx": "damage",
+          "range": 10.0,
+          "power": 2.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "岩浆裂缝",
+          "kind": "damage",
+          "type": "active",
+          "desc": "双脚用力让地面裂开，喷薄出赤红近白的岩浆。",
+          "cooldown": 16,
+          "cost": 22,
+          "params": {},
+          "icon": "ab_fire",
+          "element": "fire",
+          "radius": 4.5,
+          "range": 8.0,
+          "fx": "damage",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "power": 2.2,
+          "origin_seq": 4,
+          "id": "tyrant_s4_02"
+        },
+        {
+          "name": "雷暴",
+          "kind": "damage",
+          "type": "active",
+          "desc": "制造暴雨与雷灾，让雷霆覆盖一片区域。",
+          "cooldown": 14,
+          "cost": 20,
+          "params": {},
+          "icon": "ab_fire",
+          "element": "lightning",
+          "radius": 5.0,
+          "range": 8.0,
+          "fx": "damage",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "power": 2.1,
+          "origin_seq": 4,
+          "id": "tyrant_s4_03"
+        },
+        {
+          "name": "暴雨",
+          "kind": "terrain",
+          "type": "terrain",
+          "desc": "掀起大范围的暴雨，改变战场环境。",
+          "cooldown": 18,
+          "cost": 16,
+          "params": {},
+          "icon": "ab_terrain",
+          "element": "water",
+          "radius": 7.0,
+          "range": 7.0,
+          "fx": "terrain",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "power": 1.0,
+          "origin_seq": 4,
+          "id": "tyrant_s4_04"
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "ritual",
+            "desc": "主持灾难祭祀",
+            "weight": 1.4
+          },
+          {
+            "tag": "fight",
+            "desc": "在战斗中制造混乱与破坏",
+            "weight": 1.0
+          },
+          {
+            "tag": "travel",
+            "desc": "追着风暴走",
+            "weight": 0.7
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": {
+        "required": false,
+        "recommended": true,
+        "name": "灾难主祭晋升仪式",
+        "steps": [
+          "仪式会引发地震和海啸，而晋升者必须在这样的环境下服食魔药，撑到结束"
+        ],
+        "items": [],
+        "condition": "序列1至5的仪式用于稳定状态，存在替代方法；序列0必须完成成神仪式。",
+        "failure": "仪式不足会增加魔药失控风险。",
+        "source": "https://h5.if.qidian.com/h5/workSet/main?bookId=1010868264&albumId=131&catelogId=69153"
+      },
+      "loss_of_control": "你走到哪里，天气就变坏。人们开始躲着你。",
+      "recipe": {
+        "main": [
+          "灾难主祭的祭器",
+          "雷暴的核心"
+        ],
+        "aux": [
+          "海盐",
+          "硫磺",
+          "铁粉",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 200,
+        "atk": 49,
+        "spirit": 64,
+        "def": 37
+      },
+      "potion": {
+        "name": "灾难主祭魔药",
+        "main": [
+          "灾难主祭的祭器",
+          "雷暴的核心"
+        ],
+        "aux": [
+          "海盐",
+          "硫磺",
+          "铁粉",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 20
+      },
+      "id": "tyrant_s4",
+      "pathway": "pathway_tyrant"
+    },
+    {
+      "seq": 3,
+      "name": "海王",
+      "tier": "圣者",
+      "effects": "海洋的王者。能命令潮汐、深海与海中生物。",
+      "abilities": [
+        {
+          "name": "海王",
+          "kind": "buff",
+          "type": "active",
+          "desc": "在掌控的海域是强大的支配者，可行走海底、掀起海啸、支配海洋生物。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "tyrant_s3_00",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "lightning",
+          "radius": 0.0,
+          "fx": "buff",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 3
+        },
+        {
+          "name": "闪电风暴",
+          "kind": "damage",
+          "type": "active",
+          "desc": "银白电蛇密集劈向周围，笼罩几百米区域，不分敌我。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "tyrant_s3_01",
+          "tags": [],
+          "icon": "ab_lightning",
+          "element": "lightning",
+          "radius": 1.48,
+          "fx": "damage",
+          "range": 10.8,
+          "power": 2.2,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 3
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "ritual",
+            "desc": "在海中举行王的仪式",
+            "weight": 1.4
+          },
+          {
+            "tag": "command",
+            "desc": "统御海中的生灵",
+            "weight": 1.2
+          },
+          {
+            "tag": "protect",
+            "desc": "庇护船队与港口",
+            "weight": 0.9
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你能听见整片海的呼吸。它一咳嗽，就有船沉没。",
+      "recipe": {
+        "main": [
+          "海王的冠冕",
+          "深海的珍珠"
+        ],
+        "aux": [
+          "海盐",
+          "灰雾结晶",
+          "无影之灯",
+          "星盐"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 325,
+        "atk": 78,
+        "spirit": 104,
+        "def": 63
+      },
+      "potion": {
+        "name": "海王魔药",
+        "main": [
+          "海王的冠冕",
+          "深海的珍珠"
+        ],
+        "aux": [
+          "海盐",
+          "灰雾结晶",
+          "无影之灯",
+          "星盐"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 22
+      },
+      "id": "tyrant_s3",
+      "pathway": "pathway_tyrant"
+    },
+    {
+      "seq": 2,
+      "name": "天灾",
+      "tier": "天使",
+      "effects": "本身就是一场行走的天灾，所到之处风暴随行。",
+      "abilities": [
+        {
+          "name": "天灾",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "序列2层次：地震、海啸与风暴同时降临的灾难领域。",
+          "cooldown": 50.0,
+          "cost": 55.0,
+          "params": {},
+          "id": "tyrant_s2_00",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "lightning",
+          "radius": 5.46,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 2
+        },
+        {
+          "name": "雷击·天灾",
+          "kind": "damage",
+          "type": "active",
+          "desc": "序列2层次的雷电，范围与威力大幅提升。",
+          "cooldown": 50.0,
+          "cost": 55.0,
+          "params": {},
+          "id": "tyrant_s2_01",
+          "tags": [],
+          "icon": "ab_lightning",
+          "element": "lightning",
+          "radius": 1.56,
+          "fx": "damage",
+          "range": 11.6,
+          "power": 2.6,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 2
+        },
+        {
+          "name": "天灾领域",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "让天灾级的风暴、海啸与雷暴在领域内爆发，支配周围的气候。",
+          "cooldown": 22,
+          "cost": 30,
+          "params": {},
+          "icon": "ab_terrain",
+          "element": "lightning",
+          "radius": 8.0,
+          "range": 9.0,
+          "fx": "terrain",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "power": 2.8,
+          "origin_seq": 2,
+          "id": "tyrant_s2_02"
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "travel",
+            "desc": "在灾难中行走",
+            "weight": 1.3
+          },
+          {
+            "tag": "ritual",
+            "desc": "以灾难为祭",
+            "weight": 1.3
+          },
+          {
+            "tag": "fight",
+            "desc": "以天灾之力碾压",
+            "weight": 1.0
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你呼吸时会有雷声。你走过的路会留下焦痕。",
+      "recipe": {
+        "main": [
+          "天灾的核心",
+          "风暴之眼"
+        ],
+        "aux": [
+          "海盐",
+          "硫磺",
+          "星盐",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全",
+      "combat_profile": {
+        "hp": 525,
+        "atk": 124,
+        "spirit": 168,
+        "def": 103
+      },
+      "potion": {
+        "name": "天灾魔药",
+        "main": [
+          "天灾的核心",
+          "风暴之眼"
+        ],
+        "aux": [
+          "海盐",
+          "硫磺",
+          "星盐",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 24
+      },
+      "id": "tyrant_s2",
+      "pathway": "pathway_tyrant"
+    },
+    {
+      "seq": 1,
+      "name": "雷神",
+      "tier": "天使",
+      "effects": "雷霆的主宰。雷电是你的血液与呼吸。",
+      "abilities": [
+        {
+          "name": "雷神",
+          "kind": "buff",
+          "type": "active",
+          "desc": "掌控雷电权柄，举手投足皆是天罚。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "tyrant_s1_00",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "lightning",
+          "radius": 0.0,
+          "fx": "buff",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 1
+        },
+        {
+          "name": "闪电风暴·雷神",
+          "kind": "damage",
+          "type": "active",
+          "desc": "序列1层次的闪电风暴，可蒸发天使。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "tyrant_s1_01",
+          "tags": [],
+          "icon": "ab_lightning",
+          "element": "lightning",
+          "radius": 1.64,
+          "fx": "damage",
+          "range": 12.4,
+          "power": 3.35,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 1
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "ritual",
+            "desc": "在雷暴中修行",
+            "weight": 1.4
+          },
+          {
+            "tag": "fight",
+            "desc": "以雷霆审判",
+            "weight": 1.2
+          },
+          {
+            "tag": "travel",
+            "desc": "追着雷云移动",
+            "weight": 0.9
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你的心跳就是雷声。你睡着时，远处会下暴雨。",
+      "recipe": {
+        "main": [
+          "雷神的锤骨",
+          "永恒的雷云"
+        ],
+        "aux": [
+          "海盐",
+          "硫磺",
+          "无影之灯",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全",
+      "combat_profile": {
+        "hp": 875,
+        "atk": 195,
+        "spirit": 272,
+        "def": 172
+      },
+      "potion": {
+        "name": "雷神魔药",
+        "main": [
+          "雷神的锤骨",
+          "永恒的雷云"
+        ],
+        "aux": [
+          "海盐",
+          "硫磺",
+          "无影之灯",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 26
+      },
+      "id": "tyrant_s1",
+      "pathway": "pathway_tyrant"
+    },
+    {
+      "seq": 0,
+      "name": "暴君",
+      "tier": "真神",
+      "effects": "暴君。风暴、海洋与统治的化身。",
+      "abilities": [
+        {
+          "name": "暴君权柄",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "空之王、海之皇、天灾君主：风暴与海洋的绝对主宰。",
+          "cooldown": 180.0,
+          "cost": 160.0,
+          "params": {},
+          "id": "tyrant_s0_00",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "lightning",
+          "radius": 6.02,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 0
+        },
+        {
+          "name": "天灾",
+          "kind": "damage",
+          "type": "active",
+          "desc": "序列0层次：席卷大陆的飓风、海啸与雷暴。",
+          "cooldown": 180.0,
+          "cost": 160.0,
+          "params": {},
+          "id": "tyrant_s0_01",
+          "tags": [],
+          "icon": "ab_lightning",
+          "element": "lightning",
+          "radius": 1.72,
+          "fx": "damage",
+          "range": 13.2,
+          "power": 7.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 2
+        },
+        {
+          "name": "电流化",
+          "kind": "movement",
+          "type": "active",
+          "desc": "短时间内电流化、光速化，以接近速度的极限穿行。",
+          "cooldown": 10,
+          "cost": 25,
+          "params": {},
+          "icon": "ab_wind",
+          "element": "lightning",
+          "radius": 0.0,
+          "range": 6.0,
+          "fx": "movement",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 0,
+          "id": "tyrant_s0_02"
+        },
+        {
+          "name": "电磁风暴",
+          "kind": "damage",
+          "type": "active",
+          "desc": "发出强烈的电磁风暴，破坏所有的信息结构。",
+          "cooldown": 16,
+          "cost": 32,
+          "params": {},
+          "icon": "ab_fire",
+          "element": "lightning",
+          "radius": 7.0,
+          "range": 10.0,
+          "fx": "damage",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "power": 3.4,
+          "origin_seq": 0,
+          "id": "tyrant_s0_03"
+        },
+        {
+          "name": "狂暴波浪",
+          "kind": "damage",
+          "type": "active",
+          "desc": "创造出可以毁灭星球量级的狂暴海浪。",
+          "cooldown": 20,
+          "cost": 36,
+          "params": {},
+          "icon": "ab_fire",
+          "element": "water",
+          "radius": 9.0,
+          "range": 10.0,
+          "fx": "damage",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "power": 3.8,
+          "origin_seq": 0,
+          "id": "tyrant_s0_04"
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "ritual",
+            "desc": "主持改变天候的仪式",
+            "weight": 1.5
+          },
+          {
+            "tag": "fight",
+            "desc": "以绝对的力量统治",
+            "weight": 1.3
+          },
+          {
+            "tag": "command",
+            "desc": "命令风暴与海洋",
+            "weight": 1.2
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": {
+        "required": true,
+        "recommended": true,
+        "name": "暴君晋升仪式",
+        "steps": [
+          "需要数以十万计的因恐惧而服从而信仰的追随者，其次，单独挑战一位真神，也就是其他序列0，并存活下来，最后，在那恐惧与服从的气氛里，服食魔药，完成晋升。"
+        ],
+        "items": [],
+        "condition": "序列1至5的仪式用于稳定状态，存在替代方法；序列0必须完成成神仪式。",
+        "failure": "仪式不足会增加魔药失控风险。",
+        "source": "https://h5.if.qidian.com/h5/workSet/main?bookId=1010868264&albumId=131&catelogId=69153"
+      },
+      "loss_of_control": "你成了风暴。世界在你脚下颤抖，而你听不见任何人的声音。",
+      "recipe": {
+        "main": [
+          "暴君的唯一性",
+          "永不停歇的风暴"
+        ],
+        "aux": [
+          "源堡的尘埃",
+          "海盐",
+          "硫磺",
+          "无影之灯"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全",
+      "combat_profile": {
+        "hp": 1500,
+        "atk": 338,
+        "spirit": 480,
+        "def": 299
+      },
+      "potion": {
+        "name": "暴君魔药",
+        "main": [
+          "暴君的唯一性",
+          "永不停歇的风暴"
+        ],
+        "aux": [
+          "源堡的尘埃",
+          "海盐",
+          "硫磺",
+          "无影之灯"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 28
+      },
+      "id": "tyrant_s0",
+      "pathway": "pathway_tyrant"
+    }
+  ],
+  "uniqueness": {
+    "id": "item_unique_tyrant",
+    "name": "暴君途径的唯一性",
+    "desc": "一顶浸透海水的铁冠。戴上它的人听得见每一场风暴的呼吸。",
+    "note": "原著未逐条给出唯一性的外形与能力细节，此处为游戏化呈现。"
+  }
+}

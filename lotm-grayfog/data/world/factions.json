@@ -1,0 +1,386 @@
+[
+ {
+  "id": "faction_police",
+  "name": "鲁恩警察厅",
+  "type": "官方",
+  "influence": 70,
+  "desc": "维持秩序的人。他们知道一部分真相，并把另一部分锁进档案柜。",
+  "resources": [
+   "情报",
+   "人力",
+   "枪械"
+  ],
+  "enemy": [
+   "faction_sea"
+  ],
+  "color": "#4a6b8a",
+  "ranks": [
+   "见习警员",
+   "警探",
+   "高级警探",
+   "督察"
+  ]
+ },
+ {
+  "id": "faction_church_storm",
+  "name": "风暴教会",
+  "type": "教会",
+  "influence": 85,
+  "desc": "信仰风暴之主。教士们暴躁、直接，擅长用雷电解决问题。",
+  "resources": [
+   "圣水",
+   "仪式知识",
+   "武装"
+  ],
+  "enemy": [],
+  "color": "#3a6a8a",
+  "ranks": [
+   "信徒",
+   "辅祭",
+   "教士",
+   "主教"
+  ]
+ },
+ {
+  "id": "faction_church_night",
+  "name": "黑夜教会",
+  "type": "教会",
+  "influence": 80,
+  "desc": "信仰黑夜女神。守夜人沉默、克制，处理那些不能被公开的东西。",
+  "resources": [
+   "封印物",
+   "灵界知识"
+  ],
+  "enemy": [],
+  "color": "#2f3350",
+  "ranks": [
+   "信徒",
+   "守夜人",
+   "执事",
+   "主教"
+  ]
+ },
+ {
+  "id": "faction_machinery",
+  "name": "蒸汽与机械之神教会",
+  "type": "教会",
+  "influence": 75,
+  "desc": "工匠、发明家与学者。他们相信理解世界就是赞美神。",
+  "resources": [
+   "机械",
+   "图纸",
+   "资金"
+  ],
+  "enemy": [],
+  "color": "#8a6a3a",
+  "ranks": [
+   "学徒",
+   "技师",
+   "工程师",
+   "大匠"
+  ]
+ },
+ {
+  "id": "faction_aurora",
+  "name": "极光会",
+  "type": "秘密结社",
+  "influence": 45,
+  "desc": "崇拜堕落造物主的密教团体。他们在暗处低语，等待世界翻转。",
+  "resources": [
+   "禁忌仪式",
+   "污染"
+  ],
+  "enemy": [
+   "faction_church_storm"
+  ],
+  "color": "#6a2f4a",
+  "ranks": [
+   "信众",
+   "执事",
+   "祭司",
+   "主教"
+  ]
+ },
+ {
+  "id": "faction_sea",
+  "name": "海上势力",
+  "type": "地方势力",
+  "influence": 50,
+  "desc": "海盗、走私者与航海家。海上的规矩由炮口决定。",
+  "resources": [
+   "船",
+   "走私渠道",
+   "海图"
+  ],
+  "enemy": [
+   "faction_police"
+  ],
+  "color": "#2f5a5a",
+  "ranks": [
+   "水手",
+   "舵手",
+   "船长",
+   "舰队之主"
+  ]
+ },
+ {
+  "id": "faction_intis_army",
+  "name": "因蒂斯军方",
+  "type": "官方",
+  "influence": 65,
+  "desc": "共和国的刀。将军们比政客更关心边境。",
+  "resources": [
+   "军队",
+   "火炮"
+  ],
+  "enemy": [],
+  "color": "#5a3a3a",
+  "ranks": [
+   "士兵",
+   "尉官",
+   "校官",
+   "将军"
+  ]
+ },
+ {
+  "id": "faction_feysac",
+  "name": "弗萨克王庭",
+  "type": "官方",
+  "influence": 70,
+  "desc": "雪原上的王庭。他们崇拜力量，也崇拜风暴。",
+  "resources": [
+   "战士",
+   "寒地物资"
+  ],
+  "enemy": [],
+  "color": "#3a4a5a",
+  "ranks": [
+   "战士",
+   "百夫长",
+   "领主",
+   "王"
+  ]
+ },
+ {
+  "id": "faction_feynapotter",
+  "name": "费内波特王室",
+  "type": "官方",
+  "influence": 55,
+  "desc": "雨林中的古老王族，与某些不该被供奉的东西共处。",
+  "resources": [
+   "种植园",
+   "古老仪式"
+  ],
+  "enemy": [],
+  "color": "#3a5a3a",
+  "ranks": [
+   "平民",
+   "祭司",
+   "贵族",
+   "王"
+  ]
+ },
+ {
+  "id": "faction_tarot",
+  "name": "塔罗会",
+  "type": "隐秘组织",
+  "influence": 30,
+  "desc": "灰雾之上的聚会。成员以塔罗牌为代号，交换情报与材料。",
+  "resources": [
+   "情报",
+   "非凡材料",
+   "交易"
+  ],
+  "enemy": [],
+  "color": "#5a4a7a",
+  "ranks": [
+   "成员",
+   "正式成员",
+   "核心成员",
+   "召集人"
+  ]
+ },
+ {
+  "id": "faction_nighthawk",
+  "name": "值夜者",
+  "type": "官方非凡者",
+  "influence": 64,
+  "desc": "黑夜女神教会直属的官方非凡者队伍，明面以安保公司为招牌，与警察厅特殊行动部第七小组互为表里。负责辖区内的超凡案件、失控者与封印物。",
+  "resources": [
+   "情报",
+   "封印物",
+   "魔药配方",
+   "教会支援"
+  ],
+  "enemy": [
+   "faction_aurora"
+  ],
+  "color": "#3d3f5c",
+  "ranks": [
+   "文职雇员",
+   "正式队员",
+   "小队长",
+   "执事",
+   "高级执事",
+   "红手套"
+  ]
+ },
+ {
+  "id": "faction_redglove",
+  "name": "红手套",
+  "type": "精锐小队",
+  "influence": 48,
+  "desc": "从各值夜者小队中挑选出的精英，最低序列 7。专职增援、追捕与处理跨辖区的高危案件，掌握部分圣物。",
+  "resources": [
+   "圣物",
+   "跨区权限",
+   "高级执事"
+  ],
+  "enemy": [
+   "faction_aurora",
+   "faction_sea"
+  ],
+  "color": "#7a2f34",
+  "ranks": [
+   "红手套队员",
+   "红手套队长",
+   "三巨头"
+  ]
+ },
+ {
+  "id": "faction_punisher",
+  "name": "代罚者",
+  "type": "官方非凡者",
+  "influence": 58,
+  "desc": "风暴之主教会的非凡者队伍，总部在苏尼亚海帕苏岛的风暴之渊教堂。作风酷烈，负责码头、东区与南区等风暴信徒聚集地。",
+  "resources": [
+   "海上航线",
+   "风暴仪式",
+   "武装船队"
+  ],
+  "enemy": [
+   "faction_sea"
+  ],
+  "color": "#2f5f7a",
+  "ranks": [
+   "代罚者",
+   "执事",
+   "高级执事",
+   "枢机主教"
+  ]
+ },
+ {
+  "id": "faction_machinery_heart",
+  "name": "机械之心",
+  "type": "官方非凡者",
+  "influence": 52,
+  "desc": "蒸汽与机械之神教会的非凡者队伍，成员多为通识者途径。负责大学区、郊外与工业区的异常机械、封印物和失控发明。",
+  "resources": [
+   "机械造物",
+   "封印物",
+   "大学人脉"
+  ],
+  "enemy": [
+   "faction_aurora"
+  ],
+  "color": "#8a6a3a",
+  "ranks": [
+   "见习技师",
+   "机械之心成员",
+   "高级技师",
+   "执事"
+  ]
+ },
+ {
+  "id": "faction_church_earth",
+  "name": "大地母神教会",
+  "type": "church",
+  "influence": 70,
+  "desc": "总部与神眷/神恩双体系，信奉大地母神。",
+  "resources": [
+   "情报",
+   "人力",
+   "枪械"
+  ],
+  "enemy": [
+   "faction_sea"
+  ],
+  "color": "#4a6b8a",
+  "ranks": [
+   "见习警员",
+   "警探",
+   "高级警探",
+   "督察"
+  ],
+  "attitude": 0
+ },
+ {
+  "id": "faction_church_knowledge",
+  "name": "知识与智慧之神教会",
+  "type": "church",
+  "influence": 70,
+  "desc": "总部艾萨拉知识圣殿，信奉知识与智慧之神。",
+  "resources": [
+   "情报",
+   "人力",
+   "枪械"
+  ],
+  "enemy": [
+   "faction_sea"
+  ],
+  "color": "#4a6b8a",
+  "ranks": [
+   "见习警员",
+   "警探",
+   "高级警探",
+   "督察"
+  ],
+  "attitude": 0
+ },
+ {
+  "id": "faction_church_sun",
+  "name": "永恒烈阳教会",
+  "type": "church",
+  "influence": 70,
+  "desc": "因蒂斯主流教会之一，信奉永恒烈阳。",
+  "resources": [
+   "情报",
+   "人力",
+   "枪械"
+  ],
+  "enemy": [
+   "faction_sea"
+  ],
+  "color": "#4a6b8a",
+  "ranks": [
+   "见习警员",
+   "警探",
+   "高级警探",
+   "督察"
+  ],
+  "attitude": 0
+ },
+ {
+  "id": "faction_church_war",
+  "name": "战神教会",
+  "type": "church",
+  "influence": 70,
+  "desc": "宗座黄昏巨殿位于圣密隆城外，弗萨克唯一合法宗教。",
+  "resources": [
+   "情报",
+   "人力",
+   "枪械"
+  ],
+  "enemy": [
+   "faction_sea"
+  ],
+  "color": "#4a6b8a",
+  "ranks": [
+   "见习警员",
+   "警探",
+   "高级警探",
+   "督察"
+  ],
+  "attitude": 0
+ }
+]

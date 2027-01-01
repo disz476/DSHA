@@ -1,0 +1,1181 @@
+{
+  "id": "pathway_paragon",
+  "short": "paragon",
+  "name": "完美者途径",
+  "common_name": "通识者途径",
+  "tarot": "完美者",
+  "group": "knowledge",
+  "group_name": "知识荒野",
+  "sefirah": "知识荒野",
+  "sefirah_confidence": "高",
+  "god": "完美者",
+  "adjacent": [
+    "pathway_hermit"
+  ],
+  "theme": "知识、机械与完美。理解一切，制造一切，最终成为完美本身。",
+  "combat_style": "工程与炼金。靠装置、陷阱与炼金物作战，正面能力均衡，后期极强。",
+  "profile": {
+    "hp": 1.0,
+    "atk": 1.1,
+    "spirit": 1.2,
+    "def": 1.05
+  },
+  "source": "原著序列名 + 游戏化演绎",
+  "confidence": "高",
+  "sequences": [
+    {
+      "seq": 9,
+      "name": "通识者",
+      "tier": "低序列",
+      "effects": "记忆力、学习能力与实践能力远超常人，学什么都快。",
+      "abilities": [
+        {
+          "name": "唤醒记忆",
+          "kind": "utility",
+          "type": "active",
+          "desc": "核心能力：能记起自己看过的所有知识。",
+          "cooldown": 14.5,
+          "cost": 8.0,
+          "params": {},
+          "id": "paragon_s9_00",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "physical",
+          "radius": 0.0,
+          "fx": "utility",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 9
+        },
+        {
+          "name": "博学",
+          "kind": "passive",
+          "type": "passive",
+          "desc": "记忆、学习和实践能力非凡化，似乎什么都懂。",
+          "cooldown": 0.0,
+          "cost": 0.0,
+          "params": {},
+          "id": "paragon_s9_01",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "physical",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 9
+        },
+        {
+          "name": "炼金精通",
+          "kind": "craft",
+          "type": "active",
+          "desc": "对王水、硝酸甘油和复杂齿轮装置等更加精通。",
+          "cooldown": 14.5,
+          "cost": 8.0,
+          "params": {},
+          "id": "paragon_s9_02",
+          "tags": [],
+          "icon": "ab_book",
+          "element": "physical",
+          "radius": 0.0,
+          "fx": "craft",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 9
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "craft",
+            "desc": "制作、修理东西",
+            "weight": 1.3
+          },
+          {
+            "tag": "study",
+            "desc": "学习新知识",
+            "weight": 1.2
+          },
+          {
+            "tag": "trade",
+            "desc": "买卖工具与材料",
+            "weight": 0.6
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你拆开一切想知道原理。包括别人送你的礼物。",
+      "recipe": {
+        "main": [
+          "通识者的工具箱",
+          "万能螺丝"
+        ],
+        "aux": [
+          "铁粉",
+          "白蜡",
+          "皮革"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 0,
+        "atk": 2,
+        "spirit": 6,
+        "def": 1
+      },
+      "potion": {
+        "name": "通识者魔药",
+        "main": [
+          "通识者的工具箱",
+          "万能螺丝"
+        ],
+        "aux": [
+          "铁粉",
+          "白蜡",
+          "皮革"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 10
+      },
+      "id": "paragon_s9",
+      "pathway": "pathway_paragon"
+    },
+    {
+      "seq": 8,
+      "name": "考古学家",
+      "tier": "低序列",
+      "effects": "懂历史、懂野外生存、懂怎么从废墟里挖出值钱的东西。",
+      "abilities": [
+        {
+          "name": "历史知识",
+          "kind": "passive",
+          "type": "passive",
+          "desc": "拥有足够的历史知识、野外生存知识与遗迹禁忌知识。",
+          "cooldown": 0.0,
+          "cost": 0.0,
+          "params": {},
+          "id": "paragon_s8_00",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "physical",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 8
+        },
+        {
+          "name": "强健体魄",
+          "kind": "passive",
+          "type": "passive",
+          "desc": "有足够强壮的体魄和能力面对遗迹中的一切。",
+          "cooldown": 0.0,
+          "cost": 0.0,
+          "params": {},
+          "id": "paragon_s8_01",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "physical",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 8
+        },
+        {
+          "name": "仪式魔法",
+          "kind": "ritual",
+          "type": "active",
+          "desc": "仅勉强能应用一些仪式魔法。",
+          "cooldown": 18.0,
+          "cost": 12.0,
+          "params": {},
+          "id": "paragon_s8_02",
+          "tags": [],
+          "icon": "ab_ritual",
+          "element": "physical",
+          "radius": 0.0,
+          "fx": "ritual",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 8
+        },
+        {
+          "name": "唤醒记忆",
+          "kind": "utility",
+          "type": "active",
+          "desc": "序列8层面强化：核心能力：能记起自己看过的所有知识。",
+          "cooldown": 14.5,
+          "cost": 8.0,
+          "params": {},
+          "id": "paragon_s8_03",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "physical",
+          "radius": 0.0,
+          "fx": "utility",
+          "range": 0.0,
+          "source_note": "原著规则：晋升后原能力随序列层面增强（本序列层面强化）",
+          "tier_boost": true,
+          "origin_seq": 9
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "explore",
+            "desc": "探索遗迹",
+            "weight": 1.4
+          },
+          {
+            "tag": "gather",
+            "desc": "挖掘与采集",
+            "weight": 1.0
+          },
+          {
+            "tag": "study",
+            "desc": "研究历史",
+            "weight": 0.9
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你挖过太多墓。你开始对死人比对活人更熟悉。",
+      "recipe": {
+        "main": [
+          "考古学家的铲",
+          "古物的碎片"
+        ],
+        "aux": [
+          "铁粉",
+          "白蜡",
+          "泥土"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 10,
+        "atk": 4,
+        "spirit": 10,
+        "def": 2
+      },
+      "potion": {
+        "name": "考古学家魔药",
+        "main": [
+          "考古学家的铲",
+          "古物的碎片"
+        ],
+        "aux": [
+          "铁粉",
+          "白蜡",
+          "泥土"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 12
+      },
+      "id": "paragon_s8",
+      "pathway": "pathway_paragon"
+    },
+    {
+      "seq": 7,
+      "name": "鉴定师",
+      "tier": "中序列",
+      "effects": "能鉴定一切物品的真伪、价值与来历。",
+      "abilities": [
+        {
+          "name": "鉴定",
+          "kind": "divination",
+          "type": "active",
+          "desc": "可以快速鉴定神奇物品，直觉把握其能力与问题。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "paragon_s7_00",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "physical",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "规避危险",
+          "kind": "passive",
+          "type": "passive",
+          "desc": "能尽量规避危险地使用超凡物品。",
+          "cooldown": 0.0,
+          "cost": 0.0,
+          "params": {},
+          "id": "paragon_s7_01",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "physical",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "仪式魔法",
+          "kind": "ritual",
+          "type": "active",
+          "desc": "序列7层面强化：仅勉强能应用一些仪式魔法。",
+          "cooldown": 18.0,
+          "cost": 12.0,
+          "params": {},
+          "id": "paragon_s7_02",
+          "tags": [],
+          "icon": "ab_ritual",
+          "element": "physical",
+          "radius": 0.0,
+          "fx": "ritual",
+          "range": 0.0,
+          "source_note": "原著规则：晋升后原能力随序列层面增强（本序列层面强化）",
+          "tier_boost": true,
+          "origin_seq": 8
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "trade",
+            "desc": "买卖与鉴定",
+            "weight": 1.3
+          },
+          {
+            "tag": "observe",
+            "desc": "观察细节",
+            "weight": 1.1
+          },
+          {
+            "tag": "study",
+            "desc": "研究工艺",
+            "weight": 0.8
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你一眼就能看出假货。这让礼物变得很尴尬。",
+      "recipe": {
+        "main": [
+          "鉴定师的放大镜",
+          "试金石"
+        ],
+        "aux": [
+          "银粉",
+          "白蜡",
+          "铁粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 25,
+        "atk": 9,
+        "spirit": 18,
+        "def": 5
+      },
+      "potion": {
+        "name": "鉴定师魔药",
+        "main": [
+          "鉴定师的放大镜",
+          "试金石"
+        ],
+        "aux": [
+          "银粉",
+          "白蜡",
+          "铁粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 14
+      },
+      "id": "paragon_s7",
+      "pathway": "pathway_paragon"
+    },
+    {
+      "seq": 6,
+      "name": "机械专家",
+      "tier": "中序列",
+      "effects": "能制造并操纵机械装置，包括战斗用的机械臂。",
+      "abilities": [
+        {
+          "name": "机械奇物",
+          "kind": "craft",
+          "type": "active",
+          "desc": "古称工匠：可以制造机械奇物和不算强的非凡物品。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "paragon_s6_00",
+          "tags": [],
+          "icon": "ab_book",
+          "element": "physical",
+          "radius": 0.0,
+          "fx": "craft",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "制造大师",
+          "kind": "passive",
+          "type": "passive",
+          "desc": "经其手成形的超凡物品负面影响低、效果更好。",
+          "cooldown": 0.0,
+          "cost": 0.0,
+          "params": {},
+          "id": "paragon_s6_01",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "physical",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "鉴定",
+          "kind": "divination",
+          "type": "active",
+          "desc": "序列6层面强化：可以快速鉴定神奇物品，直觉把握其能力与问题。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "paragon_s6_02",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "physical",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "原著规则：晋升后原能力随序列层面增强（本序列层面强化）",
+          "tier_boost": true,
+          "origin_seq": 7
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "craft",
+            "desc": "设计并制造机械",
+            "weight": 1.4
+          },
+          {
+            "tag": "study",
+            "desc": "研究机械原理",
+            "weight": 1.1
+          },
+          {
+            "tag": "explore",
+            "desc": "拆解古代机械",
+            "weight": 0.9
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你的手总是沾着机油。你开始觉得人的关节设计得不够好。",
+      "recipe": {
+        "main": [
+          "机械专家的扳手",
+          "齿轮组"
+        ],
+        "aux": [
+          "铁粉",
+          "白蜡",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 50,
+        "atk": 15,
+        "spirit": 34,
+        "def": 10
+      },
+      "potion": {
+        "name": "机械专家魔药",
+        "main": [
+          "机械专家的扳手",
+          "齿轮组"
+        ],
+        "aux": [
+          "铁粉",
+          "白蜡",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 16
+      },
+      "id": "paragon_s6",
+      "pathway": "pathway_paragon"
+    },
+    {
+      "seq": 5,
+      "name": "天文学家",
+      "tier": "中序列",
+      "effects": "能观测星象、绘制星图、以星辉定位与攻击。",
+      "abilities": [
+        {
+          "name": "星术",
+          "kind": "damage",
+          "type": "active",
+          "desc": "古称星术师：拥有实战型的非凡能力。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "paragon_s5_00",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "arcane",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 9.2,
+          "power": 1.8,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "星辉投射",
+          "kind": "damage",
+          "type": "active",
+          "desc": "序列5层次：引动星辉远程攻击敌人。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "paragon_s5_01",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "arcane",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 9.2,
+          "power": 1.8,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "study",
+            "desc": "观测与计算",
+            "weight": 1.4
+          },
+          {
+            "tag": "travel",
+            "desc": "依据星象远航",
+            "weight": 1.0
+          },
+          {
+            "tag": "craft",
+            "desc": "制作天文仪器",
+            "weight": 0.8
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你认识每一颗星。它们也开始认识你。",
+      "recipe": {
+        "main": [
+          "天文学家的星图",
+          "星辉的镜"
+        ],
+        "aux": [
+          "星盐",
+          "银粉",
+          "白蜡",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 90,
+        "atk": 24,
+        "spirit": 54,
+        "def": 19
+      },
+      "potion": {
+        "name": "天文学家魔药",
+        "main": [
+          "天文学家的星图",
+          "星辉的镜"
+        ],
+        "aux": [
+          "星盐",
+          "银粉",
+          "白蜡",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 18
+      },
+      "id": "paragon_s5",
+      "pathway": "pathway_paragon"
+    },
+    {
+      "seq": 4,
+      "name": "炼金术士",
+      "tier": "圣者",
+      "effects": "能把贱金属变成黄金，也能炼制生命。",
+      "abilities": [
+        {
+          "name": "注入灵魂",
+          "kind": "craft",
+          "type": "active",
+          "desc": "能为自己制造的物品注入灵魂，给予一定的生命。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "paragon_s4_00",
+          "tags": [],
+          "icon": "ab_book",
+          "element": "physical",
+          "radius": 0.0,
+          "fx": "craft",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "生命炼成",
+          "kind": "craft",
+          "type": "active",
+          "desc": "生命炼成：让造物拥有一定灵性，次于母亲的古代炼金师。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "paragon_s4_01",
+          "tags": [],
+          "icon": "ab_book",
+          "element": "physical",
+          "radius": 0.0,
+          "fx": "craft",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "craft",
+            "desc": "炼制物质",
+            "weight": 1.4
+          },
+          {
+            "tag": "study",
+            "desc": "研究炼金术",
+            "weight": 1.1
+          },
+          {
+            "tag": "trade",
+            "desc": "出售炼金产物",
+            "weight": 0.8
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": {
+        "required": false,
+        "recommended": true,
+        "name": "炼金术师晋升仪式",
+        "steps": [
+          "抽取一定区域内的全部生命力，土壤将沙漠化，湖泊将干涸。"
+        ],
+        "items": [],
+        "condition": "序列1至5的仪式用于稳定状态，存在替代方法；序列0必须完成成神仪式。",
+        "failure": "仪式不足会增加魔药失控风险。",
+        "source": "https://h5.if.qidian.com/h5/workSet/main?bookId=1010868264&albumId=131&catelogId=69153"
+      },
+      "loss_of_control": "你看东西时会先看它的成分与结构。人也不例外。",
+      "recipe": {
+        "main": [
+          "炼金术士的炉",
+          "贤者之石"
+        ],
+        "aux": [
+          "硫磺",
+          "银粉",
+          "白蜡",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 160,
+        "atk": 42,
+        "spirit": 96,
+        "def": 34
+      },
+      "potion": {
+        "name": "炼金术士魔药",
+        "main": [
+          "炼金术士的炉",
+          "贤者之石"
+        ],
+        "aux": [
+          "硫磺",
+          "银粉",
+          "白蜡",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 20
+      },
+      "id": "paragon_s4",
+      "pathway": "pathway_paragon"
+    },
+    {
+      "seq": 3,
+      "name": "奥秘学者",
+      "tier": "圣者",
+      "effects": "研究奥秘的本质：解析、复制、拆解一切神秘学结构。",
+      "abilities": [
+        {
+          "name": "奥秘学者",
+          "kind": "divination",
+          "type": "active",
+          "desc": "序列3层次：掌握大量深奥知识，能看穿造物与机械的奥秘。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "paragon_s3_00",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "physical",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 3
+        },
+        {
+          "name": "机械军团",
+          "kind": "summon",
+          "type": "active",
+          "desc": "序列3层次：制造并统御成规模的机械造物。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "paragon_s3_01",
+          "tags": [],
+          "icon": "ab_summon",
+          "element": "physical",
+          "radius": 1.48,
+          "fx": "summon",
+          "range": 10.8,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 3
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "study",
+            "desc": "研究奥秘",
+            "weight": 1.4
+          },
+          {
+            "tag": "craft",
+            "desc": "制作奥秘装置",
+            "weight": 1.2
+          },
+          {
+            "tag": "ritual",
+            "desc": "举行奥秘仪式",
+            "weight": 1.0
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你能拆解一切。你开始怀疑，自己也是可以被拆解的。",
+      "recipe": {
+        "main": [
+          "奥秘学者的尺",
+          "解构的刃"
+        ],
+        "aux": [
+          "灰雾结晶",
+          "银粉",
+          "无影之灯",
+          "白蜡"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全",
+      "combat_profile": {
+        "hp": 260,
+        "atk": 66,
+        "spirit": 156,
+        "def": 58
+      },
+      "potion": {
+        "name": "奥秘学者魔药",
+        "main": [
+          "奥秘学者的尺",
+          "解构的刃"
+        ],
+        "aux": [
+          "灰雾结晶",
+          "银粉",
+          "无影之灯",
+          "白蜡"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 22
+      },
+      "id": "paragon_s3",
+      "pathway": "pathway_paragon"
+    },
+    {
+      "seq": 2,
+      "name": "知识导师",
+      "tier": "天使",
+      "effects": "知识的导师。能把知识直接变成力量。",
+      "abilities": [
+        {
+          "name": "改变物理规律",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "古称大师：能对物理规律进行一定程度的改变。",
+          "cooldown": 50.0,
+          "cost": 55.0,
+          "params": {},
+          "id": "paragon_s2_00",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "physical",
+          "radius": 5.46,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 2
+        },
+        {
+          "name": "知识导师",
+          "kind": "buff",
+          "type": "active",
+          "desc": "把知识直接赋予造物或生灵，使其瞬间掌握技艺。",
+          "cooldown": 50.0,
+          "cost": 55.0,
+          "params": {},
+          "id": "paragon_s2_01",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "physical",
+          "radius": 0.0,
+          "fx": "buff",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 2
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "social",
+            "desc": "教导他人",
+            "weight": 1.4
+          },
+          {
+            "tag": "study",
+            "desc": "研究教学之法",
+            "weight": 1.3
+          },
+          {
+            "tag": "ritual",
+            "desc": "举行传授仪式",
+            "weight": 1.0
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你教出的人一个个超过你。你为此高兴，也为此难过。",
+      "recipe": {
+        "main": [
+          "知识导师的教鞭",
+          "智慧的光"
+        ],
+        "aux": [
+          "灰雾结晶",
+          "无影之灯",
+          "银粉",
+          "星盐"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 420,
+        "atk": 105,
+        "spirit": 252,
+        "def": 94
+      },
+      "potion": {
+        "name": "知识导师魔药",
+        "main": [
+          "知识导师的教鞭",
+          "智慧的光"
+        ],
+        "aux": [
+          "灰雾结晶",
+          "无影之灯",
+          "银粉",
+          "星盐"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 24
+      },
+      "id": "paragon_s2",
+      "pathway": "pathway_paragon"
+    },
+    {
+      "seq": 1,
+      "name": "启蒙者",
+      "tier": "天使",
+      "effects": "启蒙者。能点亮他人的心智，也能烧毁蒙昧。",
+      "abilities": [
+        {
+          "name": "文明启蒙",
+          "kind": "buff",
+          "type": "active",
+          "desc": "序列1层次：启蒙文明，让凡人也能掌握非凡知识。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "paragon_s1_00",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "physical",
+          "radius": 0.0,
+          "fx": "buff",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 1
+        },
+        {
+          "name": "机械神国",
+          "kind": "summon",
+          "type": "active",
+          "desc": "序列1层次：造物成军，机械化作神国。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "paragon_s1_01",
+          "tags": [],
+          "icon": "ab_summon",
+          "element": "physical",
+          "radius": 1.64,
+          "fx": "summon",
+          "range": 12.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 1
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "social",
+            "desc": "启蒙他人",
+            "weight": 1.5
+          },
+          {
+            "tag": "study",
+            "desc": "追求理性",
+            "weight": 1.3
+          },
+          {
+            "tag": "ritual",
+            "desc": "举行启蒙仪式",
+            "weight": 1.2
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你能点亮别人。你却点不亮自己。",
+      "recipe": {
+        "main": [
+          "启蒙者的灯",
+          "理性的火"
+        ],
+        "aux": [
+          "灰雾结晶",
+          "无影之灯",
+          "星盐",
+          "白蜡"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全",
+      "combat_profile": {
+        "hp": 700,
+        "atk": 165,
+        "spirit": 408,
+        "def": 158
+      },
+      "potion": {
+        "name": "启蒙者魔药",
+        "main": [
+          "启蒙者的灯",
+          "理性的火"
+        ],
+        "aux": [
+          "灰雾结晶",
+          "无影之灯",
+          "星盐",
+          "白蜡"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 26
+      },
+      "id": "paragon_s1",
+      "pathway": "pathway_paragon"
+    },
+    {
+      "seq": 0,
+      "name": "完美者",
+      "tier": "真神",
+      "effects": "完美者。知识、造物与完美的化身。",
+      "abilities": [
+        {
+          "name": "完美造物",
+          "kind": "craft",
+          "type": "active",
+          "desc": "序列0层次：缔造完美的造物，近乎赋予真正的生命。",
+          "cooldown": 180.0,
+          "cost": 160.0,
+          "params": {},
+          "id": "paragon_s0_00",
+          "tags": [],
+          "icon": "ab_book",
+          "element": "physical",
+          "radius": 0.0,
+          "fx": "craft",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 0
+        },
+        {
+          "name": "文明之光",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "蒸汽与机械的文明之光笼罩大地，一切造物听其号令。",
+          "cooldown": 180.0,
+          "cost": 160.0,
+          "params": {},
+          "id": "paragon_s0_01",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "physical",
+          "radius": 6.02,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 0
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "craft",
+            "desc": "创造完美之物",
+            "weight": 1.5
+          },
+          {
+            "tag": "study",
+            "desc": "理解完美",
+            "weight": 1.5
+          },
+          {
+            "tag": "ritual",
+            "desc": "举行完美的仪式",
+            "weight": 1.3
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你成了完美。完美不需要改进，所以完美没有未来。",
+      "recipe": {
+        "main": [
+          "完美者的唯一性",
+          "造物的原点"
+        ],
+        "aux": [
+          "源堡的尘埃",
+          "灰雾结晶",
+          "无影之灯",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全",
+      "combat_profile": {
+        "hp": 1200,
+        "atk": 286,
+        "spirit": 720,
+        "def": 273
+      },
+      "potion": {
+        "name": "完美者魔药",
+        "main": [
+          "完美者的唯一性",
+          "造物的原点"
+        ],
+        "aux": [
+          "源堡的尘埃",
+          "灰雾结晶",
+          "无影之灯",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 28
+      },
+      "id": "paragon_s0",
+      "pathway": "pathway_paragon"
+    }
+  ],
+  "uniqueness": {
+    "id": "item_unique_paragon",
+    "name": "完美者途径的唯一性",
+    "desc": "一件没有任何接缝的作品。它唯一的缺陷是「太完整」。",
+    "note": "原著未逐条给出唯一性的外形与能力细节，此处为游戏化呈现。"
+  }
+}

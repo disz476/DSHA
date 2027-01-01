@@ -1,0 +1,1216 @@
+{
+  "id": "pathway_priest",
+  "short": "priest",
+  "name": "红祭司途径",
+  "common_name": "猎人途径",
+  "tarot": "红祭司",
+  "group": "calamity",
+  "group_name": "毁灭天灾",
+  "sefirah": "灾祸之城",
+  "sefirah_confidence": "高",
+  "god": "红祭司（毁灭天灾）",
+  "adjacent": [
+    "pathway_demoness"
+  ],
+  "theme": "狩猎、战争与阴谋。以血与火推进，最终成为战争的化身。",
+  "combat_style": "远程火力 + 范围燃烧 + 战术布局。越打越强，擅长以少打多。",
+  "profile": {
+    "hp": 1.1,
+    "atk": 1.3,
+    "spirit": 0.95,
+    "def": 1.0
+  },
+  "source": "原著序列名 + 游戏化演绎",
+  "confidence": "高",
+  "sequences": [
+    {
+      "seq": 9,
+      "name": "猎人",
+      "tier": "低序列",
+      "effects": "擅长追踪、设陷阱与远程射击。",
+      "abilities": [
+        {
+          "name": "追踪",
+          "kind": "divination",
+          "type": "active",
+          "desc": "优秀的追踪者，能发现猎物的痕迹。",
+          "cooldown": 14.5,
+          "cost": 8.0,
+          "params": {},
+          "id": "priest_s9_00",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "fire",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 9
+        },
+        {
+          "name": "陷阱专家",
+          "kind": "craft",
+          "type": "active",
+          "desc": "杰出的陷阱专家，擅长布置猎杀陷阱。",
+          "cooldown": 14.5,
+          "cost": 8.0,
+          "params": {},
+          "id": "priest_s9_01",
+          "tags": [],
+          "icon": "ab_book",
+          "element": "fire",
+          "radius": 0.0,
+          "fx": "craft",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 9
+        },
+        {
+          "name": "猎杀者",
+          "kind": "damage",
+          "type": "active",
+          "desc": "出色的猎杀者，身体素质明显增强，格斗相关提高更多。",
+          "cooldown": 14.5,
+          "cost": 8.0,
+          "params": {},
+          "id": "priest_s9_02",
+          "tags": [],
+          "icon": "ab_fire",
+          "element": "fire",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 6.0,
+          "power": 1.1,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 9
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "hunt",
+            "desc": "追踪并猎杀猎物",
+            "weight": 1.3
+          },
+          {
+            "tag": "gather",
+            "desc": "在野外采集与布置陷阱",
+            "weight": 0.8
+          },
+          {
+            "tag": "travel",
+            "desc": "在荒野中跋涉",
+            "weight": 0.6
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你开始用猎人的眼光看人：哪里是要害，哪里能逃。",
+      "recipe": {
+        "main": [
+          "猎人的哨子",
+          "猎物的牙"
+        ],
+        "aux": [
+          "皮革",
+          "铁粉",
+          "白蜡"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 0,
+        "atk": 3,
+        "spirit": 5,
+        "def": 1
+      },
+      "potion": {
+        "name": "猎人魔药",
+        "main": [
+          "猎人的哨子",
+          "猎物的牙"
+        ],
+        "aux": [
+          "皮革",
+          "铁粉",
+          "白蜡"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 10
+      },
+      "id": "priest_s9",
+      "pathway": "pathway_priest"
+    },
+    {
+      "seq": 8,
+      "name": "挑衅者",
+      "tier": "低序列",
+      "effects": "擅长激怒对手，让敌人失去理智地冲向你——然后踏进陷阱。",
+      "abilities": [
+        {
+          "name": "挑衅",
+          "kind": "mind",
+          "type": "active",
+          "desc": "用不经意的话语和动作激怒对方，使其失去理智。",
+          "cooldown": 18.0,
+          "cost": 12.0,
+          "params": {},
+          "id": "priest_s8_00",
+          "tags": [],
+          "icon": "ab_mind",
+          "element": "fire",
+          "radius": 2.0,
+          "fx": "mind",
+          "range": 6.8,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 8
+        },
+        {
+          "name": "憎恶散发",
+          "kind": "curse",
+          "type": "active",
+          "desc": "主动散发让野兽、怪物与失控者憎恶的感觉。",
+          "cooldown": 18.0,
+          "cost": 12.0,
+          "params": {},
+          "id": "priest_s8_01",
+          "tags": [],
+          "icon": "ab_curse",
+          "element": "fire",
+          "radius": 2.0,
+          "fx": "curse",
+          "range": 6.8,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 8
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "intimidate",
+            "desc": "挑衅、激怒他人",
+            "weight": 1.3
+          },
+          {
+            "tag": "fight",
+            "desc": "在冲突中占据上风",
+            "weight": 1.0
+          },
+          {
+            "tag": "social",
+            "desc": "在酒馆里挑起争端",
+            "weight": 0.6
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你说话越来越难听。你知道这样不好，但你享受对方失控的样子。",
+      "recipe": {
+        "main": [
+          "挑衅者的舌头",
+          "怒火的引线"
+        ],
+        "aux": [
+          "铁粉",
+          "硫磺",
+          "皮革"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 11,
+        "atk": 5,
+        "spirit": 8,
+        "def": 2
+      },
+      "potion": {
+        "name": "挑衅者魔药",
+        "main": [
+          "挑衅者的舌头",
+          "怒火的引线"
+        ],
+        "aux": [
+          "铁粉",
+          "硫磺",
+          "皮革"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 12
+      },
+      "id": "priest_s8",
+      "pathway": "pathway_priest"
+    },
+    {
+      "seq": 7,
+      "name": "纵火家",
+      "tier": "中序列",
+      "effects": "能凭空点燃任何东西，也能在火中行走。",
+      "abilities": [
+        {
+          "name": "赤红火球",
+          "kind": "damage",
+          "type": "active",
+          "desc": "掌心凝聚赤红凝缩的火球并投掷爆炸。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "priest_s7_00",
+          "tags": [],
+          "icon": "ab_fire",
+          "element": "fire",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 7.6,
+          "power": 1.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "火焰化身",
+          "kind": "movement",
+          "type": "active",
+          "desc": "体表覆盖炽白火焰，化身为火焰射击敌人。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "priest_s7_01",
+          "tags": [],
+          "icon": "ab_wind",
+          "element": "fire",
+          "radius": 0.0,
+          "fx": "movement",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "火焰长枪",
+          "kind": "damage",
+          "type": "active",
+          "desc": "凝聚炽白火焰长枪投掷。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "priest_s7_02",
+          "tags": [],
+          "icon": "ab_fire",
+          "element": "fire",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 7.6,
+          "power": 1.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "火焰长鞭",
+          "kind": "damage",
+          "type": "active",
+          "desc": "抖出一条火焰长鞭。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "priest_s7_03",
+          "tags": [],
+          "icon": "ab_fire",
+          "element": "fire",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 7.6,
+          "power": 1.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "火鸦",
+          "kind": "damage",
+          "type": "active",
+          "desc": "凝聚成一只只火鸦。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "priest_s7_04",
+          "tags": [],
+          "icon": "ab_fire",
+          "element": "fire",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 7.6,
+          "power": 1.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "fight",
+            "desc": "用火解决问题",
+            "weight": 1.3
+          },
+          {
+            "tag": "craft",
+            "desc": "制作燃烧物与炸药",
+            "weight": 0.9
+          },
+          {
+            "tag": "observe",
+            "desc": "观察火势",
+            "weight": 0.5
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你喜欢看东西烧起来。灰烬的味道让你安心。",
+      "recipe": {
+        "main": [
+          "纵火家的火种",
+          "烧焦的引线"
+        ],
+        "aux": [
+          "硫磺",
+          "松脂",
+          "铁粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 28,
+        "atk": 10,
+        "spirit": 14,
+        "def": 5
+      },
+      "potion": {
+        "name": "纵火家魔药",
+        "main": [
+          "纵火家的火种",
+          "烧焦的引线"
+        ],
+        "aux": [
+          "硫磺",
+          "松脂",
+          "铁粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 14
+      },
+      "id": "priest_s7",
+      "pathway": "pathway_priest"
+    },
+    {
+      "seq": 6,
+      "name": "阴谋家",
+      "tier": "中序列",
+      "effects": "擅长布局、算计与借刀杀人。",
+      "abilities": [
+        {
+          "name": "智商提升",
+          "kind": "passive",
+          "type": "passive",
+          "desc": "能提升智商，在细节问题上极具洞察力。",
+          "cooldown": 0.0,
+          "cost": 0.0,
+          "params": {},
+          "id": "priest_s6_00",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "fire",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "阴谋策划",
+          "kind": "mind",
+          "type": "active",
+          "desc": "编造理由说服他人的能力增强，擅长策划阴谋。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "priest_s6_01",
+          "tags": [],
+          "icon": "ab_mind",
+          "element": "fire",
+          "radius": 2.0,
+          "fx": "mind",
+          "range": 8.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "赤红火球",
+          "kind": "damage",
+          "type": "active",
+          "desc": "序列6层面强化：掌心凝聚赤红凝缩的火球并投掷爆炸。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "priest_s6_02",
+          "tags": [],
+          "icon": "ab_fire",
+          "element": "fire",
+          "radius": 1.1,
+          "fx": "damage",
+          "range": 7.6,
+          "power": 1.61,
+          "source_note": "原著规则：晋升后原能力随序列层面增强（本序列层面强化）",
+          "tier_boost": true,
+          "origin_seq": 7
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "deceive",
+            "desc": "设计并执行一个阴谋",
+            "weight": 1.3
+          },
+          {
+            "tag": "study",
+            "desc": "研究人心与局势",
+            "weight": 1.0
+          },
+          {
+            "tag": "social",
+            "desc": "在各方之间周旋",
+            "weight": 0.8
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你会在聊天时自动分析对方的弱点。这让你很难纯粹地喜欢一个人。",
+      "recipe": {
+        "main": [
+          "阴谋家的棋",
+          "暗算的刃"
+        ],
+        "aux": [
+          "铁粉",
+          "银粉",
+          "黑蜡烛"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 55,
+        "atk": 18,
+        "spirit": 27,
+        "def": 10
+      },
+      "potion": {
+        "name": "阴谋家魔药",
+        "main": [
+          "阴谋家的棋",
+          "暗算的刃"
+        ],
+        "aux": [
+          "铁粉",
+          "银粉",
+          "黑蜡烛"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 16
+      },
+      "id": "priest_s6",
+      "pathway": "pathway_priest"
+    },
+    {
+      "seq": 5,
+      "name": "收割者",
+      "tier": "中序列",
+      "effects": "战场上的收割者。敌人越多，你越强。",
+      "abilities": [
+        {
+          "name": "弱点攻击",
+          "kind": "damage",
+          "type": "active",
+          "desc": "从神秘学角度发现目标弱点，造成超越正常的可怕伤害。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "priest_s5_00",
+          "tags": [],
+          "icon": "ab_fire",
+          "element": "fire",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 9.2,
+          "power": 1.8,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "致命攻击",
+          "kind": "damage",
+          "type": "active",
+          "desc": "命中真正弱点时可一击致命，擅长防御者三击内解决。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "priest_s5_01",
+          "tags": [],
+          "icon": "ab_fire",
+          "element": "fire",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 9.2,
+          "power": 1.8,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "fight",
+            "desc": "在战场上厮杀",
+            "weight": 1.4
+          },
+          {
+            "tag": "hunt",
+            "desc": "追击杀戮",
+            "weight": 1.0
+          },
+          {
+            "tag": "command",
+            "desc": "指挥小规模战斗",
+            "weight": 0.7
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你会在人群中数人头。不是好奇，是习惯。",
+      "recipe": {
+        "main": [
+          "收割者的镰",
+          "战场的血"
+        ],
+        "aux": [
+          "铁粉",
+          "硫磺",
+          "皮革",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 99,
+        "atk": 29,
+        "spirit": 43,
+        "def": 18
+      },
+      "potion": {
+        "name": "收割者魔药",
+        "main": [
+          "收割者的镰",
+          "战场的血"
+        ],
+        "aux": [
+          "铁粉",
+          "硫磺",
+          "皮革",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 18
+      },
+      "id": "priest_s5",
+      "pathway": "pathway_priest"
+    },
+    {
+      "seq": 4,
+      "name": "铁血骑士",
+      "tier": "圣者",
+      "effects": "以铁与血为甲，越战越勇。",
+      "abilities": [
+        {
+          "name": "钢铁化",
+          "kind": "buff",
+          "type": "active",
+          "desc": "自身钢铁化，拥有堪比钢铁的勇气，可操纵多种火焰。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "priest_s4_00",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "fire",
+          "radius": 0.0,
+          "fx": "buff",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "军阵联系",
+          "kind": "buff",
+          "type": "active",
+          "desc": "与军队建立潜藏联系，把整个舰队的力量集中在自己身上并分摊伤害。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "priest_s4_01",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "fire",
+          "radius": 0.0,
+          "fx": "buff",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "共享视野",
+          "kind": "divination",
+          "type": "active",
+          "desc": "共享军队成员的视野。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "priest_s4_02",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "fire",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "fight",
+            "desc": "正面作战",
+            "weight": 1.4
+          },
+          {
+            "tag": "command",
+            "desc": "统领部队",
+            "weight": 1.1
+          },
+          {
+            "tag": "protect",
+            "desc": "与战友共进退",
+            "weight": 0.9
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": {
+        "required": false,
+        "recommended": true,
+        "name": "铁血骑士晋升仪式",
+        "steps": [
+          "组建一支至少三十个人的队伍，与他们培养深厚的战友情谊，让他们相继变得强大，并且配合默契，能根据眼神和动作领悟自己的意思，彼此近乎一体，然后由他们组成仪式。队伍的实力和默契度越高，仪式的效果越好。"
+        ],
+        "items": [],
+        "condition": "序列1至5的仪式用于稳定状态，存在替代方法；序列0必须完成成神仪式。",
+        "failure": "仪式不足会增加魔药失控风险。",
+        "source": "https://h5.if.qidian.com/h5/workSet/main?bookId=1010868264&albumId=131&catelogId=69153"
+      },
+      "loss_of_control": "你身上有铁锈味。洗不掉。",
+      "recipe": {
+        "main": [
+          "铁血骑士的甲",
+          "战场的铁"
+        ],
+        "aux": [
+          "铁粉",
+          "硫磺",
+          "灰雾结晶",
+          "白蜡"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 176,
+        "atk": 49,
+        "spirit": 76,
+        "def": 32
+      },
+      "potion": {
+        "name": "铁血骑士魔药",
+        "main": [
+          "铁血骑士的甲",
+          "战场的铁"
+        ],
+        "aux": [
+          "铁粉",
+          "硫磺",
+          "灰雾结晶",
+          "白蜡"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 20
+      },
+      "id": "priest_s4",
+      "pathway": "pathway_priest"
+    },
+    {
+      "seq": 3,
+      "name": "战争主教",
+      "tier": "圣者",
+      "effects": "战争的主教。能号令军队、召唤炮火。",
+      "abilities": [
+        {
+          "name": "心灵沟通",
+          "kind": "buff",
+          "type": "active",
+          "desc": "与战友心灵相通形如一体，可集聚他们的力量。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "priest_s3_00",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "fire",
+          "radius": 0.0,
+          "fx": "buff",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 3
+        },
+        {
+          "name": "力量传递",
+          "kind": "utility",
+          "type": "active",
+          "desc": "把自己的力量传递给战友。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "priest_s3_01",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "fire",
+          "radius": 0.0,
+          "fx": "utility",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 3
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "command",
+            "desc": "指挥一场战斗",
+            "weight": 1.4
+          },
+          {
+            "tag": "fight",
+            "desc": "亲临前线",
+            "weight": 1.2
+          },
+          {
+            "tag": "ritual",
+            "desc": "主持战前仪式",
+            "weight": 1.0
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你能听见远处的炮声，即使那里根本没有战争。",
+      "recipe": {
+        "main": [
+          "战争主教的权杖",
+          "炮火的余烬"
+        ],
+        "aux": [
+          "铁粉",
+          "硫磺",
+          "灰雾结晶",
+          "无影之灯"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 286,
+        "atk": 78,
+        "spirit": 124,
+        "def": 55
+      },
+      "potion": {
+        "name": "战争主教魔药",
+        "main": [
+          "战争主教的权杖",
+          "炮火的余烬"
+        ],
+        "aux": [
+          "铁粉",
+          "硫磺",
+          "灰雾结晶",
+          "无影之灯"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 22
+      },
+      "id": "priest_s3",
+      "pathway": "pathway_priest"
+    },
+    {
+      "seq": 2,
+      "name": "天气术士",
+      "tier": "天使",
+      "effects": "能局部改写天气，把天候变成武器。",
+      "abilities": [
+        {
+          "name": "天气术士",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "序列2层次：掌控一片区域的天气，风暴、暴雪与雷暴随行。",
+          "cooldown": 50.0,
+          "cost": 55.0,
+          "params": {},
+          "id": "priest_s2_00",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "fire",
+          "radius": 5.46,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 2
+        },
+        {
+          "name": "火鸦",
+          "kind": "damage",
+          "type": "active",
+          "desc": "序列2层次的火焰，范围与威力大幅提升。",
+          "cooldown": 50.0,
+          "cost": 55.0,
+          "params": {},
+          "id": "priest_s2_01",
+          "tags": [],
+          "icon": "ab_fire",
+          "element": "fire",
+          "radius": 1.56,
+          "fx": "damage",
+          "range": 11.6,
+          "power": 2.6,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "ritual",
+            "desc": "观测并引导天气",
+            "weight": 1.4
+          },
+          {
+            "tag": "travel",
+            "desc": "追着天气走",
+            "weight": 1.0
+          },
+          {
+            "tag": "command",
+            "desc": "借天时作战",
+            "weight": 1.0
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你抬头就能知道明天会不会下雨。你不再看天气预报。",
+      "recipe": {
+        "main": [
+          "天气术士的仪",
+          "云层的核"
+        ],
+        "aux": [
+          "海盐",
+          "星盐",
+          "硫磺",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全",
+      "combat_profile": {
+        "hp": 462,
+        "atk": 124,
+        "spirit": 200,
+        "def": 90
+      },
+      "potion": {
+        "name": "天气术士魔药",
+        "main": [
+          "天气术士的仪",
+          "云层的核"
+        ],
+        "aux": [
+          "海盐",
+          "星盐",
+          "硫磺",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 24
+      },
+      "id": "priest_s2",
+      "pathway": "pathway_priest"
+    },
+    {
+      "seq": 1,
+      "name": "征服者",
+      "tier": "天使",
+      "effects": "征服者。所到之处，皆为领土。",
+      "abilities": [
+        {
+          "name": "征服者",
+          "kind": "buff",
+          "type": "active",
+          "desc": "序列1层次：征服的权柄，敌人越弱越无法反抗。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "priest_s1_00",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "fire",
+          "radius": 0.0,
+          "fx": "buff",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 1
+        },
+        {
+          "name": "致命攻击",
+          "kind": "damage",
+          "type": "active",
+          "desc": "序列1层次的致命攻击，可一击斩落半神。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "priest_s1_01",
+          "tags": [],
+          "icon": "ab_fire",
+          "element": "fire",
+          "radius": 1.64,
+          "fx": "damage",
+          "range": 12.4,
+          "power": 3.35,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "command",
+            "desc": "征服一片土地",
+            "weight": 1.5
+          },
+          {
+            "tag": "fight",
+            "desc": "亲自冲锋",
+            "weight": 1.2
+          },
+          {
+            "tag": "ritual",
+            "desc": "举行征服仪式",
+            "weight": 1.2
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你看地图时想的是怎么打下来。包括你住的那条街。",
+      "recipe": {
+        "main": [
+          "征服者的旗",
+          "铁蹄的印"
+        ],
+        "aux": [
+          "铁粉",
+          "硫磺",
+          "无影之灯",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全",
+      "combat_profile": {
+        "hp": 770,
+        "atk": 195,
+        "spirit": 323,
+        "def": 150
+      },
+      "potion": {
+        "name": "征服者魔药",
+        "main": [
+          "征服者的旗",
+          "铁蹄的印"
+        ],
+        "aux": [
+          "铁粉",
+          "硫磺",
+          "无影之灯",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 26
+      },
+      "id": "priest_s1",
+      "pathway": "pathway_priest"
+    },
+    {
+      "seq": 0,
+      "name": "红祭司",
+      "tier": "真神",
+      "effects": "红祭司。战争、灾祸与毁灭的化身。",
+      "abilities": [
+        {
+          "name": "红祭司",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "战争之红：掀起席卷大陆的战争并获得胜利。",
+          "cooldown": 180.0,
+          "cost": 160.0,
+          "params": {},
+          "id": "priest_s0_00",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "fire",
+          "radius": 6.02,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 0
+        },
+        {
+          "name": "战争祭祀",
+          "kind": "buff",
+          "type": "active",
+          "desc": "力量本质的祭祀者，把整支军队的牺牲化作自身伟力。",
+          "cooldown": 180.0,
+          "cost": 160.0,
+          "params": {},
+          "id": "priest_s0_01",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "fire",
+          "radius": 0.0,
+          "fx": "buff",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 0
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "command",
+            "desc": "发动一场战争",
+            "weight": 1.5
+          },
+          {
+            "tag": "ritual",
+            "desc": "主持灾祸的仪式",
+            "weight": 1.4
+          },
+          {
+            "tag": "fight",
+            "desc": "亲临战场",
+            "weight": 1.3
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": {
+        "required": true,
+        "recommended": true,
+        "name": "红祭司晋升仪式",
+        "steps": [
+          "掀起一场席卷大陆的战争并获得足够的胜利"
+        ],
+        "items": [],
+        "condition": "序列1至5的仪式用于稳定状态，存在替代方法；序列0必须完成成神仪式。",
+        "failure": "仪式不足会增加魔药失控风险。",
+        "source": "https://h5.if.qidian.com/h5/workSet/main?bookId=1010868264&albumId=131&catelogId=69153"
+      },
+      "loss_of_control": "你成了战争。世界在你眼里只剩下燃烧的城市和奔跑的人。",
+      "recipe": {
+        "main": [
+          "红祭司的唯一性",
+          "战火的源头"
+        ],
+        "aux": [
+          "源堡的尘埃",
+          "硫磺",
+          "铁粉",
+          "无影之灯"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 1320,
+        "atk": 338,
+        "spirit": 570,
+        "def": 260
+      },
+      "potion": {
+        "name": "红祭司魔药",
+        "main": [
+          "红祭司的唯一性",
+          "战火的源头"
+        ],
+        "aux": [
+          "源堡的尘埃",
+          "硫磺",
+          "铁粉",
+          "无影之灯"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 28
+      },
+      "id": "priest_s0",
+      "pathway": "pathway_priest"
+    }
+  ],
+  "uniqueness": {
+    "id": "item_unique_priest",
+    "name": "红祭司途径的唯一性",
+    "desc": "一支燃尽的火把，火焰却还在灰烬里跳。",
+    "note": "原著未逐条给出唯一性的外形与能力细节，此处为游戏化呈现。"
+  }
+}

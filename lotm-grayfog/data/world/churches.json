@@ -1,0 +1,1756 @@
+[
+ {
+  "id": "church_night_tingen",
+  "name": "廷根圣赛琳娜教堂",
+  "deity": "黑夜女神",
+  "pathway": "pathway_darkness",
+  "city": "廷根",
+  "map_id": "tingen",
+  "address": "廷根市北区，圣赛琳娜教堂",
+  "dogma": [
+   "隐秘归于黑夜",
+   "安眠者不应被打扰",
+   "值夜者守护生者与死者的边界"
+  ],
+  "departments": [
+   {
+    "id": "nighthawk",
+    "name": "值夜者",
+    "desc": "黑夜教会非凡者队伍，处理超凡事件、猎杀失控者与邪祟；红手套是其中的精英代称。",
+    "ranks": [
+     "正式队员",
+     "资深队员",
+     "小队长",
+     "执事",
+     "高级执事",
+     "红手套"
+    ]
+   },
+   {
+    "id": "clergy",
+    "name": "神职人员",
+    "desc": "主持弥撒、安魂与告解，安抚信徒；教宗之下设十三位大主教与九位高级执事。",
+    "ranks": [
+     "助祭",
+     "司祭",
+     "主教",
+     "大主教"
+    ]
+   },
+   {
+    "id": "archive",
+    "name": "档案与查尼斯门",
+    "desc": "保管封印物清单、案件卷宗与圣物库钥匙。",
+    "ranks": [
+     "抄录员",
+     "档案员",
+     "守档人"
+    ]
+   },
+   {
+    "id": "charity",
+    "name": "济贫与墓园修会",
+    "desc": "救济贫民、守护墓园，替教会收集民间异闻。",
+    "ranks": [
+     "义工",
+     "干事",
+     "理事"
+    ]
+   }
+  ],
+  "commissions": [
+   {
+    "name": "墓园的脚步声",
+    "desc": "北区墓园连续三夜有人听见掘土声。去看看。",
+    "type": "kill",
+    "target": "undead",
+    "count": 3,
+    "money": 90,
+    "rep": 8
+   },
+   {
+    "name": "失踪的巡夜人",
+    "desc": "一名巡夜人在码头附近失踪，只找回一盏熄灭的灯。",
+    "type": "collect_tag",
+    "target": "mystic",
+    "count": 2,
+    "money": 70,
+    "rep": 6
+   },
+   {
+    "name": "不眠的钟楼",
+    "desc": "钟楼在午夜自行敲响十三下。教会需要一份现场记录。",
+    "type": "interact",
+    "target": "tingen_manor",
+    "count": 1,
+    "money": 60,
+    "rep": 5
+   }
+  ],
+  "prayer_pose": "顺时针在胸口点四下，构成绯红之月。",
+  "prayer_gesture": "night"
+ },
+ {
+  "id": "church_storm_backlund",
+  "name": "贝克兰德风暴之主教座堂",
+  "deity": "风暴之主",
+  "pathway": "pathway_sailor",
+  "city": "贝克兰德",
+  "map_id": "backlund_bridge",
+  "address": "贝克兰德桥区，风暴之主教座堂",
+  "dogma": [
+   "风暴涤荡一切污秽",
+   "以雷霆裁决背叛",
+   "海上的人不分贵贱，都要敬畏风暴"
+  ],
+  "departments": [
+   {
+    "id": "punisher",
+    "name": "代罚者",
+    "desc": "风暴之主教会非凡者队伍。教义以风暴般的酷烈对待敌人，代主惩罚罪恶。",
+    "ranks": [
+     "新晋队员",
+     "资深代罚者",
+     "队长",
+     "执事",
+     "高级执事",
+     "枢机执事"
+    ]
+   },
+   {
+    "id": "clergy",
+    "name": "神职人员",
+    "desc": "宗教、枢机主教与教区大主教体系，海上水手与沿海城市的信仰支柱。",
+    "ranks": [
+     "助祭",
+     "司祭",
+     "主教",
+     "枢机主教"
+    ]
+   },
+   {
+    "id": "archive",
+    "name": "风暴圣典院",
+    "desc": "保管风暴教会典籍与海上灾祸记录。",
+    "ranks": [
+     "抄录员",
+     "修士",
+     "主事"
+    ]
+   },
+   {
+    "id": "charity",
+    "name": "海难济助会",
+    "desc": "救助落水者与港口贫民，募集船难抚恤。",
+    "ranks": [
+     "义工",
+     "干事",
+     "理事"
+    ]
+   }
+  ],
+  "commissions": [
+   {
+    "name": "码头上的黑影",
+    "desc": "桥区码头连续有搬运工失踪，水面上漂着不属于人的鳞片。",
+    "type": "kill",
+    "target": "cultist",
+    "count": 2,
+    "money": 120,
+    "rep": 10
+   },
+   {
+    "name": "被亵渎的圣像",
+    "desc": "一座风暴圣像被人涂上了逆行的符文。找出是谁干的。",
+    "type": "interact",
+    "target": "backlund_bridge_church",
+    "count": 1,
+    "money": 80,
+    "rep": 7
+   }
+  ]
+ },
+ {
+  "id": "church_steam_backlund",
+  "name": "贝克兰德机械之心",
+  "deity": "蒸汽与机械之神",
+  "pathway": "pathway_paragon",
+  "city": "贝克兰德",
+  "map_id": "backlund_east",
+  "address": "贝克兰德东区，蒸汽教会修道院",
+  "dogma": [
+   "知识应当被记录",
+   "机械是神的手足",
+   "进步不可阻挡，但必须被约束"
+  ],
+  "departments": [
+   {
+    "id": "mechanical",
+    "name": "机械之心",
+    "desc": "蒸汽与机械之神教会非凡者队伍，研究精密机械、蒸汽与神秘术的结合。",
+    "ranks": [
+     "学徒技工",
+     "正式成员",
+     "小队长",
+     "执事",
+     "区域负责人",
+     "神前会议观察员"
+    ]
+   },
+   {
+    "id": "clergy",
+    "name": "神前神职团",
+    "desc": "眷者、大主教与神前会议体系；因罗塞尔大帝工业革命由工匠之神改名。",
+    "ranks": [
+     "助祭",
+     "司祭",
+     "主教",
+     "大主教"
+    ]
+   },
+   {
+    "id": "archive",
+    "name": "图纸与档案库",
+    "desc": "收藏机械图纸、专利记录与收容物数据。",
+    "ranks": [
+     "绘图员",
+     "校核员",
+     "保管员"
+    ]
+   },
+   {
+    "id": "charity",
+    "name": "技术工坊与夜校",
+    "desc": "为产业工人提供技能培训与救济。",
+    "ranks": [
+     "教员",
+     "负责人",
+     "理事"
+    ]
+   }
+  ],
+  "commissions": [
+   {
+    "name": "失控的锅炉",
+    "desc": "东区一家工厂的锅炉在无人操作时自行运转，已经烧死了三个人。",
+    "type": "kill",
+    "target": "construct",
+    "count": 2,
+    "money": 110,
+    "rep": 9
+   },
+   {
+    "name": "失踪的图纸",
+    "desc": "一份涉及封印物的设计图从档案室消失。",
+    "type": "collect_tag",
+    "target": "document",
+    "count": 1,
+    "money": 90,
+    "rep": 6
+   }
+  ],
+  "prayer_pose": "在胸口点三下，构成三角圣徽。",
+  "prayer_gesture": "steam"
+ },
+ {
+  "id": "church_storm_bayam",
+  "name": "拜亚姆风暴教堂",
+  "deity": "风暴之主",
+  "pathway": "pathway_sailor",
+  "city": "拜亚姆",
+  "map_id": "bayam_port",
+  "address": "拜亚姆港，海员公墓旁",
+  "dogma": [
+   "海上没有无辜者",
+   "风暴面前人人平等",
+   "死者应当归海"
+  ],
+  "departments": [
+   {
+    "id": "punisher",
+    "name": "代罚者",
+    "desc": "风暴之主教会非凡者队伍。教义以风暴般的酷烈对待敌人，代主惩罚罪恶。",
+    "ranks": [
+     "新晋队员",
+     "资深代罚者",
+     "队长",
+     "执事",
+     "高级执事",
+     "枢机执事"
+    ]
+   },
+   {
+    "id": "clergy",
+    "name": "神职人员",
+    "desc": "宗教、枢机主教与教区大主教体系，海上水手与沿海城市的信仰支柱。",
+    "ranks": [
+     "助祭",
+     "司祭",
+     "主教",
+     "枢机主教"
+    ]
+   },
+   {
+    "id": "archive",
+    "name": "风暴圣典院",
+    "desc": "保管风暴教会典籍与海上灾祸记录。",
+    "ranks": [
+     "抄录员",
+     "修士",
+     "主事"
+    ]
+   },
+   {
+    "id": "charity",
+    "name": "海难济助会",
+    "desc": "救助落水者与港口贫民，募集船难抚恤。",
+    "ranks": [
+     "义工",
+     "干事",
+     "理事"
+    ]
+   }
+  ],
+  "commissions": [
+   {
+    "name": "海上的呼唤",
+    "desc": "夜里有人在海边听见死去的亲人在叫自己的名字。",
+    "type": "kill",
+    "target": "spirit",
+    "count": 2,
+    "money": 100,
+    "rep": 8
+   },
+   {
+    "name": "走私的圣物",
+    "desc": "一箱来路不明的圣物正在黑市流通。",
+    "type": "collect_tag",
+    "target": "relic",
+    "count": 1,
+    "money": 130,
+    "rep": 7
+   }
+  ]
+ },
+ {
+  "id": "church_storm_tingen",
+  "name": "廷根河与海教堂",
+  "deity": "风暴之主",
+  "pathway": "pathway_tyrant",
+  "city": "廷根",
+  "map_id": "tingen_east",
+  "address": "廷根市东区，河与海教堂",
+  "dogma": [
+   "以风暴般的酷烈对待敌人",
+   "愤怒当场宣泄",
+   "海上的人奉此名"
+  ],
+  "departments": [
+   {
+    "id": "punisher",
+    "name": "代罚者",
+    "desc": "风暴之主教会非凡者队伍。教义以风暴般的酷烈对待敌人，代主惩罚罪恶。",
+    "ranks": [
+     "新晋队员",
+     "资深代罚者",
+     "队长",
+     "执事",
+     "高级执事",
+     "枢机执事"
+    ]
+   },
+   {
+    "id": "clergy",
+    "name": "神职人员",
+    "desc": "宗教、枢机主教与教区大主教体系，海上水手与沿海城市的信仰支柱。",
+    "ranks": [
+     "助祭",
+     "司祭",
+     "主教",
+     "枢机主教"
+    ]
+   },
+   {
+    "id": "archive",
+    "name": "风暴圣典院",
+    "desc": "保管风暴教会典籍与海上灾祸记录。",
+    "ranks": [
+     "抄录员",
+     "修士",
+     "主事"
+    ]
+   },
+   {
+    "id": "charity",
+    "name": "海难济助会",
+    "desc": "救助落水者与港口贫民，募集船难抚恤。",
+    "ranks": [
+     "义工",
+     "干事",
+     "理事"
+    ]
+   }
+  ],
+  "commissions": [
+   {
+    "name": "沉船的第三具尸体",
+    "desc": "打捞队从河里捞起第三具没有身份的尸体。",
+    "type": "kill",
+    "target": "docker_ghoul",
+    "count": 3,
+    "money": 100,
+    "rep": 9
+   },
+   {
+    "name": "不肯靠岸的船",
+    "desc": "一艘挂风暴旗的船在河口徘徊了三天。",
+    "type": "interact",
+    "target": "tingen_east_dock",
+    "count": 1,
+    "money": 80,
+    "rep": 7
+   },
+   {
+    "name": "鱼市里的眼睛",
+    "desc": "鱼市摊主说，案板下的鱼在看他。",
+    "type": "collect_tag",
+    "target": "spirit",
+    "count": 2,
+    "money": 90,
+    "rep": 8
+   }
+  ]
+ },
+ {
+  "id": "church_sun_constantin",
+  "name": "因蒂斯永恒烈阳大教堂",
+  "deity": "永恒烈阳",
+  "pathway": "pathway_sun",
+  "city": "特里尔",
+  "map_id": "constantin",
+  "address": "特里尔市太阳广场",
+  "dogma": [
+   "光即秩序",
+   "契约不可背弃",
+   "净化一切不洁"
+  ],
+  "departments": [
+   {
+    "id": "sun_clergy",
+    "name": "烈阳圣职团",
+    "desc": "修习太阳途径的教会圣职者，以净化与光明驱散污秽；在鲁恩未获传教权。",
+    "ranks": [
+     "辅祭",
+     "正式成员",
+     "主祭",
+     "执事",
+     "教区主教",
+     "圣座代表"
+    ]
+   },
+   {
+    "id": "clergy",
+    "name": "神职人员",
+    "desc": "永恒烈阳教会礼仪体系，主导因蒂斯的信仰与黄金艺术。",
+    "ranks": [
+     "助祭",
+     "司祭",
+     "主教",
+     "大主教"
+    ]
+   },
+   {
+    "id": "archive",
+    "name": "圣典与艺术档案",
+    "desc": "保管太阳圣典、圣像与黄金艺术品图录。",
+    "ranks": [
+     "抄录员",
+     "修士",
+     "馆丞"
+    ]
+   },
+   {
+    "id": "charity",
+    "name": "日光慈善堂",
+    "desc": "救济孤儿与贫民的教会慈善机构。",
+    "ranks": [
+     "义工",
+     "干事",
+     "理事"
+    ]
+   }
+  ],
+  "commissions": [
+   {
+    "name": "熄灭的圣烛",
+    "desc": "教堂的圣烛连续三夜自行熄灭，守夜人听见地窖里有翅膀拍动。",
+    "type": "kill",
+    "target": "cultist",
+    "count": 3,
+    "money": 110,
+    "rep": 7
+   }
+  ]
+ },
+ {
+  "id": "church_earth_pridemoor",
+  "name": "普利兹港大地母神教堂",
+  "deity": "大地母神",
+  "pathway": "pathway_mother",
+  "city": "普利兹港",
+  "map_id": "pridemoor",
+  "address": "普利兹港旧港区，丰收广场",
+  "dogma": [
+   "归于土者皆得安眠",
+   "生长与腐朽同源",
+   "不以血喂土者不得丰收"
+  ],
+  "departments": [
+   {
+    "id": "earth_blessed",
+    "name": "神恩者与神眷者",
+    "desc": "因外神影响分为神恩者（掌握母亲/月亮途径）与神眷者（非母月途径）；教宗谕令须至少一位神眷者副署方有效。",
+    "ranks": [
+     "见习修士",
+     "正式成员",
+     "受祝者",
+     "主祭",
+     "大主教",
+     "副署长老"
+    ]
+   },
+   {
+    "id": "clergy",
+    "name": "生命圣职团",
+    "desc": "宣扬生命伟大、丰收可喜，重视女性平等与生育神圣。",
+    "ranks": [
+     "助祭",
+     "司祭",
+     "主教",
+     "大主教"
+    ]
+   },
+   {
+    "id": "archive",
+    "name": "丰收典籍室",
+    "desc": "保存农时、草药与血族圣典记录。",
+    "ranks": [
+     "抄录员",
+     "修士",
+     "主事"
+    ]
+   },
+   {
+    "id": "charity",
+    "name": "丰穰施济会",
+    "desc": "向饥民分发粮食与接生救助。",
+    "ranks": [
+     "义工",
+     "干事",
+     "理事"
+    ]
+   }
+  ],
+  "commissions": [
+   {
+    "name": "不结果的果园",
+    "desc": "港区果园一夜之间全部枯萎，树根下却长出温热的肉块。",
+    "type": "kill",
+    "target": "blood_servant",
+    "count": 2,
+    "money": 100,
+    "rep": 7
+   }
+  ],
+  "prayer_pose": "双手十指交触、掌心虚含，摆在嘴鼻前。",
+  "prayer_gesture": "earth"
+ },
+ {
+  "id": "church_war_trier",
+  "name": "特里尔蒸汽与机械圣堂",
+  "deity": "蒸汽与机械之神",
+  "pathway": "pathway_perfect",
+  "city": "特里尔",
+  "map_id": "trier",
+  "address": "特里尔新城，莱恩河桥畔圣堂街",
+  "dogma": [
+   "机械与真理同行",
+   "劳动与创造即侍奉",
+   "理性驱散蒙昧"
+  ],
+  "departments": [
+   {
+    "id": "mechanical",
+    "name": "机械之心",
+    "desc": "蒸汽与机械之神教会非凡者队伍，研究精密机械、蒸汽与神秘术的结合。",
+    "ranks": [
+     "学徒技工",
+     "正式成员",
+     "小队长",
+     "执事",
+     "区域负责人",
+     "神前会议观察员"
+    ]
+   },
+   {
+    "id": "clergy",
+    "name": "神前神职团",
+    "desc": "眷者、大主教与神前会议体系；因罗塞尔大帝工业革命由工匠之神改名。",
+    "ranks": [
+     "助祭",
+     "司祭",
+     "主教",
+     "大主教"
+    ]
+   },
+   {
+    "id": "archive",
+    "name": "图纸与档案库",
+    "desc": "收藏机械图纸、专利记录与收容物数据。",
+    "ranks": [
+     "绘图员",
+     "校核员",
+     "保管员"
+    ]
+   },
+   {
+    "id": "charity",
+    "name": "技术工坊与夜校",
+    "desc": "为产业工人提供技能培训与救济。",
+    "ranks": [
+     "教员",
+     "负责人",
+     "理事"
+    ]
+   }
+  ],
+  "commissions": [
+   {
+    "name": "失踪的军团旗",
+    "desc": "一面上古军团旗从档案馆消失，夜里旧城墙传来整齐的行军声。",
+    "type": "kill",
+    "target": "undead",
+    "count": 3,
+    "money": 120,
+    "rep": 7
+   }
+  ],
+  "prayer_pose": "在胸口点三下，构成三角圣徽。",
+  "prayer_gesture": "steam"
+ },
+ {
+  "id": "church_knowledge_backlund",
+  "name": "贝克兰德圣风大教堂（风暴之主教区）",
+  "deity": "风暴之主",
+  "pathway": "pathway_tyrant",
+  "city": "贝克兰德",
+  "map_id": "backlund_west",
+  "address": "贝克兰德西区，塔索河铁桥以北",
+  "dogma": [
+   "风暴面前无所遁形",
+   "公正与怒火同样迅猛",
+   "庇护海上与河畔之人"
+  ],
+  "departments": [
+   {
+    "id": "punisher",
+    "name": "代罚者",
+    "desc": "风暴之主教会非凡者队伍。教义以风暴般的酷烈对待敌人，代主惩罚罪恶。",
+    "ranks": [
+     "新晋队员",
+     "资深代罚者",
+     "队长",
+     "执事",
+     "高级执事",
+     "枢机执事"
+    ]
+   },
+   {
+    "id": "clergy",
+    "name": "神职人员",
+    "desc": "宗教、枢机主教与教区大主教体系，海上水手与沿海城市的信仰支柱。",
+    "ranks": [
+     "助祭",
+     "司祭",
+     "主教",
+     "枢机主教"
+    ]
+   },
+   {
+    "id": "archive",
+    "name": "风暴圣典院",
+    "desc": "保管风暴教会典籍与海上灾祸记录。",
+    "ranks": [
+     "抄录员",
+     "修士",
+     "主事"
+    ]
+   },
+   {
+    "id": "charity",
+    "name": "海难济助会",
+    "desc": "救助落水者与港口贫民，募集船难抚恤。",
+    "ranks": [
+     "义工",
+     "干事",
+     "理事"
+    ]
+   }
+  ],
+  "commissions": [
+   {
+    "name": "会翻页的空房间",
+    "desc": "档案馆最深处的房间无人进入，却每晚传出翻页声。",
+    "type": "kill",
+    "target": "cultist",
+    "count": 2,
+    "money": 100,
+    "rep": 7
+   }
+  ]
+ },
+ {
+  "id": "church_night_st_selena",
+  "name": "贝克兰德圣赛琳娜大教堂",
+  "deity": "黑夜女神",
+  "pathway": "pathway_darkness",
+  "city": "贝克兰德",
+  "map_id": "st_selena_cathedral",
+  "address": "贝克兰德北区，圣赛琳娜广场",
+  "dogma": [
+   "隐秘归于黑夜",
+   "安眠者不应被打扰",
+   "值夜者守护生者与死者的边界"
+  ],
+  "departments": [
+   {
+    "id": "nighthawk",
+    "name": "值夜者",
+    "desc": "黑夜教会非凡者队伍，处理超凡事件、猎杀失控者与邪祟；红手套是其中的精英代称。",
+    "ranks": [
+     "正式队员",
+     "资深队员",
+     "小队长",
+     "执事",
+     "高级执事",
+     "红手套"
+    ]
+   },
+   {
+    "id": "clergy",
+    "name": "神职人员",
+    "desc": "主持弥撒、安魂与告解，安抚信徒；教宗之下设十三位大主教与九位高级执事。",
+    "ranks": [
+     "助祭",
+     "司祭",
+     "主教",
+     "大主教"
+    ]
+   },
+   {
+    "id": "archive",
+    "name": "档案与查尼斯门",
+    "desc": "保管封印物清单、案件卷宗与圣物库钥匙。",
+    "ranks": [
+     "抄录员",
+     "档案员",
+     "守档人"
+    ]
+   },
+   {
+    "id": "charity",
+    "name": "济贫与墓园修会",
+    "desc": "救济贫民、守护墓园，替教会收集民间异闻。",
+    "ranks": [
+     "义工",
+     "干事",
+     "理事"
+    ]
+   }
+  ],
+  "commissions": [
+   {
+    "name": "不敲的钟",
+    "desc": "大教堂的青铜钟在无风之夜自行摆动，却没有任何声音。",
+    "type": "kill",
+    "target": "wraith",
+    "count": 3,
+    "money": 130,
+    "rep": 7
+   }
+  ],
+  "prayer_pose": "顺时针在胸口点四下，构成绯红之月。",
+  "prayer_gesture": "night"
+ },
+ {
+  "id": "church_st_millom_church_1",
+  "name": "战神大教堂",
+  "deity": "战神",
+  "pathway": "pathway_giant",
+  "city": "圣密隆",
+  "map_id": "st_millom",
+  "address": "圣密隆，战神大教堂",
+  "dogma": [
+   "敬奉战神",
+   "庇护信徒",
+   "记录并封存失控之物"
+  ],
+  "departments": [
+   {
+    "id": "war_guard",
+    "name": "武装修会",
+    "desc": "战神教会高序列武装修会与神职护卫，多修习黄昏巨人途径；在弗萨克为唯一合法宗教。",
+    "ranks": [
+     "见习卫士",
+     "正式护卫",
+     "队长",
+     "执事",
+     "主教护卫长",
+     "黄昏巨殿守卫长"
+    ]
+   },
+   {
+    "id": "clergy",
+    "name": "神职人员",
+    "desc": "宗座「黄昏巨殿」位于圣密隆城外，掌控教会教阶。",
+    "ranks": [
+     "助祭",
+     "司祭",
+     "主教",
+     "大主教"
+    ]
+   },
+   {
+    "id": "archive",
+    "name": "战史与圣徽馆",
+    "desc": "保存军团战史、英灵名录与亵渎之战卷宗。",
+    "ranks": [
+     "抄录员",
+     "修士",
+     "主事"
+    ]
+   },
+   {
+    "id": "charity",
+    "name": "伤兵抚恤所",
+    "desc": "照料伤残老兵与阵亡者家属。",
+    "ranks": [
+     "义工",
+     "干事",
+     "理事"
+    ]
+   }
+  ],
+  "commissions": [
+   {
+    "name": "墓园的脚步声",
+    "desc": "北区墓园连续三夜有人听见掘土声。去看看。",
+    "type": "kill",
+    "target": "undead",
+    "count": 3,
+    "money": 90,
+    "rep": 8
+   },
+   {
+    "name": "失踪的巡夜人",
+    "desc": "一名巡夜人在码头附近失踪，只找回一盏熄灭的灯。",
+    "type": "collect_tag",
+    "target": "mystic",
+    "count": 2,
+    "money": 70,
+    "rep": 6
+   },
+   {
+    "name": "不眠的钟楼",
+    "desc": "钟楼在午夜自行敲响十三下。教会需要一份现场记录。",
+    "type": "interact",
+    "target": "tingen_manor",
+    "count": 1,
+    "money": 60,
+    "rep": 5
+   }
+  ]
+ },
+ {
+  "id": "church_st_millom_church_2",
+  "name": "风暴之主教堂",
+  "deity": "风暴之主",
+  "pathway": "pathway_tyrant",
+  "city": "圣密隆",
+  "map_id": "st_millom",
+  "address": "圣密隆，风暴之主教堂",
+  "dogma": [
+   "敬奉风暴之主",
+   "庇护信徒",
+   "记录并封存失控之物"
+  ],
+  "departments": [
+   {
+    "id": "punisher",
+    "name": "代罚者",
+    "desc": "风暴之主教会非凡者队伍。教义以风暴般的酷烈对待敌人，代主惩罚罪恶。",
+    "ranks": [
+     "新晋队员",
+     "资深代罚者",
+     "队长",
+     "执事",
+     "高级执事",
+     "枢机执事"
+    ]
+   },
+   {
+    "id": "clergy",
+    "name": "神职人员",
+    "desc": "宗教、枢机主教与教区大主教体系，海上水手与沿海城市的信仰支柱。",
+    "ranks": [
+     "助祭",
+     "司祭",
+     "主教",
+     "枢机主教"
+    ]
+   },
+   {
+    "id": "archive",
+    "name": "风暴圣典院",
+    "desc": "保管风暴教会典籍与海上灾祸记录。",
+    "ranks": [
+     "抄录员",
+     "修士",
+     "主事"
+    ]
+   },
+   {
+    "id": "charity",
+    "name": "海难济助会",
+    "desc": "救助落水者与港口贫民，募集船难抚恤。",
+    "ranks": [
+     "义工",
+     "干事",
+     "理事"
+    ]
+   }
+  ],
+  "commissions": [
+   {
+    "name": "墓园的脚步声",
+    "desc": "北区墓园连续三夜有人听见掘土声。去看看。",
+    "type": "kill",
+    "target": "undead",
+    "count": 3,
+    "money": 90,
+    "rep": 8
+   },
+   {
+    "name": "失踪的巡夜人",
+    "desc": "一名巡夜人在码头附近失踪，只找回一盏熄灭的灯。",
+    "type": "collect_tag",
+    "target": "mystic",
+    "count": 2,
+    "money": 70,
+    "rep": 6
+   },
+   {
+    "name": "不眠的钟楼",
+    "desc": "钟楼在午夜自行敲响十三下。教会需要一份现场记录。",
+    "type": "interact",
+    "target": "tingen_manor",
+    "count": 1,
+    "money": 60,
+    "rep": 5
+   }
+  ]
+ },
+ {
+  "id": "church_st_millom_church_3",
+  "name": "蒸汽与机械之神教堂",
+  "deity": "蒸汽与机械之神",
+  "pathway": "pathway_paragon",
+  "city": "圣密隆",
+  "map_id": "st_millom",
+  "address": "圣密隆，蒸汽与机械之神教堂",
+  "dogma": [
+   "敬奉蒸汽与机械之神",
+   "庇护信徒",
+   "记录并封存失控之物"
+  ],
+  "departments": [
+   {
+    "id": "mechanical",
+    "name": "机械之心",
+    "desc": "蒸汽与机械之神教会非凡者队伍，研究精密机械、蒸汽与神秘术的结合。",
+    "ranks": [
+     "学徒技工",
+     "正式成员",
+     "小队长",
+     "执事",
+     "区域负责人",
+     "神前会议观察员"
+    ]
+   },
+   {
+    "id": "clergy",
+    "name": "神前神职团",
+    "desc": "眷者、大主教与神前会议体系；因罗塞尔大帝工业革命由工匠之神改名。",
+    "ranks": [
+     "助祭",
+     "司祭",
+     "主教",
+     "大主教"
+    ]
+   },
+   {
+    "id": "archive",
+    "name": "图纸与档案库",
+    "desc": "收藏机械图纸、专利记录与收容物数据。",
+    "ranks": [
+     "绘图员",
+     "校核员",
+     "保管员"
+    ]
+   },
+   {
+    "id": "charity",
+    "name": "技术工坊与夜校",
+    "desc": "为产业工人提供技能培训与救济。",
+    "ranks": [
+     "教员",
+     "负责人",
+     "理事"
+    ]
+   }
+  ],
+  "commissions": [
+   {
+    "name": "墓园的脚步声",
+    "desc": "北区墓园连续三夜有人听见掘土声。去看看。",
+    "type": "kill",
+    "target": "undead",
+    "count": 3,
+    "money": 90,
+    "rep": 8
+   },
+   {
+    "name": "失踪的巡夜人",
+    "desc": "一名巡夜人在码头附近失踪，只找回一盏熄灭的灯。",
+    "type": "collect_tag",
+    "target": "mystic",
+    "count": 2,
+    "money": 70,
+    "rep": 6
+   },
+   {
+    "name": "不眠的钟楼",
+    "desc": "钟楼在午夜自行敲响十三下。教会需要一份现场记录。",
+    "type": "interact",
+    "target": "tingen_manor",
+    "count": 1,
+    "money": 60,
+    "rep": 5
+   }
+  ],
+  "prayer_pose": "在胸口点三下，构成三角圣徽。",
+  "prayer_gesture": "steam"
+ },
+ {
+  "id": "church_lenburg_city_church_1",
+  "name": "艾萨拉·知识圣殿（知识教会总部）",
+  "deity": "知识与智慧之神",
+  "pathway": "pathway_tower",
+  "city": "伦堡",
+  "map_id": "lenburg_city",
+  "address": "伦堡首都艾萨拉，白塔山脊知识圣殿",
+  "dogma": [
+   "敬奉知识与智慧之神",
+   "庇护信徒",
+   "记录并封存失控之物"
+  ],
+  "departments": [
+   {
+    "id": "tower_scholar",
+    "name": "白塔圣职团",
+    "desc": "修习白塔途径的教会圣职者，多才多艺、通晓历史与超凡事件，行事严谨。",
+    "ranks": [
+     "见习学士",
+     "正式修士",
+     "博学士",
+     "执事",
+     "教区负责人",
+     "知识圣殿评议"
+    ]
+   },
+   {
+    "id": "clergy",
+    "name": "神职人员",
+    "desc": "知识与智慧之神教会的礼仪与教务体系。",
+    "ranks": [
+     "助祭",
+     "司祭",
+     "主教",
+     "大主教"
+    ]
+   },
+   {
+    "id": "archive",
+    "name": "藏书与禁书馆",
+    "desc": "收录各国文献与超凡手稿，审阅危险知识。",
+    "ranks": [
+     "抄录员",
+     "编目员",
+     "馆丞"
+    ]
+   },
+   {
+    "id": "charity",
+    "name": "公共学塾",
+    "desc": "在自由城邦开设学堂，识字与算术普及。",
+    "ranks": [
+     "教员",
+     "校长",
+     "学督"
+    ]
+   }
+  ],
+  "commissions": [
+   {
+    "name": "墓园的脚步声",
+    "desc": "北区墓园连续三夜有人听见掘土声。去看看。",
+    "type": "kill",
+    "target": "undead",
+    "count": 3,
+    "money": 90,
+    "rep": 8
+   },
+   {
+    "name": "失踪的巡夜人",
+    "desc": "一名巡夜人在码头附近失踪，只找回一盏熄灭的灯。",
+    "type": "collect_tag",
+    "target": "mystic",
+    "count": 2,
+    "money": 70,
+    "rep": 6
+   },
+   {
+    "name": "不眠的钟楼",
+    "desc": "钟楼在午夜自行敲响十三下。教会需要一份现场记录。",
+    "type": "interact",
+    "target": "tingen_manor",
+    "count": 1,
+    "money": 60,
+    "rep": 5
+   }
+  ]
+ },
+ {
+  "id": "church_lenburg_city_church_2",
+  "name": "蒸汽与机械之神教堂",
+  "deity": "蒸汽与机械之神",
+  "pathway": "pathway_paragon",
+  "city": "伦堡",
+  "map_id": "lenburg_city",
+  "address": "伦堡，蒸汽与机械之神教堂",
+  "dogma": [
+   "敬奉蒸汽与机械之神",
+   "庇护信徒",
+   "记录并封存失控之物"
+  ],
+  "departments": [
+   {
+    "id": "mechanical",
+    "name": "机械之心",
+    "desc": "蒸汽与机械之神教会非凡者队伍，研究精密机械、蒸汽与神秘术的结合。",
+    "ranks": [
+     "学徒技工",
+     "正式成员",
+     "小队长",
+     "执事",
+     "区域负责人",
+     "神前会议观察员"
+    ]
+   },
+   {
+    "id": "clergy",
+    "name": "神前神职团",
+    "desc": "眷者、大主教与神前会议体系；因罗塞尔大帝工业革命由工匠之神改名。",
+    "ranks": [
+     "助祭",
+     "司祭",
+     "主教",
+     "大主教"
+    ]
+   },
+   {
+    "id": "archive",
+    "name": "图纸与档案库",
+    "desc": "收藏机械图纸、专利记录与收容物数据。",
+    "ranks": [
+     "绘图员",
+     "校核员",
+     "保管员"
+    ]
+   },
+   {
+    "id": "charity",
+    "name": "技术工坊与夜校",
+    "desc": "为产业工人提供技能培训与救济。",
+    "ranks": [
+     "教员",
+     "负责人",
+     "理事"
+    ]
+   }
+  ],
+  "commissions": [
+   {
+    "name": "墓园的脚步声",
+    "desc": "北区墓园连续三夜有人听见掘土声。去看看。",
+    "type": "kill",
+    "target": "undead",
+    "count": 3,
+    "money": 90,
+    "rep": 8
+   },
+   {
+    "name": "失踪的巡夜人",
+    "desc": "一名巡夜人在码头附近失踪，只找回一盏熄灭的灯。",
+    "type": "collect_tag",
+    "target": "mystic",
+    "count": 2,
+    "money": 70,
+    "rep": 6
+   },
+   {
+    "name": "不眠的钟楼",
+    "desc": "钟楼在午夜自行敲响十三下。教会需要一份现场记录。",
+    "type": "interact",
+    "target": "tingen_manor",
+    "count": 1,
+    "money": 60,
+    "rep": 5
+   }
+  ],
+  "prayer_pose": "在胸口点三下，构成三角圣徽。",
+  "prayer_gesture": "steam"
+ },
+ {
+  "id": "church_lenburg_city_church_3",
+  "name": "永恒烈阳教堂",
+  "deity": "永恒烈阳",
+  "pathway": "pathway_sun",
+  "city": "伦堡",
+  "map_id": "lenburg_city",
+  "address": "伦堡，永恒烈阳教堂",
+  "dogma": [
+   "敬奉永恒烈阳",
+   "庇护信徒",
+   "记录并封存失控之物"
+  ],
+  "departments": [
+   {
+    "id": "sun_clergy",
+    "name": "烈阳圣职团",
+    "desc": "修习太阳途径的教会圣职者，以净化与光明驱散污秽；在鲁恩未获传教权。",
+    "ranks": [
+     "辅祭",
+     "正式成员",
+     "主祭",
+     "执事",
+     "教区主教",
+     "圣座代表"
+    ]
+   },
+   {
+    "id": "clergy",
+    "name": "神职人员",
+    "desc": "永恒烈阳教会礼仪体系，主导因蒂斯的信仰与黄金艺术。",
+    "ranks": [
+     "助祭",
+     "司祭",
+     "主教",
+     "大主教"
+    ]
+   },
+   {
+    "id": "archive",
+    "name": "圣典与艺术档案",
+    "desc": "保管太阳圣典、圣像与黄金艺术品图录。",
+    "ranks": [
+     "抄录员",
+     "修士",
+     "馆丞"
+    ]
+   },
+   {
+    "id": "charity",
+    "name": "日光慈善堂",
+    "desc": "救济孤儿与贫民的教会慈善机构。",
+    "ranks": [
+     "义工",
+     "干事",
+     "理事"
+    ]
+   }
+  ],
+  "commissions": [
+   {
+    "name": "墓园的脚步声",
+    "desc": "北区墓园连续三夜有人听见掘土声。去看看。",
+    "type": "kill",
+    "target": "undead",
+    "count": 3,
+    "money": 90,
+    "rep": 8
+   },
+   {
+    "name": "失踪的巡夜人",
+    "desc": "一名巡夜人在码头附近失踪，只找回一盏熄灭的灯。",
+    "type": "collect_tag",
+    "target": "mystic",
+    "count": 2,
+    "money": 70,
+    "rep": 6
+   },
+   {
+    "name": "不眠的钟楼",
+    "desc": "钟楼在午夜自行敲响十三下。教会需要一份现场记录。",
+    "type": "interact",
+    "target": "tingen_manor",
+    "count": 1,
+    "money": 60,
+    "rep": 5
+   }
+  ]
+ },
+ {
+  "id": "church_feynapotter_city_church_1",
+  "name": "大地母神大教堂",
+  "deity": "大地母神",
+  "pathway": "pathway_mother",
+  "city": "费内波特城",
+  "map_id": "feynapotter_city",
+  "address": "费内波特城，大地母神大教堂",
+  "dogma": [
+   "敬奉大地母神",
+   "庇护信徒",
+   "记录并封存失控之物"
+  ],
+  "departments": [
+   {
+    "id": "earth_blessed",
+    "name": "神恩者与神眷者",
+    "desc": "因外神影响分为神恩者（掌握母亲/月亮途径）与神眷者（非母月途径）；教宗谕令须至少一位神眷者副署方有效。",
+    "ranks": [
+     "见习修士",
+     "正式成员",
+     "受祝者",
+     "主祭",
+     "大主教",
+     "副署长老"
+    ]
+   },
+   {
+    "id": "clergy",
+    "name": "生命圣职团",
+    "desc": "宣扬生命伟大、丰收可喜，重视女性平等与生育神圣。",
+    "ranks": [
+     "助祭",
+     "司祭",
+     "主教",
+     "大主教"
+    ]
+   },
+   {
+    "id": "archive",
+    "name": "丰收典籍室",
+    "desc": "保存农时、草药与血族圣典记录。",
+    "ranks": [
+     "抄录员",
+     "修士",
+     "主事"
+    ]
+   },
+   {
+    "id": "charity",
+    "name": "丰穰施济会",
+    "desc": "向饥民分发粮食与接生救助。",
+    "ranks": [
+     "义工",
+     "干事",
+     "理事"
+    ]
+   }
+  ],
+  "commissions": [
+   {
+    "name": "墓园的脚步声",
+    "desc": "北区墓园连续三夜有人听见掘土声。去看看。",
+    "type": "kill",
+    "target": "undead",
+    "count": 3,
+    "money": 90,
+    "rep": 8
+   },
+   {
+    "name": "失踪的巡夜人",
+    "desc": "一名巡夜人在码头附近失踪，只找回一盏熄灭的灯。",
+    "type": "collect_tag",
+    "target": "mystic",
+    "count": 2,
+    "money": 70,
+    "rep": 6
+   },
+   {
+    "name": "不眠的钟楼",
+    "desc": "钟楼在午夜自行敲响十三下。教会需要一份现场记录。",
+    "type": "interact",
+    "target": "tingen_manor",
+    "count": 1,
+    "money": 60,
+    "rep": 5
+   }
+  ],
+  "prayer_pose": "双手十指交触、掌心虚含，摆在嘴鼻前。",
+  "prayer_gesture": "earth"
+ },
+ {
+  "id": "church_feynapotter_city_church_2",
+  "name": "战神教堂",
+  "deity": "战神",
+  "pathway": "pathway_giant",
+  "city": "费内波特城",
+  "map_id": "feynapotter_city",
+  "address": "费内波特城，战神教堂",
+  "dogma": [
+   "敬奉战神",
+   "庇护信徒",
+   "记录并封存失控之物"
+  ],
+  "departments": [
+   {
+    "id": "war_guard",
+    "name": "武装修会",
+    "desc": "战神教会高序列武装修会与神职护卫，多修习黄昏巨人途径；在弗萨克为唯一合法宗教。",
+    "ranks": [
+     "见习卫士",
+     "正式护卫",
+     "队长",
+     "执事",
+     "主教护卫长",
+     "黄昏巨殿守卫长"
+    ]
+   },
+   {
+    "id": "clergy",
+    "name": "神职人员",
+    "desc": "宗座「黄昏巨殿」位于圣密隆城外，掌控教会教阶。",
+    "ranks": [
+     "助祭",
+     "司祭",
+     "主教",
+     "大主教"
+    ]
+   },
+   {
+    "id": "archive",
+    "name": "战史与圣徽馆",
+    "desc": "保存军团战史、英灵名录与亵渎之战卷宗。",
+    "ranks": [
+     "抄录员",
+     "修士",
+     "主事"
+    ]
+   },
+   {
+    "id": "charity",
+    "name": "伤兵抚恤所",
+    "desc": "照料伤残老兵与阵亡者家属。",
+    "ranks": [
+     "义工",
+     "干事",
+     "理事"
+    ]
+   }
+  ],
+  "commissions": [
+   {
+    "name": "墓园的脚步声",
+    "desc": "北区墓园连续三夜有人听见掘土声。去看看。",
+    "type": "kill",
+    "target": "undead",
+    "count": 3,
+    "money": 90,
+    "rep": 8
+   },
+   {
+    "name": "失踪的巡夜人",
+    "desc": "一名巡夜人在码头附近失踪，只找回一盏熄灭的灯。",
+    "type": "collect_tag",
+    "target": "mystic",
+    "count": 2,
+    "money": 70,
+    "rep": 6
+   },
+   {
+    "name": "不眠的钟楼",
+    "desc": "钟楼在午夜自行敲响十三下。教会需要一份现场记录。",
+    "type": "interact",
+    "target": "tingen_manor",
+    "count": 1,
+    "money": 60,
+    "rep": 5
+   }
+  ]
+ },
+ {
+  "id": "church_feynapotter_city_church_3",
+  "name": "黑夜女神教堂",
+  "deity": "黑夜女神",
+  "pathway": "pathway_darkness",
+  "city": "费内波特城",
+  "map_id": "feynapotter_city",
+  "address": "费内波特城，黑夜女神教堂",
+  "dogma": [
+   "敬奉黑夜女神",
+   "庇护信徒",
+   "记录并封存失控之物"
+  ],
+  "departments": [
+   {
+    "id": "nighthawk",
+    "name": "值夜者",
+    "desc": "黑夜教会非凡者队伍，处理超凡事件、猎杀失控者与邪祟；红手套是其中的精英代称。",
+    "ranks": [
+     "正式队员",
+     "资深队员",
+     "小队长",
+     "执事",
+     "高级执事",
+     "红手套"
+    ]
+   },
+   {
+    "id": "clergy",
+    "name": "神职人员",
+    "desc": "主持弥撒、安魂与告解，安抚信徒；教宗之下设十三位大主教与九位高级执事。",
+    "ranks": [
+     "助祭",
+     "司祭",
+     "主教",
+     "大主教"
+    ]
+   },
+   {
+    "id": "archive",
+    "name": "档案与查尼斯门",
+    "desc": "保管封印物清单、案件卷宗与圣物库钥匙。",
+    "ranks": [
+     "抄录员",
+     "档案员",
+     "守档人"
+    ]
+   },
+   {
+    "id": "charity",
+    "name": "济贫与墓园修会",
+    "desc": "救济贫民、守护墓园，替教会收集民间异闻。",
+    "ranks": [
+     "义工",
+     "干事",
+     "理事"
+    ]
+   }
+  ],
+  "commissions": [
+   {
+    "name": "墓园的脚步声",
+    "desc": "北区墓园连续三夜有人听见掘土声。去看看。",
+    "type": "kill",
+    "target": "undead",
+    "count": 3,
+    "money": 90,
+    "rep": 8
+   },
+   {
+    "name": "失踪的巡夜人",
+    "desc": "一名巡夜人在码头附近失踪，只找回一盏熄灭的灯。",
+    "type": "collect_tag",
+    "target": "mystic",
+    "count": 2,
+    "money": 70,
+    "rep": 6
+   },
+   {
+    "name": "不眠的钟楼",
+    "desc": "钟楼在午夜自行敲响十三下。教会需要一份现场记录。",
+    "type": "interact",
+    "target": "tingen_manor",
+    "count": 1,
+    "money": 60,
+    "rep": 5
+   }
+  ],
+  "prayer_pose": "顺时针在胸口点四下，构成绯红之月。",
+  "prayer_gesture": "night"
+ },
+ {
+  "id": "church_sanctuary_winter",
+  "name": "凛冬·宁静教堂（圣堂·黑夜女神总部）",
+  "deity": "黑夜女神",
+  "pathway": "pathway_darkness",
+  "city": "凛冬郡",
+  "map_id": "winter_sanctuary",
+  "address": "鲁恩王国凛冬郡，宁静教堂圣域（俗称圣堂）",
+  "dogma": [
+   "隐秘归于黑夜",
+   "安魂与守护边界",
+   "教宗与十三位大主教共治"
+  ],
+  "prayer_pose": "顺时针在胸口点四下，构成绯红之月。",
+  "prayer_gesture": "night",
+  "departments": [
+   {
+    "id": "nighthawk",
+    "name": "值夜者",
+    "desc": "黑夜教会非凡者队伍，处理超凡事件、猎杀失控者与邪祟；红手套是其中的精英代称。",
+    "ranks": [
+     "正式队员",
+     "资深队员",
+     "小队长",
+     "执事",
+     "高级执事",
+     "红手套"
+    ]
+   },
+   {
+    "id": "clergy",
+    "name": "神职人员",
+    "desc": "主持弥撒、安魂与告解，安抚信徒；教宗之下设十三位大主教与九位高级执事。",
+    "ranks": [
+     "助祭",
+     "司祭",
+     "主教",
+     "大主教"
+    ]
+   },
+   {
+    "id": "archive",
+    "name": "档案与查尼斯门",
+    "desc": "保管封印物清单、案件卷宗与圣物库钥匙。",
+    "ranks": [
+     "抄录员",
+     "档案员",
+     "守档人"
+    ]
+   },
+   {
+    "id": "charity",
+    "name": "济贫与墓园修会",
+    "desc": "救济贫民、守护墓园，替教会收集民间异闻。",
+    "ranks": [
+     "义工",
+     "干事",
+     "理事"
+    ]
+   }
+  ],
+  "commissions": [
+   {
+    "name": "圣堂外门的不速之客",
+    "desc": "几名被邪神污染的不速之客在圣堂外徘徊，值夜者人手吃紧。",
+    "type": "kill",
+    "target": "cultist",
+    "count": 3,
+    "money": 140,
+    "rep": 8
+   },
+   {
+    "name": "凛冬雪夜安魂",
+    "desc": "陵园里出现了不安分的死者，替圣堂清理它们。",
+    "type": "kill",
+    "target": "undead",
+    "count": 4,
+    "money": 160,
+    "rep": 9
+   }
+  ]
+ },
+ {
+  "id": "church_storm_abyss_hq",
+  "name": "帕苏岛·风暴之渊大教堂（风暴教会总部）",
+  "deity": "风暴之主",
+  "pathway": "pathway_tyrant",
+  "city": "帕苏岛",
+  "map_id": "storm_abyss",
+  "address": "帕苏岛圣山，风暴之渊大教堂（风暴之主地上神国）",
+  "dogma": [
+   "风暴即审判",
+   "愤怒当场宣泄",
+   "大海只敬畏真正的勇者"
+  ],
+  "departments": [
+   {
+    "id": "punisher",
+    "name": "代罚者",
+    "desc": "风暴之主教会非凡者队伍。教义以风暴般的酷烈对待敌人，代主惩罚罪恶。",
+    "ranks": [
+     "新晋队员",
+     "资深代罚者",
+     "队长",
+     "执事",
+     "高级执事",
+     "枢机执事"
+    ]
+   },
+   {
+    "id": "clergy",
+    "name": "神职人员",
+    "desc": "宗教、枢机主教与教区大主教体系，海上水手与沿海城市的信仰支柱。",
+    "ranks": [
+     "助祭",
+     "司祭",
+     "主教",
+     "枢机主教"
+    ]
+   },
+   {
+    "id": "archive",
+    "name": "风暴圣典院",
+    "desc": "保管风暴教会典籍与海上灾祸记录。",
+    "ranks": [
+     "抄录员",
+     "修士",
+     "主事"
+    ]
+   },
+   {
+    "id": "charity",
+    "name": "海难济助会",
+    "desc": "救助落水者与港口贫民，募集船难抚恤。",
+    "ranks": [
+     "义工",
+     "干事",
+     "理事"
+    ]
+   }
+  ],
+  "commissions": [
+   {
+    "name": "海妖歌声与风暴狂徒",
+    "desc": "帕苏岛外礁盘踞着一批宣扬毁灭的狂信徒。",
+    "type": "kill",
+    "target": "cultist",
+    "count": 3,
+    "money": 160,
+    "rep": 9
+   },
+   {
+    "name": "深渊溺亡者的歌",
+    "desc": "码头水下有溺亡者爬上岸拖人下水。",
+    "type": "kill",
+    "target": "undead",
+    "count": 4,
+    "money": 170,
+    "rep": 10
+   }
+  ]
+ }
+]

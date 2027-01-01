@@ -1,0 +1,274 @@
+[
+ {
+  "id": "comp_anna",
+  "name": "安娜·韦尔",
+  "role": "占卜师",
+  "portrait": "npc_female",
+  "pathway": "pathway_fool",
+  "seq": 9,
+  "hp": 120,
+  "atk": 12,
+  "desc": "在廷根靠替人占卜糊口，收费不高，但从不替自己占卜。",
+  "likes": [],
+  "hire": 80,
+  "affinity": 10
+ },
+ {
+  "id": "comp_bill",
+  "name": "比尔·哈根",
+  "role": "退役警员",
+  "portrait": "npc_police",
+  "pathway": "",
+  "seq": 10,
+  "hp": 180,
+  "atk": 18,
+  "desc": "值夜者小队的前任巡警，枪法稳，酒量更稳。",
+  "likes": [
+   "ammo_normal"
+  ],
+  "hire": 120,
+  "affinity": 5
+ },
+ {
+  "id": "comp_lena",
+  "name": "蕾娜·克劳",
+  "role": "药剂学徒",
+  "portrait": "p_f_scholar",
+  "pathway": "pathway_spectator",
+  "seq": 9,
+  "hp": 100,
+  "atk": 9,
+  "desc": "总在调配台上睡着，醒来时药已经熬好了。",
+  "likes": [],
+  "hire": 90,
+  "affinity": 12
+ },
+ {
+  "id": "comp_old_tom",
+  "name": "老汤姆",
+  "role": "码头力夫",
+  "portrait": "p_m_worker",
+  "pathway": "",
+  "seq": 10,
+  "hp": 220,
+  "atk": 22,
+  "desc": "一个人能扛两袋煤，也能扛住两发子弹——后者他自己说的。",
+  "likes": [],
+  "hire": 70,
+  "affinity": 15
+ },
+ {
+  "id": "comp_irene",
+  "name": "艾琳·索恩",
+  "role": "记者",
+  "portrait": "p_f_rebel",
+  "pathway": "pathway_spectator",
+  "seq": 8,
+  "hp": 110,
+  "atk": 11,
+  "desc": "为了一手新闻，她敢闯进任何一间闹鬼的房子。",
+  "likes": [
+   "mat_book",
+   "collectible_painting"
+  ],
+  "hire": 150,
+  "affinity": 0
+ },
+ {
+  "id": "comp_father",
+  "name": "保罗神父",
+  "role": "黑夜教会执事",
+  "portrait": "p_m_priest",
+  "pathway": "pathway_darkness",
+  "seq": 8,
+  "hp": 150,
+  "atk": 14,
+  "desc": "温和、寡言，随身带着一小瓶圣水。",
+  "likes": [],
+  "hire": 200,
+  "affinity": 8
+ },
+ {
+  "id": "comp_mira",
+  "name": "米拉",
+  "role": "街头扒手",
+  "portrait": "npc_female",
+  "pathway": "pathway_error",
+  "seq": 9,
+  "hp": 105,
+  "atk": 13,
+  "desc": "她只偷富人的怀表，偶尔也偷穷人的晚饭。",
+  "likes": [],
+  "hire": 60,
+  "affinity": 0
+ },
+ {
+  "id": "comp_kane",
+  "name": "凯恩·莫里斯",
+  "role": "赏金猎人",
+  "portrait": "hunter_boss",
+  "pathway": "pathway_priest",
+  "seq": 7,
+  "hp": 200,
+  "atk": 24,
+  "desc": "只接两种委托：找人和找人算账。",
+  "likes": [
+   "ammo_hunter"
+  ],
+  "hire": 320,
+  "affinity": -5
+ },
+ {
+  "id": "comp_c_leonard",
+  "name": "伦纳德·米切尔",
+  "role": "塔罗会「星星」· 红手套前成员",
+  "portrait": "npc_leonard",
+  "pathway": "pathway_darkness",
+  "seq": 4,
+  "hp": 210,
+  "atk": 26,
+  "desc": "散漫随性的诗人气质，重情重义，身体里寄宿着偷盗者途径的老天使帕列斯。",
+  "likes": [
+   "item_c9c6ca93bf",
+   "mat_ee06ae8b1e"
+  ],
+  "hire": 980,
+  "affinity": 15
+ },
+ {
+  "id": "comp_c_audrey",
+  "name": "奥黛丽·霍尔",
+  "role": "塔罗会「正义」· 观众途径",
+  "portrait": "pc_f_noble",
+  "pathway": "pathway_spectator",
+  "seq": 4,
+  "hp": 180,
+  "atk": 24,
+  "desc": "出身霍尔家族的「贝克兰德最耀眼的宝石」，善良勇敢、洞察人心。",
+  "likes": [
+   "item_1f9c8cc858",
+   "item_7c654634e1"
+  ],
+  "hire": 760,
+  "affinity": 15
+ },
+ {
+  "id": "comp_c_alger",
+  "name": "阿尔杰·威尔逊",
+  "role": "塔罗会「倒吊人」· 水手途径",
+  "portrait": "pc_m_sailor",
+  "pathway": "pathway_tyrant",
+  "seq": 4,
+  "hp": 230,
+  "atk": 28,
+  "desc": "「幽蓝复仇者」号船长，风暴教会背景，精明老练、有野心。",
+  "likes": [
+   "item_4220d8b40b",
+   "mat_ee06ae8b1e"
+  ],
+  "hire": 1120,
+  "affinity": 15
+ },
+ {
+  "id": "comp_c_fors",
+  "name": "佛尔思·沃尔",
+  "role": "塔罗会「魔术师」· 门途径",
+  "portrait": "pc_f_noble",
+  "pathway": "pathway_door",
+  "seq": 4,
+  "hp": 165,
+  "atk": 25,
+  "desc": "贝克兰德小说家，带着莱曼诺的旅行笔记，虽有些拖延但在关键时刻极可靠。",
+  "likes": [
+   "item_7c654634e1",
+   "food_pie"
+  ],
+  "hire": 560,
+  "affinity": 15
+ },
+ {
+  "id": "comp_c_xiu",
+  "name": "休·迪尔查",
+  "role": "塔罗会「审判」· 仲裁人途径",
+  "portrait": "p_f_worker",
+  "pathway": "pathway_justiciar",
+  "seq": 4,
+  "hp": 200,
+  "atk": 27,
+  "desc": "身高一米五二却极讲义气的地下仲裁者，正义而执着，使一把阴冷之刃。",
+  "likes": [
+   "food_bread_white",
+   "mat_ee06ae8b1e"
+  ],
+  "hire": 540,
+  "affinity": 15
+ },
+ {
+  "id": "comp_c_emlyn",
+  "name": "埃姆林·怀特",
+  "role": "塔罗会「月亮」· 月亮途径",
+  "portrait": "pc_m_detective",
+  "pathway": "pathway_moon",
+  "seq": 4,
+  "hp": 225,
+  "atk": 28,
+  "desc": "高傲又单纯的血族巫师，痴迷人偶，因心魇蜡烛的暗示在大地母神教会当神父。",
+  "likes": [
+   "item_b3d3a48929",
+   "mat_ee06ae8b1e"
+  ],
+  "hire": 720,
+  "affinity": 15
+ },
+ {
+  "id": "comp_c_derrick",
+  "name": "戴里克·伯格",
+  "role": "塔罗会「太阳」· 太阳途径",
+  "portrait": "p_m_worker",
+  "pathway": "pathway_sun",
+  "seq": 4,
+  "hp": 235,
+  "atk": 26,
+  "desc": "白银城少年，纯真质朴而坚韧，立誓成为照亮神弃之地的太阳。",
+  "likes": [
+   "food_bread_white",
+   "item_3694640b09"
+  ],
+  "hire": 620,
+  "affinity": 15
+ },
+ {
+  "id": "comp_c_sharon",
+  "name": "莎伦",
+  "role": "玫瑰学派节制派 · 异种途径",
+  "portrait": "npc_female",
+  "pathway": "pathway_chained",
+  "seq": 5,
+  "hp": 195,
+  "atk": 25,
+  "desc": "沉默寡言、冷静克制，以极致的节制对抗被缚者途径的失控与欲望。",
+  "likes": [
+   "item_f9bebd1124",
+   "mat_ee06ae8b1e"
+  ],
+  "hire": 640,
+  "affinity": 15
+ },
+ {
+  "id": "comp_c_katarina",
+  "name": "嘉德丽雅",
+  "role": "塔罗会「隐者」· 隐者途径",
+  "portrait": "p_f_scholar",
+  "pathway": "pathway_hermit",
+  "seq": 4,
+  "hp": 180,
+  "atk": 27,
+  "desc": "星之上将，统领星星海盗团，神秘女王贝尔纳黛的养女，知识渊博。",
+  "likes": [
+   "item_7c654634e1",
+   "item_1f9c8cc858"
+  ],
+  "hire": 880,
+  "affinity": 15
+ }
+]

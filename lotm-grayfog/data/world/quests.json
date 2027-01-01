@@ -1,0 +1,1527 @@
+[
+ {
+  "id": "quest_main_01",
+  "type": "main",
+  "name": "灰雾中的邀请",
+  "region": "tingen",
+  "desc": "一封没有署名的信把你引向廷根的旧宅。信里只有一句话：『你已被看见。』",
+  "stages": [
+   {
+    "desc": "在廷根旧宅寻找线索",
+    "objective": {
+     "type": "interact",
+     "target": "tingen_manor",
+     "count": 1
+    }
+   },
+   {
+    "desc": "击败旧宅中的失控者",
+    "objective": {
+     "type": "kill",
+     "target": "enemy_lost_control",
+     "count": 1
+    }
+   },
+   {
+    "desc": "在占卜桌前进行第一次占卜",
+    "objective": {
+     "type": "action",
+     "target": "divination",
+     "count": 1
+    }
+   }
+  ],
+  "rewards": {
+   "money": 30,
+   "items": [
+    {
+     "id": "item_7c654634e1",
+     "count": 2
+    }
+   ],
+   "lore": [
+    "lore_divination_basic"
+   ]
+  },
+  "next": "quest_main_02"
+ },
+ {
+  "id": "quest_main_02",
+  "type": "main",
+  "name": "二十二条路",
+  "region": "tingen",
+  "desc": "老尼尔说，想活下去就得选一条途径。但他没说的是，途径也在挑选你。",
+  "stages": [
+   {
+    "desc": "收集任意一种序列 9 魔药的主材料",
+    "objective": {
+     "type": "collect_tag",
+     "target": "potion_material",
+     "count": 3
+    }
+   },
+   {
+    "desc": "调配并服下第一份魔药",
+    "objective": {
+     "type": "action",
+     "target": "drink_potion",
+     "count": 1
+    }
+   },
+   {
+    "desc": "以扮演消化至少 30% 的魔药",
+    "objective": {
+     "type": "digestion",
+     "target": "",
+     "count": 30
+    }
+   }
+  ],
+  "rewards": {
+   "money": 60,
+   "items": [
+    {
+     "id": "gear_d6119b812b",
+     "count": 1
+    }
+   ]
+  },
+  "next": "quest_main_03"
+ },
+ {
+  "id": "quest_main_03",
+  "type": "main",
+  "name": "贝克兰德的雾",
+  "region": "backlund",
+  "desc": "贝克兰德的雾里有东西在活动。警察厅需要一个人去看，而那个人最好不是警察。",
+  "stages": [
+   {
+    "desc": "前往贝克兰德东区",
+    "objective": {
+     "type": "zone",
+     "target": "backlund_east",
+     "count": 1
+    }
+   },
+   {
+    "desc": "调查三处异常",
+    "objective": {
+     "type": "interact",
+     "target": "anomaly",
+     "count": 3
+    }
+   },
+   {
+    "desc": "活着离开",
+    "objective": {
+     "type": "return",
+     "target": "backlund_west",
+     "count": 1
+    }
+   }
+  ],
+  "rewards": {
+   "money": 200,
+   "rep": {
+    "faction_police": 15
+   },
+   "items": [
+    {
+     "id": "gear_80b36aac8a",
+     "count": 1
+    }
+   ]
+  },
+  "next": "quest_main_04"
+ },
+ {
+  "id": "quest_side_dunn",
+  "type": "side",
+  "name": "队长的委托",
+  "region": "tingen",
+  "desc": "邓恩需要有人替他跑一趟码头，取一件不该被打开的木箱。",
+  "stages": [
+   {
+    "desc": "在码头取回木箱",
+    "objective": {
+     "type": "interact",
+     "target": "tingen_dock",
+     "count": 1
+    }
+   },
+   {
+    "desc": "把木箱交给邓恩",
+    "objective": {
+     "type": "talk",
+     "target": "npc_dunn",
+     "count": 1
+    }
+   }
+  ],
+  "rewards": {
+   "money": 25,
+   "rep": {
+    "faction_police": 8
+   }
+  },
+  "next": ""
+ },
+ {
+  "id": "quest_side_neil",
+  "type": "side",
+  "name": "老尼尔的婚礼基金",
+  "region": "tingen",
+  "desc": "老尼尔又想买一套昂贵的仪式材料。帮他凑钱，或者劝他放弃。",
+  "stages": [
+   {
+    "desc": "筹集 80 镑",
+    "objective": {
+     "type": "money",
+     "target": "",
+     "count": 80
+    }
+   },
+   {
+    "desc": "把钱交给老尼尔",
+    "objective": {
+     "type": "talk",
+     "target": "npc_old_neil",
+     "count": 1
+    }
+   }
+  ],
+  "rewards": {
+   "rep": {
+    "faction_police": 10
+   },
+   "items": [
+    {
+     "id": "book_93f1935186",
+     "count": 1
+    }
+   ]
+  },
+  "next": ""
+ },
+ {
+  "id": "quest_side_azik",
+  "type": "side",
+  "name": "失落的讲义",
+  "region": "tingen",
+  "desc": "阿兹克先生忘记了自己把讲义放在哪里。他似乎经常忘记事情。",
+  "stages": [
+   {
+    "desc": "在图书馆找到讲义",
+    "objective": {
+     "type": "interact",
+     "target": "tingen_library",
+     "count": 1
+    }
+   },
+   {
+    "desc": "交还讲义",
+    "objective": {
+     "type": "talk",
+     "target": "npc_azik",
+     "count": 1
+    }
+   }
+  ],
+  "rewards": {
+   "money": 20,
+   "lore": [
+    "lore_roselle_diary"
+   ]
+  },
+  "next": ""
+ },
+ {
+  "id": "quest_side_audrey",
+  "type": "side",
+  "name": "心理诊所的访客",
+  "region": "backlund",
+  "desc": "奥黛丽想研究「恐惧」在普通人身上的形状。她需要一些真实的样本。",
+  "stages": [
+   {
+    "desc": "收集 3 份恐惧样本（击败敌人掉落）",
+    "objective": {
+     "type": "kill",
+     "target": "any",
+     "count": 3
+    }
+   },
+   {
+    "desc": "回到奥黛丽的诊所",
+    "objective": {
+     "type": "talk",
+     "target": "npc_audrey",
+     "count": 1
+    }
+   }
+  ],
+  "rewards": {
+   "money": 80,
+   "rep": {
+    "faction_tarot": 10
+   }
+  },
+  "next": ""
+ },
+ {
+  "id": "quest_side_alger",
+  "type": "side",
+  "name": "危险的航线",
+  "region": "bayam",
+  "desc": "阿尔杰需要一张海图，而那张海图在一位死人身上。",
+  "stages": [
+   {
+    "desc": "在拜亚姆墓园找到海图",
+    "objective": {
+     "type": "interact",
+     "target": "bayam_graveyard",
+     "count": 1
+    }
+   },
+   {
+    "desc": "交给阿尔杰",
+    "objective": {
+     "type": "talk",
+     "target": "npc_alger",
+     "count": 1
+    }
+   }
+  ],
+  "rewards": {
+   "money": 120,
+   "rep": {
+    "faction_sea": 12
+   }
+  },
+  "next": ""
+ },
+ {
+  "id": "quest_dynamic_01",
+  "type": "dynamic",
+  "name": "失踪的送奶工",
+  "region": "any",
+  "desc": "清晨的牛奶没有人送。邻居说他昨晚听见了水声。",
+  "stages": [
+   {
+    "desc": "调查送奶工的路线",
+    "objective": {
+     "type": "interact",
+     "target": "anomaly",
+     "count": 2
+    }
+   },
+   {
+    "desc": "找到他，或者找到他剩下的部分",
+    "objective": {
+     "type": "kill",
+     "target": "any",
+     "count": 1
+    }
+   }
+  ],
+  "rewards": {
+   "money": 40,
+   "rep": {
+    "faction_police": 5
+   }
+  },
+  "next": ""
+ },
+ {
+  "id": "quest_dynamic_02",
+  "type": "dynamic",
+  "name": "夜半的钟声",
+  "region": "any",
+  "desc": "教堂的钟在凌晨三点响了七下。神父说钟绳已经断了三年。",
+  "stages": [
+   {
+    "desc": "在夜间进入教堂",
+    "objective": {
+     "type": "zone",
+     "target": "church",
+     "count": 1
+    }
+   },
+   {
+    "desc": "处理钟楼里的东西",
+    "objective": {
+     "type": "kill",
+     "target": "undead",
+     "count": 2
+    }
+   }
+  ],
+  "rewards": {
+   "money": 60,
+   "items": [
+    {
+     "id": "item_b3d3a48929",
+     "count": 2
+    }
+   ]
+  },
+  "next": ""
+ },
+ {
+  "id": "quest_vigil_antigonus",
+  "type": "side",
+  "name": "安提哥努斯笔记案",
+  "region": "tingen",
+  "giver": "npc_dunn",
+  "church": "church_night_tingen",
+  "desc": "一本不该存在的家族笔记在廷根流转，读过它的人开始做同一个梦。",
+  "stages": [
+   {
+    "desc": "在旧宅找到笔记的残页",
+    "objective": {
+     "type": "interact",
+     "target": "tingen_manor",
+     "count": 1
+    }
+   },
+   {
+    "desc": "清除被笔记吸引来的灵体",
+    "objective": {
+     "type": "kill",
+     "target": "wraith",
+     "count": 2
+    }
+   }
+  ],
+  "rewards": {
+   "money": 120,
+   "rep": 10,
+   "items": [
+    {
+     "id": "ammo_silver",
+     "count": 8
+    }
+   ],
+   "lore": [
+    "lore_divination_basic"
+   ]
+  },
+  "next": ""
+ },
+ {
+  "id": "quest_vigil_eliot",
+  "type": "side",
+  "name": "艾略特绑架案",
+  "region": "tingen",
+  "giver": "npc_daly",
+  "church": "church_night_tingen",
+  "desc": "富商之子艾略特失踪，绑匪留下的信纸上有淡淡的安眠药味。",
+  "stages": [
+   {
+    "desc": "在码头找到绑匪的落脚点",
+    "objective": {
+     "type": "interact",
+     "target": "tingen_dock",
+     "count": 1
+    }
+   },
+   {
+    "desc": "制服看守的邪教徒",
+    "objective": {
+     "type": "kill",
+     "target": "cultist",
+     "count": 2
+    }
+   }
+  ],
+  "rewards": {
+   "money": 100,
+   "rep": 10,
+   "items": [
+    {
+     "id": "ammo_normal",
+     "count": 12
+    }
+   ],
+   "lore": []
+  },
+  "next": ""
+ },
+ {
+  "id": "quest_vigil_ramud",
+  "type": "side",
+  "name": "拉姆德小镇驱邪",
+  "region": "tingen",
+  "giver": "npc_frye",
+  "church": "church_night_tingen",
+  "desc": "郊外小镇的教堂连续三夜传出哭声，神父已经不敢开门。",
+  "stages": [
+   {
+    "desc": "调查小镇教堂的异常",
+    "objective": {
+     "type": "interact",
+     "target": "tingen_church",
+     "count": 1
+    }
+   },
+   {
+    "desc": "净化盘踞的怨灵",
+    "objective": {
+     "type": "kill",
+     "target": "wraith",
+     "count": 3
+    }
+   }
+  ],
+  "rewards": {
+   "money": 110,
+   "rep": 10,
+   "items": [
+    {
+     "id": "ammo_holy",
+     "count": 6
+    }
+   ],
+   "lore": [
+    "lore_loss_control"
+   ]
+  },
+  "next": ""
+ },
+ {
+  "id": "quest_vigil_clover",
+  "type": "side",
+  "name": "苜蓿号惨案",
+  "region": "tingen",
+  "giver": "npc_leonard",
+  "church": "church_night_tingen",
+  "desc": "苜蓿号靠岸时船上没有活人，只有一个还在响的留声机。",
+  "stages": [
+   {
+    "desc": "登上苜蓿号检查现场",
+    "objective": {
+     "type": "interact",
+     "target": "tingen_dock",
+     "count": 1
+    }
+   },
+   {
+    "desc": "清理船上的食尸鬼",
+    "objective": {
+     "type": "kill",
+     "target": "docker_ghoul",
+     "count": 3
+    }
+   }
+  ],
+  "rewards": {
+   "money": 130,
+   "rep": 10,
+   "items": [
+    {
+     "id": "ammo_silver",
+     "count": 10
+    }
+   ],
+   "lore": []
+  },
+  "next": ""
+ },
+ {
+  "id": "quest_vigil_sharon",
+  "type": "side",
+  "name": "雪伦夫人案",
+  "region": "tingen",
+  "giver": "npc_daly",
+  "church": "church_night_tingen",
+  "desc": "社交圈里那位永远得体的寡妇，镜子中却没有活人的影子。",
+  "stages": [
+   {
+    "desc": "搜集雪伦夫人的证据",
+    "objective": {
+     "type": "interact",
+     "target": "tingen_manor",
+     "count": 1
+    }
+   },
+   {
+    "desc": "击败雪伦夫人",
+    "objective": {
+     "type": "kill",
+     "target": "sharon_lady",
+     "count": 1
+    }
+   }
+  ],
+  "rewards": {
+   "money": 220,
+   "rep": 10,
+   "items": [
+    {
+     "id": "artifact_fragment",
+     "count": 2
+    }
+   ],
+   "lore": []
+  },
+  "next": "quest_vigil_child"
+ },
+ {
+  "id": "quest_vigil_child",
+  "type": "side",
+  "name": "邪神子嗣降临",
+  "region": "tingen",
+  "giver": "npc_dunn",
+  "church": "church_night_tingen",
+  "desc": "因斯·赞格威尔在廷根地下布置了降临仪式。必须在钟声敲响前阻止他。",
+  "stages": [
+   {
+    "desc": "闯入地下仪式场",
+    "objective": {
+     "type": "interact",
+     "target": "tingen_manor",
+     "count": 1
+    }
+   },
+   {
+    "desc": "击败因斯·赞格威尔",
+    "objective": {
+     "type": "kill",
+     "target": "ins_zangwill",
+     "count": 1
+    }
+   },
+   {
+    "desc": "终结邪神子嗣",
+    "objective": {
+     "type": "kill",
+     "target": "divine_child",
+     "count": 1
+    }
+   }
+  ],
+  "rewards": {
+   "money": 600,
+   "rep": 10,
+   "items": [
+    {
+     "id": "artifact_fragment",
+     "count": 5
+    },
+    {
+     "id": "ammo_holy",
+     "count": 12
+    }
+   ],
+   "lore": []
+  },
+  "next": ""
+ },
+ {
+  "id": "quest_east_01",
+  "type": "side",
+  "name": "河底钟声·一",
+  "region": "tingen_east",
+  "giver": "npc_roy",
+  "faction": "faction_punisher",
+  "desc": "东区码头连续三夜有人听见河底钟响，随后失踪。代罚者执事罗伊要你先去确认声音的来源。",
+  "stages": [
+   {
+    "desc": "前往东区码头，查看系缆桩上的水痕",
+    "objective": {
+     "type": "interact",
+     "target": "tingen_east_dock",
+     "count": 1
+    }
+   },
+   {
+    "desc": "清理从水里爬上来的溺亡者",
+    "objective": {
+     "type": "kill",
+     "target": "river_wraith",
+     "count": 3
+    }
+   }
+  ],
+  "rewards": {
+   "money": 140,
+   "rep": 10,
+   "items": [
+    {
+     "id": "ammo_silver",
+     "count": 10
+    },
+    {
+     "id": "item_f9bebd1124",
+     "count": 2
+    }
+   ],
+   "lore": [
+    "lore_spirit_world"
+   ]
+  },
+  "next": "quest_east_02"
+ },
+ {
+  "id": "quest_east_02",
+  "type": "side",
+  "name": "河底钟声·二",
+  "region": "tingen_east",
+  "giver": "npc_roy",
+  "faction": "faction_punisher",
+  "desc": "钟声来自七号仓库地下。风暴狂信徒正在往水里搬运什么东西，罗伊要你截住他们。",
+  "stages": [
+   {
+    "desc": "潜入七号仓库，找到向河底运货的入口",
+    "objective": {
+     "type": "interact",
+     "target": "tingen_east_warehouse",
+     "count": 1
+    }
+   },
+   {
+    "desc": "击退风暴狂信徒",
+    "objective": {
+     "type": "kill",
+     "target": "storm_zealot",
+     "count": 2
+    }
+   }
+  ],
+  "rewards": {
+   "money": 200,
+   "rep": 12,
+   "items": [
+    {
+     "id": "gear_dock_coat",
+     "count": 1
+    },
+    {
+     "id": "ammo_holy",
+     "count": 8
+    }
+   ],
+   "lore": [
+    "lore_official_beyonders"
+   ]
+  },
+  "next": "quest_east_03"
+ },
+ {
+  "id": "quest_east_03",
+  "type": "side",
+  "name": "河底钟声·三",
+  "region": "tingen_east",
+  "giver": "npc_roy",
+  "faction": "faction_punisher",
+  "desc": "钟舌在河底枢机的胸腔里。把它取出来，钟声才会停。",
+  "stages": [
+   {
+    "desc": "在码头尽头击败河底枢机",
+    "objective": {
+     "type": "kill",
+     "target": "river_cardinal",
+     "count": 1
+    }
+   },
+   {
+    "desc": "回到系缆桩，把钟舌沉回河底",
+    "objective": {
+     "type": "interact",
+     "target": "tingen_east_dock",
+     "count": 1
+    }
+   }
+  ],
+  "rewards": {
+   "money": 360,
+   "rep": 20,
+   "items": [
+    {
+     "id": "acc_bell_charm",
+     "count": 1
+    },
+    {
+     "id": "mat_river_bell",
+     "count": 1
+    }
+   ],
+   "lore": []
+  },
+  "next": ""
+ },
+ {
+  "id": "quest_east_salt",
+  "type": "side",
+  "name": "老引航员的最后一趟",
+  "region": "tingen_east",
+  "giver": "npc_old_salt",
+  "desc": "老盐坚持说七号仓库下面有东西。他不肯下水，但愿意出钱请你替他看一眼。",
+  "stages": [
+   {
+    "desc": "清理仓库外围的血肉爬行者",
+    "objective": {
+     "type": "kill",
+     "target": "flesh_crawler",
+     "count": 2
+    }
+   },
+   {
+    "desc": "在七号仓库找到被水泡胀的引航员日志",
+    "objective": {
+     "type": "interact",
+     "target": "tingen_east_warehouse",
+     "count": 1
+    }
+   }
+  ],
+  "rewards": {
+   "money": 120,
+   "items": [
+    {
+     "id": "quest_river_log",
+     "count": 1
+    },
+    {
+     "id": "item_a823ba1536",
+     "count": 2
+    }
+   ],
+   "lore": []
+  },
+  "next": ""
+ },
+ {
+  "id": "quest_east_fish",
+  "type": "side",
+  "name": "鱼市不再开口",
+  "region": "tingen_east",
+  "giver": "npc_fish_aunt",
+  "desc": "鱼市的鱼一夜之间都不开口。阿婆说，是唱诗班又出来了。",
+  "stages": [
+   {
+    "desc": "驱散在鱼市附近游荡的溺亡唱诗班",
+    "objective": {
+     "type": "kill",
+     "target": "drowned_choir",
+     "count": 2
+    }
+   }
+  ],
+  "rewards": {
+   "money": 90,
+   "items": [
+    {
+     "id": "item_f9bebd1124",
+     "count": 2
+    },
+    {
+     "id": "ammo_normal",
+     "count": 12
+    }
+   ],
+   "lore": []
+  },
+  "next": ""
+ },
+ {
+  "id": "quest_dream_01",
+  "type": "side",
+  "name": "梦境的邀请",
+  "region": "tingen",
+  "desc": "有些门只在半睡半醒时打开。既然它把你拖了进去，就从里面带点东西回来。",
+  "stages": [
+   {
+    "desc": "被拖入一次梦境或异空间",
+    "objective": {
+     "type": "action",
+     "target": "domain_enter",
+     "count": 1
+    }
+   },
+   {
+    "desc": "击碎梦境中的首领投影",
+    "objective": {
+     "type": "action",
+     "target": "domain_clear",
+     "count": 1
+    }
+   },
+   {
+    "desc": "从梦境锚点返回现实",
+    "objective": {
+     "type": "action",
+     "target": "domain_leave",
+     "count": 1
+    }
+   }
+  ],
+  "rewards": {
+   "money": 180,
+   "items": [
+    {
+     "id": "item_7c654634e1",
+     "count": 2
+    }
+   ],
+   "lore": [
+    "lore_divination_basic"
+   ]
+  },
+  "next": "quest_dream_02"
+ },
+ {
+  "id": "quest_dream_02",
+  "type": "side",
+  "name": "灰雾里的回声",
+  "region": "loen",
+  "desc": "第一次是意外，第三次就是规律。灰雾在借你的眼睛看那些梦。",
+  "stages": [
+   {
+    "desc": "再击碎 3 个梦境首领投影",
+    "objective": {
+     "type": "action",
+     "target": "domain_clear",
+     "count": 3
+    }
+   }
+  ],
+  "rewards": {
+   "money": 420,
+   "items": [
+    {
+     "id": "item_7c654634e1",
+     "count": 4
+    }
+   ],
+   "lore": [
+    "lore_divination_basic"
+   ]
+  }
+ },
+ {
+  "id": "quest_main_04",
+  "name": "七位正神",
+  "type": "main",
+  "region": "backlund",
+  "giver": "值夜者档案室",
+  "desc": "贝克兰德的雾里不止有怪物，还有神。档案室要你去圣赛琳娜大教堂，确认七位正神的名字仍被正确记录。",
+  "stages": [
+   {
+    "desc": "前往贝克兰德北区的圣赛琳娜大教堂",
+    "objective": {
+     "type": "zone",
+     "target": "st_selena_cathedral",
+     "count": 1
+    }
+   },
+   {
+    "desc": "在圣赛琳娜祭坛前查看七位正神的铭文",
+    "objective": {
+     "type": "interact",
+     "target": "selena_altar",
+     "count": 1
+    }
+   },
+   {
+    "desc": "向一位正神祈祷，确认祂仍在聆听",
+    "objective": {
+     "type": "action",
+     "target": "pray",
+     "count": 1
+    }
+   }
+  ],
+  "rewards": {
+   "money": 160,
+   "rep": 8,
+   "items": [
+    {
+     "id": "ammo_holy",
+     "count": 6
+    },
+    {
+     "id": "ammo_hunter",
+     "count": 4
+    }
+   ],
+   "lore": [
+    "lore_pathway_darkness"
+   ]
+  },
+  "next": "quest_main_05"
+ },
+ {
+  "id": "quest_main_05",
+  "name": "圣赛琳娜的夜",
+  "type": "main",
+  "region": "backlund",
+  "giver": "圣赛琳娜大教堂",
+  "desc": "地下墓室的铁栅被人从里面推开。守夜人已经死了很多年，可他的灯还在走廊里移动。",
+  "stages": [
+   {
+    "desc": "调查地下墓室入口的抓痕",
+    "objective": {
+     "type": "interact",
+     "target": "cathedral_crypt",
+     "count": 1
+    }
+   },
+   {
+    "desc": "击败圣赛琳娜的守夜人",
+    "objective": {
+     "type": "kill",
+     "target": "cathedral_watcher",
+     "count": 1
+    }
+   },
+   {
+    "desc": "把守夜人的灯放回祭坛",
+    "objective": {
+     "type": "interact",
+     "target": "selena_altar",
+     "count": 1
+    }
+   }
+  ],
+  "rewards": {
+   "money": 320,
+   "rep": 12,
+   "items": [
+    {
+     "id": "ammo_holy",
+     "count": 8
+    },
+    {
+     "id": "ammo_hunter",
+     "count": 8
+    }
+   ],
+   "lore": [
+    "lore_spirit_world"
+   ]
+  },
+  "next": "quest_main_06"
+ },
+ {
+  "id": "quest_main_06",
+  "name": "神降",
+  "type": "main",
+  "region": "backlund",
+  "giver": "告解室里的空白",
+  "desc": "告解室的帘子后面没有神父。你坐下时，帘子另一侧响起了呼吸声。",
+  "stages": [
+   {
+    "desc": "进入告解室，听清帘子后的声音",
+    "objective": {
+     "type": "interact",
+     "target": "cathedral_oracle",
+     "count": 1
+    }
+   },
+   {
+    "desc": "在神性注视下保住自己的意识",
+    "objective": {
+     "type": "action",
+     "target": "survive_vision",
+     "count": 1
+    }
+   },
+   {
+    "desc": "活着回到贝克兰德西区",
+    "objective": {
+     "type": "zone",
+     "target": "backlund_west",
+     "count": 1
+    }
+   }
+  ],
+  "rewards": {
+   "money": 450,
+   "rep": 15,
+   "items": [
+    {
+     "id": "ammo_holy",
+     "count": 10
+    },
+    {
+     "id": "ammo_hunter",
+     "count": 10
+    }
+   ],
+   "lore": [
+    "lore_roselle_diary"
+   ]
+  },
+  "next": "quest_main_07"
+ },
+ {
+  "id": "quest_main_07",
+  "name": "门后的国度",
+  "type": "main",
+  "region": "any",
+  "giver": "灰雾中的回声",
+  "desc": "七位正神的名字被重新记录，但地图上还有四座城市在雾里发光。去看一眼，确认这个世界仍然完整。",
+  "stages": [
+   {
+    "desc": "抵达因蒂斯的特里尔",
+    "objective": {
+     "type": "zone",
+     "target": "constantin",
+     "count": 1
+    }
+   },
+   {
+    "desc": "抵达特里尔旧城",
+    "objective": {
+     "type": "zone",
+     "target": "trier",
+     "count": 1
+    }
+   },
+   {
+    "desc": "抵达拜亚姆港",
+    "objective": {
+     "type": "zone",
+     "target": "bayam_port",
+     "count": 1
+    }
+   },
+   {
+    "desc": "抵达普利兹港",
+    "objective": {
+     "type": "zone",
+     "target": "pridemoor",
+     "count": 1
+    }
+   }
+  ],
+  "rewards": {
+   "money": 700,
+   "rep": 20,
+   "items": [
+    {
+     "id": "ammo_holy",
+     "count": 12
+    },
+    {
+     "id": "ammo_hunter",
+     "count": 12
+    }
+   ],
+   "lore": [
+    "lore_roselle_diary"
+   ]
+  },
+  "next": "quest_main_08"
+ },
+ {
+  "id": "quest_main_08",
+  "name": "贝克兰德的隐秘聚会",
+  "type": "main",
+  "region": "backlund",
+  "giver": "艾辛格的线人",
+  "desc": "蒸汽与浓雾之下，非凡者聚会在废弃庄园的地下室里秘密进行。线人递来一封没有署名的请柬。",
+  "stages": [
+   {
+    "desc": "前往贝克兰德西区（地图 M → 重要城市 → 贝克兰德西区，或直接旅行）",
+    "guide": "打开地图 M，在「重要城市」列表找到贝克兰德西区点「前往」。固定城市内没有游荡怪物，放心赶路。",
+    "objective": {
+     "type": "zone",
+     "target": "backlund_west",
+     "count": 1
+    }
+   },
+   {
+    "desc": "调查西区庄园里的聚会暗号（靠近「聚会/庄园」标记点按交互 E）",
+    "guide": "在地图小圆点中找到庄园/线索图标，摇杆走过去点「交互」。",
+    "objective": {
+     "type": "interact",
+     "target": "backlund_west_manor",
+     "count": 1
+    }
+   },
+   {
+    "desc": "在聚会前用「占卜」确认今晚的危险（打开占卜面板做一次任意占卜）",
+    "guide": "点底部/侧面面板栏的「占卜」，选灵摆或星灵体，点「开始占卜」。占卜成功或反噬都算完成仪式。",
+    "objective": {
+     "type": "action",
+     "target": "divination",
+     "count": 1
+    }
+   }
+  ],
+  "rewards": {
+   "money": 420,
+   "rep": 15,
+   "items": [
+    {
+     "id": "ammo_holy",
+     "count": 16
+    },
+    {
+     "id": "ammo_silver",
+     "count": 2
+    }
+   ]
+  },
+  "next": "quest_main_09"
+ },
+ {
+  "id": "quest_main_09",
+  "name": "迷雾海的南大陆航线",
+  "type": "main",
+  "region": "bayam",
+  "giver": "阿尔杰",
+  "desc": "罗思德群岛的季风里混着血腥味。阿尔杰在信中提到拜亚姆港的仓库区，最近总有人在深夜听见不属于人类的祈祷声。",
+  "stages": [
+   {
+    "desc": "先抵达普利兹港搭乘航线（地图 M 旅行至普利兹港）",
+    "guide": "普利兹港是鲁恩重要港口，固定地图安全无野怪。",
+    "objective": {
+     "type": "zone",
+     "target": "pridemoor",
+     "count": 1
+    }
+   },
+   {
+    "desc": "抵达拜亚姆港（继续地图 M 前往拜亚姆港）",
+    "guide": "在地图列表切到拜亚姆港点「前往」，进入拜亚姆港区域即完成。",
+    "objective": {
+     "type": "zone",
+     "target": "bayam_port",
+     "count": 1
+    }
+   },
+   {
+    "desc": "调查拜亚姆港仓库区的异常祈祷声（靠近「仓库」交互点按交互）",
+    "guide": "找到名称含「仓库」的交互点（bayam_warehouse），走近按交互推进调查。",
+    "objective": {
+     "type": "interact",
+     "target": "bayam_warehouse",
+     "count": 1
+    }
+   },
+   {
+    "desc": "击败「邪神子嗣」：前往城中红色凶兆线索点，选择拉入梦境或原地迎战",
+    "guide": "地图上红色旋转法阵标记就是「凶兆」点。走近交互后可花 20 灵性拉入梦境，或原地开打；击杀邪神子嗣即过。",
+    "objective": {
+     "type": "kill",
+     "target": "divine_child",
+     "count": 1
+    }
+   }
+  ],
+  "rewards": {
+   "money": 760,
+   "rep": 20,
+   "items": [
+    {
+     "id": "ammo_hunter",
+     "count": 24
+    },
+    {
+     "id": "ammo_exorcism",
+     "count": 20
+    }
+   ]
+  },
+  "next": "quest_main_10"
+ },
+ {
+  "id": "quest_main_10",
+  "name": "白银城与神弃之地",
+  "type": "main",
+  "region": "forsaken_land",
+  "giver": "戴里克",
+  "desc": "闪电撕开的短暂白昼里，白银城的巨石城墙沉默矗立。这座困在神弃之地两千多年的城市，正在寻找通向外界的门。",
+  "stages": [
+   {
+    "desc": "抵达神弃之地的白银城（地图 M 前往「白银城」）",
+    "guide": "在地图列表里找到「白银城」。白银城是固定地图，城内与教堂周边不会刷怪。",
+    "objective": {
+     "type": "zone",
+     "target": "white_river",
+     "count": 1
+    }
+   },
+   {
+    "desc": "拜访白银城六人议事团大厅（靠近交互点按交互）",
+    "guide": "走到标记为「六人议事团大厅」的交互点按交互，与长老们交谈。",
+    "objective": {
+     "type": "interact",
+     "target": "white_river_p6",
+     "count": 1
+    }
+   },
+   {
+    "desc": "在教堂向神明祈祷，祈求黑夜与白昼的指引（教堂面板 → 向七位正神祈祷）",
+    "guide": "走进任一教堂安全圈（图标教堂），或打开教堂面板点「向七位正神祈祷」。祈祷消耗 10 灵性。",
+    "objective": {
+     "type": "action",
+     "target": "pray",
+     "count": 1
+    }
+   },
+   {
+    "desc": "出城进入随机荒野猎杀 3 只魔物（荒野才有刷野；强度可在地图面板调）",
+    "guide": "在地图面板点「出城（进入随机郊外）」，击杀 3 只怪物。觉得太危险就把郊外刷野强度改成「稀疏」。",
+    "objective": {
+     "type": "kill",
+     "target": "any",
+     "count": 3
+    }
+   }
+  ],
+  "rewards": {
+   "money": 980,
+   "rep": 25,
+   "items": [
+    {
+     "id": "mat_divinity_shard",
+     "count": 2
+    },
+    {
+     "id": "ammo_holy",
+     "count": 30
+    }
+   ]
+  },
+  "next": "quest_main_11"
+ },
+ {
+  "id": "quest_main_11",
+  "name": "魔药的扮演与消化",
+  "type": "main",
+  "region": "backlund",
+  "giver": "值夜者教官",
+  "desc": "「魔药的关键不是掌握，是消化；不是挖掘，是扮演。」只有贴合序列的扮演守则，才能真正把非凡特性变成自己的力量。",
+  "stages": [
+   {
+    "desc": "通过扮演把当前魔药消化度提升到 60%（击杀、研究、占卜、探索均推进扮演）",
+    "guide": "当前魔药消化度在左上角角色面板可见。随着消化度上升，本序列技能的威力、范围也会提升！",
+    "objective": {
+     "type": "digestion",
+     "target": "",
+     "count": 60
+    }
+   },
+   {
+    "desc": "完成一次委托行动（行动面板发起 mission 委托并打赢撤离）",
+    "guide": "在城镇的行动委托 NPC 或面板选择清剿委托进入独立战斗地图，打完目标波次结算。",
+    "objective": {
+     "type": "action",
+     "target": "mission",
+     "count": 1
+    }
+   },
+   {
+    "desc": "主动开启一次梦境/异空间领域战斗（对凶兆首领使用「拉入梦境」）",
+    "guide": "找任意城市的红色「凶兆」标记，选「拉入梦境决战」。本序列技能记得在底部「技能组」按钮翻页。",
+    "objective": {
+     "type": "action",
+     "target": "domain_enter",
+     "count": 1
+    }
+   }
+  ],
+  "rewards": {
+   "money": 1100,
+   "rep": 30,
+   "items": [
+    {
+     "id": "mat_divinity_shard",
+     "count": 2
+    }
+   ]
+  },
+  "next": "quest_main_12"
+ },
+ {
+  "id": "quest_main_12",
+  "name": "九大源质的回响",
+  "type": "main",
+  "region": "loen",
+  "giver": "灰雾之上的低语",
+  "desc": "源堡、混沌海、永暗之河、母巢、知识荒野、暗影世界、失序之国、灾祸之城、光之钥——九大源质正在世界的背面缓缓搏动。",
+  "stages": [
+   {
+    "desc": "凝聚至少 1 个源质的印记（打开「神性与源质」面板 → 源质 → 进入源质挑战守卫）",
+    "guide": "源质卡上有专属场景图与说明。满足序列与神性碎片条件后点「进入源质」，打赢源质守卫即可凝聚印记。",
+    "objective": {
+     "type": "sefirah",
+     "target": "",
+     "count": 1
+    }
+   },
+   {
+    "desc": "击败一名源质守卫（首次凝聚或再次挑战均可计数）",
+    "guide": "若上一步已在领域里击败守卫，此步会直接完成或再挑战一次即可。",
+    "objective": {
+     "type": "kill",
+     "target": "enemy_source_guardian",
+     "count": 1
+    }
+   },
+   {
+    "desc": "用占卜探知源质的方位与代价（占卜面板做一次任意占卜）",
+    "guide": "打开「占卜」面板执行一次占卜。源质印记会提供专属被动加成与「源质·权柄」主动技能。",
+    "objective": {
+     "type": "action",
+     "target": "divination",
+     "count": 1
+    }
+   }
+  ],
+  "rewards": {
+   "money": 1600,
+   "rep": 40,
+   "items": [
+    {
+     "id": "mat_divinity_shard",
+     "count": 4
+    }
+   ]
+  },
+  "next": "quest_main_13"
+ },
+ {
+  "id": "quest_main_13",
+  "name": "登神长阶：神位空悬",
+  "type": "main",
+  "region": "loen",
+  "giver": "亵渎石板残页",
+  "desc": "序列 0 不是终点。容纳唯一性、执掌权柄，或直面现存的神明并将祂拉下王座——成神仪式需要的正是这样的壮举。",
+  "stages": [
+   {
+    "desc": "掌握至少 1 份「唯一性」（击杀真神、弑神夺取或高级特性探索）",
+    "guide": "唯一性条目可在途径面板与神性面板查看。真神陨落后其唯一性会落入你的手中。",
+    "objective": {
+     "type": "uniqueness",
+     "target": "",
+     "count": 1
+    }
+   },
+   {
+    "desc": "在教堂或圣所觐见并弑杀一位真神投影（神性面板 → 觐见·弑神）",
+    "guide": "去任一教堂进入神性面板选一位神明点「觐见·弑神」（需 3 神性碎片与实力门槛），在神国里击败祂。",
+    "objective": {
+     "type": "kill",
+     "target": "enemy_god_avatar",
+     "count": 1
+    }
+   },
+   {
+    "desc": "彻底消化当前魔药至 100%，完成登神前的最后沉淀",
+    "guide": "消化到 100% 会永久记录完全消化精通，当前序列所有技能获得最强增幅。",
+    "objective": {
+     "type": "digestion",
+     "target": "",
+     "count": 100
+    }
+   }
+  ],
+  "rewards": {
+   "money": 3000,
+   "rep": 100,
+   "items": [
+    {
+     "id": "mat_divinity_shard",
+     "count": 8
+    }
+   ]
+  },
+  "next": ""
+ },
+ {
+  "id": "quest_side_roselle_diary",
+  "type": "side",
+  "name": "异乡的方块字",
+  "region": "tingen",
+  "desc": "旧书店老掌柜递给你几张泛黄手稿：『罗塞尔大帝年间流出来的纸，上面是没人认得的方块鬼画符。』只有你自己清楚，那是故乡的文字。",
+  "stages": [
+   {
+    "desc": "去旧书店推门进屋，在室内服务里花 6 便士淘一页「罗塞尔日记残页」（背包里有一页罗塞尔手稿即可）",
+    "objective": {
+     "type": "collect_tag",
+     "target": "roselle_diary",
+     "count": 1
+    }
+   },
+   {
+    "desc": "在背包「文献」中点这页手稿的「阅读」，用汉字读懂上面的秘辛（也可在旧书店书架直接展开）",
+    "objective": {
+     "type": "action",
+     "target": "read_diary",
+     "count": 1
+    }
+   },
+   {
+    "desc": "读罢罗塞尔关于扮演与魔药的忠告，回自己家或去餐馆点热菜坐下吃完一顿饭（5口光盘）",
+    "objective": {
+     "type": "action",
+     "target": "eat_hot_meal",
+     "count": 1
+    }
+   }
+  ],
+  "rewards": {
+   "money": 120,
+   "items": [
+    {
+     "id": "food_cook_cake",
+     "count": 2
+    }
+   ],
+   "lore": []
+  },
+  "next": ""
+ },
+ {
+  "id": "quest_side_cook_cards",
+  "type": "side",
+  "name": "温暖的炉火与罗塞尔牌局",
+  "region": "tingen",
+  "desc": "阴雨连绵的北大陆最让人想念热汤与牌桌。老尼尔咂着嘴说：自己开伙做的炸鱼薯条才香，吃饱后再打一局罗塞尔推广的三局两胜牌戏，神仙日子也不过如此。",
+  "stages": [
+   {
+    "desc": "去食品店或杂货店采购至少 3 份食材原料（鲜鱼、马铃薯、面粉、黄油、鸡蛋等标签为食材的物品）",
+    "objective": {
+     "type": "collect_tag",
+     "target": "ingredient",
+     "count": 3
+    }
+   },
+   {
+    "desc": "在自己家灶台（免费）或餐馆/酒馆后厨（借灶 3 便士）亲手做 1 道热菜出锅",
+    "objective": {
+     "type": "action",
+     "target": "cook_dish",
+     "count": 1
+    }
+   },
+   {
+    "desc": "在酒馆里开一桌「昆特牌戏」并打完一整场对局（三局两胜分出胜负，无论输赢都算体验过）",
+    "objective": {
+     "type": "action",
+     "target": "finish_card_game",
+     "count": 1
+    }
+   }
+  ],
+  "rewards": {
+   "money": 160,
+   "items": [
+    {
+     "id": "food_cook_fish_chips",
+     "count": 1
+    },
+    {
+     "id": "doc_roselle_04",
+     "count": 1
+    }
+   ],
+   "lore": []
+  },
+  "next": ""
+ }
+]

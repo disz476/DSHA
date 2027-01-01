@@ -1,0 +1,1192 @@
+{
+  "id": "pathway_hanged",
+  "short": "hanged",
+  "name": "倒吊人途径",
+  "common_name": "秘祈人途径",
+  "tarot": "倒吊人",
+  "group": "god",
+  "group_name": "上帝",
+  "sefirah": "混沌海",
+  "sefirah_confidence": "高",
+  "god": "倒吊人（上帝）",
+  "adjacent": [
+    "pathway_sun",
+    "pathway_tyrant",
+    "pathway_tower",
+    "pathway_spectator"
+  ],
+  "theme": "隐秘的祈祷、堕落与献祭。以低语换取力量，以牺牲换取超越。",
+  "combat_style": "持续伤害与献祭。用诅咒、光环与召唤物消耗对手，靠牺牲自己换取爆发。",
+  "profile": {
+    "hp": 1.0,
+    "atk": 1.1,
+    "spirit": 1.2,
+    "def": 1.0
+  },
+  "source": "原著序列名 + 游戏化演绎",
+  "confidence": "高",
+  "sequences": [
+    {
+      "seq": 9,
+      "name": "秘祈人",
+      "tier": "低序列",
+      "effects": "能察觉隐秘、恐怖的存在，能进行最基础的祈祷与献祭。",
+      "abilities": [
+        {
+          "name": "灵感",
+          "kind": "divination",
+          "type": "active",
+          "desc": "灵感高，能察觉某些神秘恐怖的存在。",
+          "cooldown": 14.5,
+          "cost": 8.0,
+          "params": {},
+          "id": "hanged_s9_00",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "shadow",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 9
+        },
+        {
+          "name": "祭祀知识",
+          "kind": "ritual",
+          "type": "active",
+          "desc": "掌握一定的祭祀知识和少量仪式魔法。",
+          "cooldown": 14.5,
+          "cost": 8.0,
+          "params": {},
+          "id": "hanged_s9_01",
+          "tags": [],
+          "icon": "ab_ritual",
+          "element": "shadow",
+          "radius": 0.0,
+          "fx": "ritual",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 9
+        },
+        {
+          "name": "认知扭曲",
+          "kind": "passive",
+          "type": "passive",
+          "desc": "或多或少的认知观点扭曲，且容易失控。",
+          "cooldown": 0.0,
+          "cost": 0.0,
+          "params": {},
+          "id": "hanged_s9_02",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "shadow",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 9
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "ritual",
+            "desc": "进行祈祷与献祭",
+            "weight": 1.2
+          },
+          {
+            "tag": "observe",
+            "desc": "留意周围的异常与注视",
+            "weight": 0.8
+          },
+          {
+            "tag": "study",
+            "desc": "研读禁忌文本",
+            "weight": 0.6
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "祈祷会有回应。你不知道回应的是什么，但它开始认得你的声音。",
+      "recipe": {
+        "main": [
+          "低语者的耳膜",
+          "献祭的灰烬"
+        ],
+        "aux": [
+          "黑蜡烛",
+          "银粉",
+          "苦艾"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 0,
+        "atk": 2,
+        "spirit": 6,
+        "def": 1
+      },
+      "potion": {
+        "name": "秘祈人魔药",
+        "main": [
+          "低语者的耳膜",
+          "献祭的灰烬"
+        ],
+        "aux": [
+          "黑蜡烛",
+          "银粉",
+          "苦艾"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 10
+      },
+      "id": "hanged_s9",
+      "pathway": "pathway_hanged"
+    },
+    {
+      "seq": 8,
+      "name": "倾听者",
+      "tier": "低序列",
+      "effects": "能听见隐秘存在的耳语，从中获得知识，也承受疯狂。",
+      "abilities": [
+        {
+          "name": "倾听耳语",
+          "kind": "divination",
+          "type": "active",
+          "desc": "能直接听到对应隐秘存在的耳语，获得强大而扭曲的能力。",
+          "cooldown": 18.0,
+          "cost": 12.0,
+          "params": {},
+          "id": "hanged_s8_00",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "shadow",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 8
+        },
+        {
+          "name": "隐藏的疯子",
+          "kind": "passive",
+          "type": "passive",
+          "desc": "所有倾听者都是疯子，哪怕平时表现正常。",
+          "cooldown": 0.0,
+          "cost": 0.0,
+          "params": {},
+          "id": "hanged_s8_01",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "shadow",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 8
+        },
+        {
+          "name": "灵感",
+          "kind": "divination",
+          "type": "active",
+          "desc": "序列8层面强化：灵感高，能察觉某些神秘恐怖的存在。",
+          "cooldown": 14.5,
+          "cost": 8.0,
+          "params": {},
+          "id": "hanged_s8_02",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "shadow",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "原著规则：晋升后原能力随序列层面增强（本序列层面强化）",
+          "tier_boost": true,
+          "origin_seq": 9
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "ritual",
+            "desc": "倾听并记录低语",
+            "weight": 1.3
+          },
+          {
+            "tag": "study",
+            "desc": "整理禁忌知识",
+            "weight": 0.8
+          },
+          {
+            "tag": "observe",
+            "desc": "观察他人被低语影响的过程",
+            "weight": 0.6
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你会同时在听两个世界。有一天你回答了一句，然后发现那不是你在说话。",
+      "recipe": {
+        "main": [
+          "低语者的舌头",
+          "禁忌书页"
+        ],
+        "aux": [
+          "黑蜡烛",
+          "苦艾",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 10,
+        "atk": 4,
+        "spirit": 10,
+        "def": 2
+      },
+      "potion": {
+        "name": "倾听者魔药",
+        "main": [
+          "低语者的舌头",
+          "禁忌书页"
+        ],
+        "aux": [
+          "黑蜡烛",
+          "苦艾",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 12
+      },
+      "id": "hanged_s8",
+      "pathway": "pathway_hanged"
+    },
+    {
+      "seq": 7,
+      "name": "隐修士",
+      "tier": "中序列",
+      "effects": "以苦修与禁欲换取力量，能在隐修中获得超常的耐受与神圣伤害。",
+      "abilities": [
+        {
+          "name": "藏入阴影",
+          "kind": "stealth",
+          "type": "active",
+          "desc": "可以躲藏在阴影中，运用阴影力量。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "hanged_s7_00",
+          "tags": [],
+          "icon": "ab_shadow",
+          "element": "shadow",
+          "radius": 0.0,
+          "fx": "stealth",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "倾听耳语",
+          "kind": "divination",
+          "type": "active",
+          "desc": "序列7层面强化：能直接听到对应隐秘存在的耳语，获得强大而扭曲的能力。",
+          "cooldown": 18.0,
+          "cost": 12.0,
+          "params": {},
+          "id": "hanged_s7_01",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "shadow",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "原著规则：晋升后原能力随序列层面增强（本序列层面强化）",
+          "tier_boost": true,
+          "origin_seq": 8
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "ritual",
+            "desc": "苦修、禁食与祈祷",
+            "weight": 1.4
+          },
+          {
+            "tag": "mercy",
+            "desc": "克制欲望，拒绝诱惑",
+            "weight": 0.9
+          },
+          {
+            "tag": "study",
+            "desc": "抄写经文",
+            "weight": 0.6
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你会渴望疼痛。疼痛让你确信自己还活着，也确信自己还是自己。",
+      "recipe": {
+        "main": [
+          "苦修者的荆棘",
+          "圣痕之血"
+        ],
+        "aux": [
+          "黑蜡烛",
+          "白蜡",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 25,
+        "atk": 9,
+        "spirit": 18,
+        "def": 5
+      },
+      "potion": {
+        "name": "隐修士魔药",
+        "main": [
+          "苦修者的荆棘",
+          "圣痕之血"
+        ],
+        "aux": [
+          "黑蜡烛",
+          "白蜡",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 14
+      },
+      "id": "hanged_s7",
+      "pathway": "pathway_hanged"
+    },
+    {
+      "seq": 6,
+      "name": "蔷薇主教",
+      "tier": "中序列",
+      "effects": "以血与蔷薇为媒介施展神术，能治疗信徒，也能让敌人血液开花。",
+      "abilities": [
+        {
+          "name": "血肉魔法",
+          "kind": "transform",
+          "type": "active",
+          "desc": "血肉魔法专家：能诡异地躲到其他人体内规避侦查。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "hanged_s6_00",
+          "tags": [],
+          "icon": "ab_transform",
+          "element": "shadow",
+          "radius": 0.0,
+          "fx": "transform",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "血肉炸弹",
+          "kind": "damage",
+          "type": "active",
+          "desc": "自身膨胀炸开，血肉化作风暴席卷周围。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "hanged_s6_01",
+          "tags": [],
+          "icon": "ab_blood",
+          "element": "blood",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 8.4,
+          "power": 1.5,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "preach",
+            "desc": "布道并发展信徒",
+            "weight": 1.4
+          },
+          {
+            "tag": "ritual",
+            "desc": "主持血与蔷薇的仪式",
+            "weight": 1.0
+          },
+          {
+            "tag": "heal",
+            "desc": "治疗伤者",
+            "weight": 0.7
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你的血开始有香味。闻到的信徒会跪下，而你会觉得这很正常。",
+      "recipe": {
+        "main": [
+          "血蔷薇的种子",
+          "主教的圣带"
+        ],
+        "aux": [
+          "黑蜡烛",
+          "银粉",
+          "白蜡",
+          "苦艾"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 50,
+        "atk": 15,
+        "spirit": 34,
+        "def": 10
+      },
+      "potion": {
+        "name": "蔷薇主教魔药",
+        "main": [
+          "血蔷薇的种子",
+          "主教的圣带"
+        ],
+        "aux": [
+          "黑蜡烛",
+          "银粉",
+          "白蜡",
+          "苦艾"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 16
+      },
+      "id": "hanged_s6",
+      "pathway": "pathway_hanged"
+    },
+    {
+      "seq": 5,
+      "name": "牧羊人",
+      "tier": "中序列",
+      "effects": "能放牧灵魂：把死者的灵魂收进体内，随时放出作战。",
+      "abilities": [
+        {
+          "name": "放牧",
+          "kind": "summon",
+          "type": "active",
+          "desc": "吞噬别人的灵魂并驱使，最多放牧七个，可选取三种能力使用。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "hanged_s5_00",
+          "tags": [],
+          "icon": "ab_summon",
+          "element": "shadow",
+          "radius": 1.0,
+          "fx": "summon",
+          "range": 9.2,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "切换灵魂",
+          "kind": "utility",
+          "type": "active",
+          "desc": "一次只能驱使一个灵魂，可瞬间改变被驱使的灵魂。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "hanged_s5_01",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "shadow",
+          "radius": 0.0,
+          "fx": "utility",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "ritual",
+            "desc": "收牧亡者的灵魂",
+            "weight": 1.4
+          },
+          {
+            "tag": "preach",
+            "desc": "引导他人皈依",
+            "weight": 1.0
+          },
+          {
+            "tag": "mercy",
+            "desc": "安抚将死之人",
+            "weight": 0.7
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你的影子里挤满了人。他们会在夜里小声说话，评点你的生活。",
+      "recipe": {
+        "main": [
+          "牧羊人的杖",
+          "收魂的铃"
+        ],
+        "aux": [
+          "黑蜡烛",
+          "银粉",
+          "苦艾",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 90,
+        "atk": 24,
+        "spirit": 54,
+        "def": 18
+      },
+      "potion": {
+        "name": "牧羊人魔药",
+        "main": [
+          "牧羊人的杖",
+          "收魂的铃"
+        ],
+        "aux": [
+          "黑蜡烛",
+          "银粉",
+          "苦艾",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 18
+      },
+      "id": "hanged_s5",
+      "pathway": "pathway_hanged"
+    },
+    {
+      "seq": 4,
+      "name": "黑骑士",
+      "tier": "圣者",
+      "effects": "披上亵渎的甲胄，成为不惧死亡的冲锋者；光环会腐蚀周围的敌人。",
+      "abilities": [
+        {
+          "name": "黑骑士",
+          "kind": "buff",
+          "type": "active",
+          "desc": "化身两米三四的黑暗骑士，手持幽深大剑。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "hanged_s4_00",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "shadow",
+          "radius": 0.0,
+          "fx": "buff",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "灵肉之刃",
+          "kind": "damage",
+          "type": "active",
+          "desc": "核心能力：腐蚀血肉、泯灭灵魂、斩破屏障，令有堕落意念者防御失效。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "hanged_s4_01",
+          "tags": [],
+          "icon": "ab_shadow",
+          "element": "shadow",
+          "radius": 1.4,
+          "fx": "damage",
+          "range": 10.0,
+          "power": 2.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "堕落之影",
+          "kind": "summon",
+          "type": "active",
+          "desc": "把内心堕落意念与影子结合成独立生物，崩解成幽黑腐蚀敌人。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "hanged_s4_02",
+          "tags": [],
+          "icon": "ab_summon",
+          "element": "shadow",
+          "radius": 1.4,
+          "fx": "summon",
+          "range": 10.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "统御阴影",
+          "kind": "control",
+          "type": "active",
+          "desc": "控制敌人的影子纠缠敌人。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "hanged_s4_03",
+          "tags": [],
+          "icon": "ab_chains",
+          "element": "shadow",
+          "radius": 2.1,
+          "fx": "control",
+          "range": 10.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "fight",
+            "desc": "以压倒性的姿态正面战斗",
+            "weight": 1.3
+          },
+          {
+            "tag": "protect",
+            "desc": "替他人挡下伤害",
+            "weight": 1.0
+          },
+          {
+            "tag": "ritual",
+            "desc": "以血祭保养甲胄",
+            "weight": 0.7
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你脱下盔甲时会发现里面没有人。或者说，里面只有盔甲。",
+      "recipe": {
+        "main": [
+          "黑骑士的甲片",
+          "亵渎符文"
+        ],
+        "aux": [
+          "铁粉",
+          "黑蜡烛",
+          "银粉",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 160,
+        "atk": 42,
+        "spirit": 96,
+        "def": 32
+      },
+      "potion": {
+        "name": "黑骑士魔药",
+        "main": [
+          "黑骑士的甲片",
+          "亵渎符文"
+        ],
+        "aux": [
+          "铁粉",
+          "黑蜡烛",
+          "银粉",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 20
+      },
+      "id": "hanged_s4",
+      "pathway": "pathway_hanged"
+    },
+    {
+      "seq": 3,
+      "name": "三首圣堂",
+      "tier": "圣者",
+      "effects": "拥有三个面孔与三重人格，可以同时施展不同的神术。",
+      "abilities": [
+        {
+          "name": "三首",
+          "kind": "clone",
+          "type": "active",
+          "desc": "两侧肩头各长出一个头颅，可同时驱使三个灵魂。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "hanged_s3_00",
+          "tags": [],
+          "icon": "ab_clone",
+          "element": "shadow",
+          "radius": 0.0,
+          "fx": "clone",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 3
+        },
+        {
+          "name": "血肉魔法",
+          "kind": "transform",
+          "type": "active",
+          "desc": "每个头颅都能带走三分之一躯体并瞬间变得完整。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "hanged_s3_01",
+          "tags": [],
+          "icon": "ab_transform",
+          "element": "shadow",
+          "radius": 0.0,
+          "fx": "transform",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "preach",
+            "desc": "以三个身份分别布道",
+            "weight": 1.4
+          },
+          {
+            "tag": "ritual",
+            "desc": "主持大型仪式",
+            "weight": 1.2
+          },
+          {
+            "tag": "study",
+            "desc": "研究教义的不同解释",
+            "weight": 0.8
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你有三个声音。它们都认为自己是真正的你，而你无法反驳任何一个。",
+      "recipe": {
+        "main": [
+          "三首的面具",
+          "圣堂的骨灰"
+        ],
+        "aux": [
+          "黑蜡烛",
+          "银粉",
+          "白蜡",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 260,
+        "atk": 66,
+        "spirit": 156,
+        "def": 55
+      },
+      "potion": {
+        "name": "三首圣堂魔药",
+        "main": [
+          "三首的面具",
+          "圣堂的骨灰"
+        ],
+        "aux": [
+          "黑蜡烛",
+          "银粉",
+          "白蜡",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 22
+      },
+      "id": "hanged_s3",
+      "pathway": "pathway_hanged"
+    },
+    {
+      "seq": 2,
+      "name": "秽语长老",
+      "tier": "天使",
+      "effects": "言语带有污染的力量，能腐化土地、污染灵魂。",
+      "abilities": [
+        {
+          "name": "秽语",
+          "kind": "curse",
+          "type": "active",
+          "desc": "带着强烈堕落感的声音，使敌人生命难以遏制地流逝。",
+          "cooldown": 50.0,
+          "cost": 55.0,
+          "params": {},
+          "id": "hanged_s2_00",
+          "tags": [],
+          "icon": "ab_curse",
+          "element": "shadow",
+          "radius": 3.12,
+          "fx": "curse",
+          "range": 11.6,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 2
+        },
+        {
+          "name": "堕落之影",
+          "kind": "summon",
+          "type": "active",
+          "desc": "序列2层次的堕落之影，可覆盖整片战场。",
+          "cooldown": 50.0,
+          "cost": 55.0,
+          "params": {},
+          "id": "hanged_s2_01",
+          "tags": [],
+          "icon": "ab_summon",
+          "element": "shadow",
+          "radius": 1.56,
+          "fx": "summon",
+          "range": 11.6,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "preach",
+            "desc": "传播亵渎的教义",
+            "weight": 1.4
+          },
+          {
+            "tag": "ritual",
+            "desc": "以秽语完成仪式",
+            "weight": 1.2
+          },
+          {
+            "tag": "study",
+            "desc": "搜集禁忌的语句",
+            "weight": 0.8
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你说的每句话都在腐烂。你开始害怕开口，但沉默也在腐烂。",
+      "recipe": {
+        "main": [
+          "秽语的舌头",
+          "腐化的圣徽"
+        ],
+        "aux": [
+          "黑蜡烛",
+          "灰雾结晶",
+          "苦艾",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全",
+      "combat_profile": {
+        "hp": 420,
+        "atk": 105,
+        "spirit": 252,
+        "def": 90
+      },
+      "potion": {
+        "name": "秽语长老魔药",
+        "main": [
+          "秽语的舌头",
+          "腐化的圣徽"
+        ],
+        "aux": [
+          "黑蜡烛",
+          "灰雾结晶",
+          "苦艾",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 24
+      },
+      "id": "hanged_s2",
+      "pathway": "pathway_hanged"
+    },
+    {
+      "seq": 1,
+      "name": "暗天使",
+      "tier": "天使",
+      "effects": "堕落的天使。拥有翅膀、阴影与支配之力。",
+      "abilities": [
+        {
+          "name": "堕落之海",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "变出漆黑粘稠、满是堕落气息的海洋，吞噬敌人的攻击。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "hanged_s1_00",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "shadow",
+          "radius": 5.74,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 1
+        },
+        {
+          "name": "循环重启",
+          "kind": "revive",
+          "type": "active",
+          "desc": "命运之循环，万物之重启。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "hanged_s1_01",
+          "tags": [],
+          "icon": "ab_revive",
+          "element": "shadow",
+          "radius": 0.0,
+          "fx": "revive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 1
+        },
+        {
+          "name": "秽语",
+          "kind": "curse",
+          "type": "active",
+          "desc": "序列1层次的秽语，使半神也迅速衰亡。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "hanged_s1_02",
+          "tags": [],
+          "icon": "ab_curse",
+          "element": "shadow",
+          "radius": 3.28,
+          "fx": "curse",
+          "range": 12.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 2
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "ritual",
+            "desc": "主持献祭",
+            "weight": 1.4
+          },
+          {
+            "tag": "preach",
+            "desc": "让信徒为你献出一切",
+            "weight": 1.2
+          },
+          {
+            "tag": "fight",
+            "desc": "以绝对的力量碾压",
+            "weight": 0.9
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你的背上长出了不属于你的翅膀。它们记得自己曾经属于谁。",
+      "recipe": {
+        "main": [
+          "暗天使的羽翼",
+          "堕落的圣光"
+        ],
+        "aux": [
+          "灰雾结晶",
+          "黑蜡烛",
+          "无影之灯",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 700,
+        "atk": 165,
+        "spirit": 408,
+        "def": 150
+      },
+      "potion": {
+        "name": "暗天使魔药",
+        "main": [
+          "暗天使的羽翼",
+          "堕落的圣光"
+        ],
+        "aux": [
+          "灰雾结晶",
+          "黑蜡烛",
+          "无影之灯",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 26
+      },
+      "id": "hanged_s1",
+      "pathway": "pathway_hanged"
+    },
+    {
+      "seq": 0,
+      "name": "倒吊人",
+      "tier": "真神",
+      "effects": "倒吊人。牺牲、堕落与反转的化身，万物在其面前倒悬。",
+      "abilities": [
+        {
+          "name": "倒吊人权柄",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "执掌阴影、黑暗、堕落、污秽、异变等领域的部分权柄。",
+          "cooldown": 180.0,
+          "cost": 160.0,
+          "params": {},
+          "id": "hanged_s0_00",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "shadow",
+          "radius": 6.02,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 0
+        },
+        {
+          "name": "黑暗中造物",
+          "kind": "summon",
+          "type": "active",
+          "desc": "其神力能在黑暗中凭空制造怪物。",
+          "cooldown": 180.0,
+          "cost": 160.0,
+          "params": {},
+          "id": "hanged_s0_01",
+          "tags": [],
+          "icon": "ab_summon",
+          "element": "shadow",
+          "radius": 1.72,
+          "fx": "summon",
+          "range": 13.2,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 0
+        },
+        {
+          "name": "堕落复活",
+          "kind": "revive",
+          "type": "active",
+          "desc": "本身具备复活的特殊性。",
+          "cooldown": 180.0,
+          "cost": 160.0,
+          "params": {},
+          "id": "hanged_s0_02",
+          "tags": [],
+          "icon": "ab_revive",
+          "element": "shadow",
+          "radius": 0.0,
+          "fx": "revive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 0
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "ritual",
+            "desc": "主持改变世界规则的仪式",
+            "weight": 1.5
+          },
+          {
+            "tag": "preach",
+            "desc": "让万人信仰倒悬的真理",
+            "weight": 1.3
+          },
+          {
+            "tag": "mercy",
+            "desc": "在绝对力量前选择自我牺牲",
+            "weight": 1.0
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你倒着看世界，发现它本来就是倒的。你只是终于站对了方向。",
+      "recipe": {
+        "main": [
+          "倒吊人的绳索",
+          "造物主的影子"
+        ],
+        "aux": [
+          "源堡的尘埃",
+          "黑蜡烛",
+          "无影之灯",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 1200,
+        "atk": 286,
+        "spirit": 720,
+        "def": 260
+      },
+      "potion": {
+        "name": "倒吊人魔药",
+        "main": [
+          "倒吊人的绳索",
+          "造物主的影子"
+        ],
+        "aux": [
+          "源堡的尘埃",
+          "黑蜡烛",
+          "无影之灯",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 28
+      },
+      "id": "hanged_s0",
+      "pathway": "pathway_hanged"
+    }
+  ],
+  "uniqueness": {
+    "id": "item_unique_hanged",
+    "name": "倒吊人途径的唯一性",
+    "desc": "一根垂下的绳索，绳结的形状每天都在变。",
+    "note": "原著未逐条给出唯一性的外形与能力细节，此处为游戏化呈现。"
+  }
+}

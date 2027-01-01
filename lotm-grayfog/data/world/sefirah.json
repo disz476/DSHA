@@ -1,0 +1,11 @@
+[
+ {"id":"castle","name":"源堡","old_one":"诡秘之主","pathways":["pathway_fool","pathway_door","pathway_error"],"element":"mystery","color":[0.62,0.58,0.76],"guardian":"灰雾中的守门人","boon":"灵性上限 +12%，占卜与旅行类能力冷却 -15%。","desc":"灰雾之上，青铜宫殿悬在无数深红星辰之间。这里是一切「门」与「错误」的源头。"},
+ {"id":"chaos_sea","name":"混沌海","old_one":"上帝","pathways":["pathway_sun","pathway_tyrant","pathway_tower","pathway_spectator","pathway_hanged"],"element":"holy","color":[0.86,0.72,0.38],"guardian":"全知全能的残影","boon":"攻击 +10%，神圣与雷电伤害 +20%。","desc":"神弃之地的地底，一片没有边际的发光海洋。每一滴海水里都有一只睁开的眼睛。"},
+ {"id":"dark_river","name":"永暗之河","old_one":"永恒之暗","pathways":["pathway_darkness","pathway_death","pathway_giant"],"element":"shadow","color":[0.38,0.4,0.6],"guardian":"河底的摆渡者","boon":"生命 +12%，夜间回复与隐匿效果大幅提高。","desc":"一条笔直、宽阔、没有颜色的河。它不流向任何地方，因为所有终点都在它里面。"},
+ {"id":"mother_nest","name":"母巢","old_one":"堕落母神","pathways":["pathway_mother","pathway_moon"],"element":"nature","color":[0.64,0.32,0.42],"guardian":"万子之母的胎盘","boon":"生命 +15%，脱离战斗后持续恢复。","desc":"血肉与根须织成的巢穴，每一次搏动都对应一个正在诞生的生命。"},
+ {"id":"knowledge_wild","name":"知识荒野","old_one":"知识之妖","pathways":["pathway_paragon","pathway_hermit"],"element":"arcane","color":[0.5,0.68,0.7],"guardian":"无尽书库的馆长","boon":"灵性 +12%，调配与研究速度提高。","desc":"一本本打开的书长在地上，字迹像草一样随风翻动。读到尽头的人会变成下一本书。"},
+ {"id":"shadow_world","name":"暗影世界","old_one":"恶魔之父","pathways":["pathway_abyss","pathway_chained"],"element":"desire","color":[0.44,0.24,0.4],"guardian":"欲望根须的看守","boon":"暴击 +8%，对受到控制的目标伤害 +15%。","desc":"没有太阳的世界，只有无数根须在黑暗里交换欲望与罪。"},
+ {"id":"disorder","name":"失序之国","old_one":"失序者","pathways":["pathway_emperor","pathway_justiciar"],"element":"chaos","color":[0.58,0.58,0.62],"guardian":"无冕的审判官","boon":"防御 +12%，免疫一次致命控制。","desc":"这里的法律写在雾里，每一条都自相矛盾，却都能判你有罪。"},
+ {"id":"calamity","name":"灾祸之城","old_one":"毁灭天灾","pathways":["pathway_priest","pathway_demoness"],"element":"fire","color":[0.68,0.26,0.24],"guardian":"灾祸之城的钟吏","boon":"攻击 +12%，火焰与诅咒伤害 +20%。","desc":"黑色的长街在轨道上方延伸，每一盏路灯下都站着一个等待灾难的人。"},
+ {"id":"light_key","name":"光之钥","old_one":"光之钥","pathways":["pathway_fate"],"element":"fate","color":[0.82,0.74,0.46],"guardian":"命运的纺线者","boon":"幸运 +3，闪避与暴击提高，命运类能力冷却 -20%。","desc":"一把没有齿的钥匙，插在时间的锁孔里。转动它的人会看见自己所有的可能。"}
+]

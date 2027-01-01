@@ -1,0 +1,1267 @@
+{
+  "id": "pathway_giant",
+  "short": "giant",
+  "name": "黄昏巨人途径",
+  "common_name": "战士途径",
+  "tarot": "黄昏巨人",
+  "group": "darkness",
+  "group_name": "永恒之暗",
+  "sefirah": "永暗之河",
+  "sefirah_confidence": "高",
+  "god": "黄昏巨人（永恒之暗）",
+  "adjacent": [
+    "pathway_darkness",
+    "pathway_death"
+  ],
+  "theme": "力量、荣誉与黄昏。以血肉之躯对抗神话，在衰亡中保持尊严。",
+  "combat_style": "高血量近战。靠格挡、冲锋与破甲硬吃伤害，越到残血越危险。",
+  "profile": {
+    "hp": 1.4,
+    "atk": 1.2,
+    "spirit": 0.7,
+    "def": 1.3
+  },
+  "source": "原著序列名 + 游戏化演绎",
+  "confidence": "高",
+  "sequences": [
+    {
+      "seq": 9,
+      "name": "战士",
+      "tier": "低序列",
+      "effects": "体魄强健，受过完整的格斗与武器训练。",
+      "abilities": [
+        {
+          "name": "超凡战士",
+          "kind": "buff",
+          "type": "active",
+          "desc": "主动激发：超越常人的力量与敏捷，各种武器防具精通，各种格斗术掌握。",
+          "cooldown": 18.0,
+          "cost": 10.0,
+          "params": {},
+          "id": "giant_s9_00",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "physical",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "原著设定集 / 小说正文及诡秘 Wiki 能力条目（官方设定集未单列编号）（原著身体/感知特质做成可主动激发）",
+          "origin_seq": 9
+        },
+        {
+          "name": "格斗连击",
+          "kind": "damage",
+          "type": "active",
+          "desc": "序列9层次：把掌握的格斗术倾泻在一次连击里。",
+          "cooldown": 14.5,
+          "cost": 8.0,
+          "params": {},
+          "id": "giant_s9_01",
+          "tags": [],
+          "icon": "ab_fire",
+          "element": "physical",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 6.0,
+          "power": 1.1,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 9
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "fight",
+            "desc": "正面战斗",
+            "weight": 1.2
+          },
+          {
+            "tag": "train",
+            "desc": "训练体能与武艺",
+            "weight": 0.9
+          },
+          {
+            "tag": "protect",
+            "desc": "保护同伴",
+            "weight": 0.6
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你开始用拳头思考。疼痛变得像一种语言。",
+      "recipe": {
+        "main": [
+          "战士的护腕",
+          "磨刀石"
+        ],
+        "aux": [
+          "铁粉",
+          "皮革",
+          "白蜡"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 0,
+        "atk": 2,
+        "spirit": 4,
+        "def": 1
+      },
+      "potion": {
+        "name": "战士魔药",
+        "main": [
+          "战士的护腕",
+          "磨刀石"
+        ],
+        "aux": [
+          "铁粉",
+          "皮革",
+          "白蜡"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 10
+      },
+      "id": "giant_s9",
+      "pathway": "pathway_giant"
+    },
+    {
+      "seq": 8,
+      "name": "格斗家",
+      "tier": "低序列",
+      "effects": "精通徒手格斗，能连击、投摔、闪避。",
+      "abilities": [
+        {
+          "name": "格斗专家",
+          "kind": "damage",
+          "type": "active",
+          "desc": "格斗方面的专家，能凭身体减弱某些超自然力量的影响。",
+          "cooldown": 18.0,
+          "cost": 12.0,
+          "params": {},
+          "id": "giant_s8_00",
+          "tags": [],
+          "icon": "ab_fire",
+          "element": "physical",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 6.8,
+          "power": 1.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 8
+        },
+        {
+          "name": "角斗士",
+          "kind": "passive",
+          "type": "passive",
+          "desc": "古称角斗士：身体素质与战斗本能全面提升。",
+          "cooldown": 0.0,
+          "cost": 0.0,
+          "params": {},
+          "id": "giant_s8_01",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "physical",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 8
+        },
+        {
+          "name": "超凡战士",
+          "kind": "buff",
+          "type": "active",
+          "desc": "序列8层面强化：主动激发：超越常人的力量与敏捷，各种武器防具精通，各种格斗术掌握。",
+          "cooldown": 18.0,
+          "cost": 10.0,
+          "params": {},
+          "id": "giant_s8_02",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "physical",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "原著规则：晋升后原能力随序列层面增强（本序列层面强化）",
+          "tier_boost": true,
+          "origin_seq": 9
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "fight",
+            "desc": "徒手或持械搏斗",
+            "weight": 1.3
+          },
+          {
+            "tag": "train",
+            "desc": "日复一日的训练",
+            "weight": 1.0
+          },
+          {
+            "tag": "perform",
+            "desc": "在拳场表演或比试",
+            "weight": 0.6
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你的手关节变粗了。握笔的时候会觉得别扭。",
+      "recipe": {
+        "main": [
+          "格斗家的缠手",
+          "磨破的拳套"
+        ],
+        "aux": [
+          "铁粉",
+          "皮革",
+          "白蜡"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 14,
+        "atk": 5,
+        "spirit": 6,
+        "def": 3
+      },
+      "potion": {
+        "name": "格斗家魔药",
+        "main": [
+          "格斗家的缠手",
+          "磨破的拳套"
+        ],
+        "aux": [
+          "铁粉",
+          "皮革",
+          "白蜡"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 12
+      },
+      "id": "giant_s8",
+      "pathway": "pathway_giant"
+    },
+    {
+      "seq": 7,
+      "name": "武器大师",
+      "tier": "中序列",
+      "effects": "精通一切冷兵器，能看出任何武器的破绽。",
+      "abilities": [
+        {
+          "name": "武器大师",
+          "kind": "buff",
+          "type": "active",
+          "desc": "任何武器到手都能以大师级水准使用，包括封印物，并降低负面影响。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "giant_s7_00",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "physical",
+          "radius": 0.0,
+          "fx": "buff",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "钢铁体魄",
+          "kind": "passive",
+          "type": "passive",
+          "desc": "超强的力量、体质与敏捷。",
+          "cooldown": 0.0,
+          "cost": 0.0,
+          "params": {},
+          "id": "giant_s7_01",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "physical",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "格斗专家",
+          "kind": "damage",
+          "type": "active",
+          "desc": "序列7层面强化：格斗方面的专家，能凭身体减弱某些超自然力量的影响。",
+          "cooldown": 18.0,
+          "cost": 12.0,
+          "params": {},
+          "id": "giant_s7_02",
+          "tags": [],
+          "icon": "ab_fire",
+          "element": "physical",
+          "radius": 1.1,
+          "fx": "damage",
+          "range": 6.8,
+          "power": 1.61,
+          "source_note": "原著规则：晋升后原能力随序列层面增强（本序列层面强化）",
+          "tier_boost": true,
+          "origin_seq": 8
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "fight",
+            "desc": "使用各类武器战斗",
+            "weight": 1.3
+          },
+          {
+            "tag": "craft",
+            "desc": "锻造与保养武器",
+            "weight": 0.9
+          },
+          {
+            "tag": "train",
+            "desc": "练习兵器",
+            "weight": 0.8
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你摸到任何东西都会先估它的重量和重心。包括人的脖子。",
+      "recipe": {
+        "main": [
+          "武器大师的磨石",
+          "断刃"
+        ],
+        "aux": [
+          "铁粉",
+          "皮革",
+          "白蜡",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 35,
+        "atk": 10,
+        "spirit": 10,
+        "def": 6
+      },
+      "potion": {
+        "name": "武器大师魔药",
+        "main": [
+          "武器大师的磨石",
+          "断刃"
+        ],
+        "aux": [
+          "铁粉",
+          "皮革",
+          "白蜡",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 14
+      },
+      "id": "giant_s7",
+      "pathway": "pathway_giant"
+    },
+    {
+      "seq": 6,
+      "name": "黎明骑士",
+      "tier": "中序列",
+      "effects": "以黎明之光强化自身，骑乘冲锋时如日出般不可阻挡。",
+      "abilities": [
+        {
+          "name": "黎明铠甲",
+          "kind": "shield",
+          "type": "active",
+          "desc": "凝聚于体表的精炼全身盔甲，被破坏后需要时间恢复。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "giant_s6_00",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "physical",
+          "radius": 0.0,
+          "fx": "shield",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "晨曦之剑",
+          "kind": "damage",
+          "type": "active",
+          "desc": "凝聚双手巨剑，每一击都有净化效果。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "giant_s6_01",
+          "tags": [],
+          "icon": "ab_holy",
+          "element": "holy",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 8.4,
+          "power": 1.5,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "光之风暴",
+          "kind": "damage",
+          "type": "active",
+          "desc": "席卷周围，可摧毁人体、消灭怨魂、创伤恶灵。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "giant_s6_02",
+          "tags": [],
+          "icon": "ab_holy",
+          "element": "holy",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 8.4,
+          "power": 1.5,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "晨曦",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "让周围布满明净圣洁的晨曦，可破除幻觉、驱散怨魂幽影。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "giant_s6_03",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "holy",
+          "radius": 3.5,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "fight",
+            "desc": "以骑士的方式战斗",
+            "weight": 1.3
+          },
+          {
+            "tag": "protect",
+            "desc": "守护誓言中的对象",
+            "weight": 1.1
+          },
+          {
+            "tag": "ritual",
+            "desc": "在黎明时分祈祷",
+            "weight": 0.7
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你会在日出时醒来，不管前一晚睡得多晚。光在叫你。",
+      "recipe": {
+        "main": [
+          "黎明骑士的剑穗",
+          "破晓的碎片"
+        ],
+        "aux": [
+          "铁粉",
+          "白蜡",
+          "圣盐",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 70,
+        "atk": 17,
+        "spirit": 20,
+        "def": 13
+      },
+      "potion": {
+        "name": "黎明骑士魔药",
+        "main": [
+          "黎明骑士的剑穗",
+          "破晓的碎片"
+        ],
+        "aux": [
+          "铁粉",
+          "白蜡",
+          "圣盐",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 16
+      },
+      "id": "giant_s6",
+      "pathway": "pathway_giant"
+    },
+    {
+      "seq": 5,
+      "name": "守护者",
+      "tier": "中序列",
+      "effects": "能以自身为盾，替他人承受伤害；越是守护，越是不可摧毁。",
+      "abilities": [
+        {
+          "name": "守护",
+          "kind": "shield",
+          "type": "active",
+          "desc": "转入守护状态后高序列以下很少有人能打破防御，能硬扛蒸汽步枪子弹。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "giant_s5_00",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "physical",
+          "radius": 0.0,
+          "fx": "shield",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "对怪物特攻",
+          "kind": "damage",
+          "type": "active",
+          "desc": "凭借非凡能力对任何类型的怪物都能造成伤害，且不被幻觉迷惑。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "giant_s5_01",
+          "tags": [],
+          "icon": "ab_fire",
+          "element": "physical",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 9.2,
+          "power": 1.8,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "晨曦之剑·守护者",
+          "kind": "damage",
+          "type": "active",
+          "desc": "序列5层次的晨曦之剑。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "giant_s5_02",
+          "tags": [],
+          "icon": "ab_holy",
+          "element": "holy",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 9.2,
+          "power": 1.8,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "protect",
+            "desc": "替他人挡下伤害",
+            "weight": 1.4
+          },
+          {
+            "tag": "fight",
+            "desc": "站在最前面",
+            "weight": 1.2
+          },
+          {
+            "tag": "train",
+            "desc": "锤炼意志与体魄",
+            "weight": 0.7
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你会下意识地站在别人前面。哪怕对方并不需要保护。",
+      "recipe": {
+        "main": [
+          "守护者的盾",
+          "桥上的誓言"
+        ],
+        "aux": [
+          "铁粉",
+          "白蜡",
+          "银粉",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 126,
+        "atk": 26,
+        "spirit": 31,
+        "def": 23
+      },
+      "potion": {
+        "name": "守护者魔药",
+        "main": [
+          "守护者的盾",
+          "桥上的誓言"
+        ],
+        "aux": [
+          "铁粉",
+          "白蜡",
+          "银粉",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 18
+      },
+      "id": "giant_s5",
+      "pathway": "pathway_giant"
+    },
+    {
+      "seq": 4,
+      "name": "猎魔者",
+      "tier": "圣者",
+      "effects": "专门猎杀非凡生物与邪祟，能追踪、识别并克制的对手。",
+      "abilities": [
+        {
+          "name": "猎魔之墙",
+          "kind": "shield",
+          "type": "active",
+          "desc": "在周围制造无形而坚固的防御之墙，与大地相连时难以撼动。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "giant_s4_00",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "physical",
+          "radius": 0.0,
+          "fx": "shield",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "猎魔之眼",
+          "kind": "divination",
+          "type": "active",
+          "desc": "辨识目标性质、弱点、状态以及是否被污染或附身。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "giant_s4_01",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "physical",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "魔药调配",
+          "kind": "craft",
+          "type": "active",
+          "desc": "在冥想模式下用怪物与草药部位调配药剂、圣膏、精油与特殊印记。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "giant_s4_02",
+          "tags": [],
+          "icon": "ab_book",
+          "element": "physical",
+          "radius": 0.0,
+          "fx": "craft",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "掩盖意图",
+          "kind": "stealth",
+          "type": "active",
+          "desc": "掩盖自身行动与意图，干扰占卜和预言，是恶魔的克星。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "giant_s4_03",
+          "tags": [],
+          "icon": "ab_shadow",
+          "element": "physical",
+          "radius": 0.0,
+          "fx": "stealth",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "hunt",
+            "desc": "追踪并猎杀非凡生物",
+            "weight": 1.4
+          },
+          {
+            "tag": "study",
+            "desc": "研究怪物的弱点",
+            "weight": 1.0
+          },
+          {
+            "tag": "craft",
+            "desc": "制作银弹与猎魔工具",
+            "weight": 0.8
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你闻得出非凡者的味道。这让你在人群里很不自在。",
+      "recipe": {
+        "main": [
+          "猎魔者的银弹",
+          "怪物的核心"
+        ],
+        "aux": [
+          "银粉",
+          "硫磺",
+          "铁粉",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 224,
+        "atk": 46,
+        "spirit": 56,
+        "def": 42
+      },
+      "potion": {
+        "name": "猎魔者魔药",
+        "main": [
+          "猎魔者的银弹",
+          "怪物的核心"
+        ],
+        "aux": [
+          "银粉",
+          "硫磺",
+          "铁粉",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 20
+      },
+      "id": "giant_s4",
+      "pathway": "pathway_giant"
+    },
+    {
+      "seq": 3,
+      "name": "银骑士",
+      "tier": "圣者",
+      "effects": "银色的骑士，能以月光为甲、为剑。",
+      "abilities": [
+        {
+          "name": "水银化",
+          "kind": "transform",
+          "type": "active",
+          "desc": "整个人融化成水银液体飞快移动躲避攻击，也能淹没敌人。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "giant_s3_00",
+          "tags": [],
+          "icon": "ab_transform",
+          "element": "physical",
+          "radius": 0.0,
+          "fx": "transform",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 3
+        },
+        {
+          "name": "晨曦之剑·银骑士",
+          "kind": "damage",
+          "type": "active",
+          "desc": "序列3层次：可作常规武器，一击撕裂小丘。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "giant_s3_01",
+          "tags": [],
+          "icon": "ab_holy",
+          "element": "holy",
+          "radius": 1.48,
+          "fx": "damage",
+          "range": 10.8,
+          "power": 2.2,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 3
+        },
+        {
+          "name": "银白细剑",
+          "kind": "damage",
+          "type": "active",
+          "desc": "拥有传送闪现能力，可绕过屏障从目标体内爆发。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "giant_s3_02",
+          "tags": [],
+          "icon": "ab_fire",
+          "element": "physical",
+          "radius": 1.48,
+          "fx": "damage",
+          "range": 10.8,
+          "power": 2.2,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 3
+        },
+        {
+          "name": "借光隐藏",
+          "kind": "stealth",
+          "type": "active",
+          "desc": "借光躲藏，隐藏身影。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "giant_s3_03",
+          "tags": [],
+          "icon": "ab_shadow",
+          "element": "physical",
+          "radius": 0.0,
+          "fx": "stealth",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 3
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "fight",
+            "desc": "以骑士之姿战斗",
+            "weight": 1.4
+          },
+          {
+            "tag": "protect",
+            "desc": "守护他人",
+            "weight": 1.1
+          },
+          {
+            "tag": "ritual",
+            "desc": "在月光下擦拭武器",
+            "weight": 0.8
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": {
+        "required": false,
+        "recommended": true,
+        "name": "银骑士晋升仪式",
+        "steps": [
+          "需要布置一个复杂的祭坛，将自身猎杀的六种强大生物的遗骸摆放到正确的位置，并得到神的祝福"
+        ],
+        "items": [],
+        "condition": "序列1至5的仪式用于稳定状态，存在替代方法；序列0必须完成成神仪式。",
+        "failure": "仪式不足会增加魔药失控风险。",
+        "source": "https://h5.if.qidian.com/h5/workSet/main?bookId=1010868264&albumId=131&catelogId=69153"
+      },
+      "loss_of_control": "你的血变成了银色。伤口会在月光下自己愈合。",
+      "recipe": {
+        "main": [
+          "银骑士的甲片",
+          "月光之刃"
+        ],
+        "aux": [
+          "银粉",
+          "白蜡",
+          "灰雾结晶",
+          "无影之灯"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 364,
+        "atk": 72,
+        "spirit": 91,
+        "def": 72
+      },
+      "potion": {
+        "name": "银骑士魔药",
+        "main": [
+          "银骑士的甲片",
+          "月光之刃"
+        ],
+        "aux": [
+          "银粉",
+          "白蜡",
+          "灰雾结晶",
+          "无影之灯"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 22
+      },
+      "id": "giant_s3",
+      "pathway": "pathway_giant"
+    },
+    {
+      "seq": 2,
+      "name": "荣耀者",
+      "tier": "天使",
+      "effects": "以荣耀为力量来源，荣誉越盛，力量越强。",
+      "abilities": [
+        {
+          "name": "荣耀者",
+          "kind": "buff",
+          "type": "active",
+          "desc": "天使位格：荣耀化作实质的银色全身盔甲与守护之力。",
+          "cooldown": 50.0,
+          "cost": 55.0,
+          "params": {},
+          "id": "giant_s2_00",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "physical",
+          "radius": 0.0,
+          "fx": "buff",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 2
+        },
+        {
+          "name": "晨曦之剑·荣耀",
+          "kind": "damage",
+          "type": "active",
+          "desc": "序列2层次的晨曦之剑。",
+          "cooldown": 50.0,
+          "cost": 55.0,
+          "params": {},
+          "id": "giant_s2_01",
+          "tags": [],
+          "icon": "ab_holy",
+          "element": "holy",
+          "radius": 1.56,
+          "fx": "damage",
+          "range": 11.6,
+          "power": 2.6,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 2
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "fight",
+            "desc": "为了荣誉而战",
+            "weight": 1.4
+          },
+          {
+            "tag": "protect",
+            "desc": "保护弱者与同伴",
+            "weight": 1.2
+          },
+          {
+            "tag": "ritual",
+            "desc": "接受他人的敬意",
+            "weight": 0.9
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你开始依赖别人的目光。没人看着的时候，你会觉得自己不存在。",
+      "recipe": {
+        "main": [
+          "荣耀者的冠冕",
+          "传颂的徽记"
+        ],
+        "aux": [
+          "白蜡",
+          "银粉",
+          "无影之灯",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全",
+      "combat_profile": {
+        "hp": 588,
+        "atk": 114,
+        "spirit": 147,
+        "def": 117
+      },
+      "potion": {
+        "name": "荣耀者魔药",
+        "main": [
+          "荣耀者的冠冕",
+          "传颂的徽记"
+        ],
+        "aux": [
+          "白蜡",
+          "银粉",
+          "无影之灯",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 24
+      },
+      "id": "giant_s2",
+      "pathway": "pathway_giant"
+    },
+    {
+      "seq": 1,
+      "name": "神明之手",
+      "tier": "天使",
+      "effects": "巨人的手。能握住山峰，也能捏碎神话。",
+      "abilities": [
+        {
+          "name": "神明之手",
+          "kind": "damage",
+          "type": "active",
+          "desc": "巨人的神性之手，一击可崩碎山丘。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "giant_s1_00",
+          "tags": [],
+          "icon": "ab_fire",
+          "element": "physical",
+          "radius": 1.64,
+          "fx": "damage",
+          "range": 12.4,
+          "power": 3.35,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 1
+        },
+        {
+          "name": "黄昏之力",
+          "kind": "debuff",
+          "type": "active",
+          "desc": "让物质与意志开始衰败。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "giant_s1_01",
+          "tags": [],
+          "icon": "ab_curse",
+          "element": "physical",
+          "radius": 3.28,
+          "fx": "debuff",
+          "range": 12.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 1
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "fight",
+            "desc": "以绝对力量战斗",
+            "weight": 1.4
+          },
+          {
+            "tag": "protect",
+            "desc": "为他人撑起天空",
+            "weight": 1.2
+          },
+          {
+            "tag": "train",
+            "desc": "承受常人无法承受的重量",
+            "weight": 1.0
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你的手太大，握不住杯子。你开始用两只手指拿东西。",
+      "recipe": {
+        "main": [
+          "神明之手",
+          "巨人的骨骼"
+        ],
+        "aux": [
+          "铁粉",
+          "灰雾结晶",
+          "无影之灯",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "设定集该序列未单列能力条目，能力依《诡秘之主》原著正文与设定集「序列N层次的XX能力」惯例补全",
+      "combat_profile": {
+        "hp": 980,
+        "atk": 180,
+        "spirit": 238,
+        "def": 195
+      },
+      "potion": {
+        "name": "神明之手魔药",
+        "main": [
+          "神明之手",
+          "巨人的骨骼"
+        ],
+        "aux": [
+          "铁粉",
+          "灰雾结晶",
+          "无影之灯",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 26
+      },
+      "id": "giant_s1",
+      "pathway": "pathway_giant"
+    },
+    {
+      "seq": 0,
+      "name": "黄昏巨人",
+      "tier": "真神",
+      "effects": "黄昏巨人。力量、衰亡与终末的化身。",
+      "abilities": [
+        {
+          "name": "黄昏巨人权柄",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "能让物质与意志衰败、崩溃、消亡。",
+          "cooldown": 180.0,
+          "cost": 160.0,
+          "params": {},
+          "id": "giant_s0_00",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "physical",
+          "radius": 6.02,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 0
+        },
+        {
+          "name": "衰败",
+          "kind": "damage",
+          "type": "active",
+          "desc": "序列0层次：让一片区域的一切衰败消亡。",
+          "cooldown": 180.0,
+          "cost": 160.0,
+          "params": {},
+          "id": "giant_s0_01",
+          "tags": [],
+          "icon": "ab_fire",
+          "element": "physical",
+          "radius": 1.72,
+          "fx": "damage",
+          "range": 13.2,
+          "power": 7.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 0
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "fight",
+            "desc": "以巨人之力战斗",
+            "weight": 1.5
+          },
+          {
+            "tag": "protect",
+            "desc": "在终末中守护",
+            "weight": 1.3
+          },
+          {
+            "tag": "ritual",
+            "desc": "迎接黄昏的仪式",
+            "weight": 1.2
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你成了黄昏。世界在你身后一点点暗下去，而你无能为力。",
+      "recipe": {
+        "main": [
+          "黄昏巨人的唯一性",
+          "终末的石碑"
+        ],
+        "aux": [
+          "源堡的尘埃",
+          "铁粉",
+          "无影之灯",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 1680,
+        "atk": 312,
+        "spirit": 420,
+        "def": 338
+      },
+      "potion": {
+        "name": "黄昏巨人魔药",
+        "main": [
+          "黄昏巨人的唯一性",
+          "终末的石碑"
+        ],
+        "aux": [
+          "源堡的尘埃",
+          "铁粉",
+          "无影之灯",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 28
+      },
+      "id": "giant_s0",
+      "pathway": "pathway_giant"
+    }
+  ],
+  "uniqueness": {
+    "id": "item_unique_giant",
+    "name": "黄昏巨人途径的唯一性",
+    "desc": "一块刻着巨人脚印的石板，脚印比石板还深。",
+    "note": "原著未逐条给出唯一性的外形与能力细节，此处为游戏化呈现。"
+  }
+}

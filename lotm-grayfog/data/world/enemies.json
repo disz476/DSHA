@@ -1,0 +1,2364 @@
+[
+ {
+  "id": "thug",
+  "name": "街头混混",
+  "creature_type": "human",
+  "tier": 9,
+  "hp": 60,
+  "atk": 9,
+  "defense": 1,
+  "speed": 95,
+  "xp": 12,
+  "money": 6,
+  "loot": "loot_common",
+  "color": [
+   0.55,
+   0.45,
+   0.35
+  ],
+  "shape": "human",
+  "regions": [
+   "loen",
+   "backlund",
+   "tingen",
+   "intis"
+  ],
+  "abilities": [
+   {
+    "name": "挥拳",
+    "kind": "damage",
+    "type": "active",
+    "power": 1.2,
+    "element": "physical",
+    "cooldown": 2.0,
+    "cost": 0,
+    "range": 2
+   }
+  ],
+  "desc": "贝克兰德东区随处可见的混混，口袋里总有几个便士和一把小刀。"
+ },
+ {
+  "id": "docker_ghoul",
+  "name": "码头食尸鬼",
+  "creature_type": "undead",
+  "tier": 9,
+  "hp": 95,
+  "atk": 12,
+  "defense": 2,
+  "speed": 80,
+  "xp": 18,
+  "money": 4,
+  "loot": "loot_common",
+  "color": [
+   0.4,
+   0.5,
+   0.4
+  ],
+  "shape": "human",
+  "regions": [
+   "backlund",
+   "bayam",
+   "sunia_sea"
+  ],
+  "abilities": [
+   {
+    "name": "撕咬",
+    "kind": "damage",
+    "type": "active",
+    "power": 1.5,
+    "element": "physical",
+    "cooldown": 3.0,
+    "cost": 0,
+    "range": 2
+   },
+   {
+    "name": "腐烂之触",
+    "kind": "dot",
+    "type": "active",
+    "power": 1.0,
+    "element": "poison",
+    "duration": 8,
+    "cooldown": 10.0,
+    "cost": 0,
+    "range": 2
+   }
+  ],
+  "desc": "溺死在码头边的水手，被灵性污染后爬回了岸上。"
+ },
+ {
+  "id": "wraith",
+  "name": "灵界游魂",
+  "creature_type": "spirit",
+  "tier": 8,
+  "hp": 70,
+  "atk": 15,
+  "defense": 0,
+  "speed": 120,
+  "xp": 22,
+  "money": 3,
+  "loot": "loot_mystic",
+  "color": [
+   0.55,
+   0.6,
+   0.85
+  ],
+  "shape": "spirit",
+  "regions": [
+   "tingen",
+   "backlund",
+   "spirit_world",
+   "forsaken_land"
+  ],
+  "abilities": [
+   {
+    "name": "阴冷触碰",
+    "kind": "damage",
+    "type": "active",
+    "power": 1.4,
+    "element": "shadow",
+    "cooldown": 2.5,
+    "cost": 0,
+    "range": 2
+   },
+   {
+    "name": "怨念",
+    "kind": "curse",
+    "type": "active",
+    "power": 1.0,
+    "duration": 10,
+    "cooldown": 12.0,
+    "cost": 0,
+    "range": 6
+   }
+  ],
+  "desc": "没有名字的灵，重复着生前最后一个动作。"
+ },
+ {
+  "id": "mad_beyonder",
+  "name": "失控非凡者",
+  "creature_type": "human",
+  "tier": 8,
+  "hp": 120,
+  "atk": 17,
+  "defense": 3,
+  "speed": 110,
+  "xp": 35,
+  "money": 12,
+  "loot": "loot_mystic",
+  "color": [
+   0.6,
+   0.3,
+   0.35
+  ],
+  "shape": "human",
+  "regions": [
+   "backlund",
+   "tingen",
+   "intis",
+   "lunburg"
+  ],
+  "abilities": [
+   {
+    "name": "畸变拳",
+    "kind": "damage",
+    "type": "active",
+    "power": 1.8,
+    "element": "physical",
+    "cooldown": 2.5,
+    "cost": 0,
+    "range": 2
+   },
+   {
+    "name": "疯狂低语",
+    "kind": "mind",
+    "type": "active",
+    "effect": "fear",
+    "duration": 4,
+    "radius": 3,
+    "cooldown": 14.0,
+    "cost": 0,
+    "range": 6
+   }
+  ],
+  "desc": "他还在喝魔药。他不知道自己在喝什么了。"
+ },
+ {
+  "id": "cultist",
+  "name": "邪教徒",
+  "creature_type": "human",
+  "tier": 8,
+  "hp": 85,
+  "atk": 12,
+  "defense": 2,
+  "speed": 100,
+  "xp": 24,
+  "money": 18,
+  "loot": "loot_mystic",
+  "color": [
+   0.35,
+   0.25,
+   0.45
+  ],
+  "shape": "human",
+  "regions": [
+   "backlund",
+   "tingen",
+   "feynapotter",
+   "forsaken_land"
+  ],
+  "abilities": [
+   {
+    "name": "诅咒",
+    "kind": "curse",
+    "type": "active",
+    "power": 1.2,
+    "duration": 12,
+    "cooldown": 9.0,
+    "cost": 0,
+    "range": 7
+   },
+   {
+    "name": "献祭匕首",
+    "kind": "damage",
+    "type": "active",
+    "power": 1.6,
+    "element": "blood",
+    "cooldown": 4.0,
+    "cost": 0,
+    "range": 2
+   }
+  ],
+  "desc": "袍子下面藏着刀，和一本写满别人名字的册子。"
+ },
+ {
+  "id": "mist_sprite",
+  "name": "迷雾精怪",
+  "creature_type": "spirit",
+  "tier": 7,
+  "hp": 90,
+  "atk": 14,
+  "defense": 1,
+  "speed": 135,
+  "xp": 28,
+  "money": 5,
+  "loot": "loot_mystic",
+  "color": [
+   0.7,
+   0.75,
+   0.8
+  ],
+  "shape": "spirit",
+  "regions": [
+   "backlund",
+   "sunia_sea",
+   "tingen"
+  ],
+  "abilities": [
+   {
+    "name": "迷雾缠身",
+    "kind": "control",
+    "type": "active",
+    "effect": "root",
+    "duration": 3,
+    "radius": 3,
+    "cooldown": 8.0,
+    "cost": 0,
+    "range": 6
+   },
+   {
+    "name": "幻象",
+    "kind": "mind",
+    "type": "active",
+    "effect": "sleep",
+    "duration": 3,
+    "radius": 2,
+    "cooldown": 14.0,
+    "cost": 0,
+    "range": 6
+   }
+  ],
+  "desc": "贝克兰德雾天里多出来的东西，雾散了它也不会走。"
+ },
+ {
+  "id": "clockwork_puppet",
+  "name": "机械傀儡",
+  "creature_type": "construct",
+  "tier": 7,
+  "hp": 160,
+  "atk": 16,
+  "defense": 7,
+  "speed": 70,
+  "xp": 32,
+  "money": 25,
+  "loot": "loot_mystic",
+  "color": [
+   0.6,
+   0.55,
+   0.45
+  ],
+  "shape": "construct",
+  "regions": [
+   "backlund",
+   "intis",
+   "lunburg"
+  ],
+  "abilities": [
+   {
+    "name": "蒸汽锤击",
+    "kind": "damage",
+    "type": "active",
+    "power": 2.0,
+    "element": "physical",
+    "cooldown": 3.5,
+    "cost": 0,
+    "range": 2
+   },
+   {
+    "name": "蒸汽喷射",
+    "kind": "damage",
+    "type": "active",
+    "power": 1.2,
+    "element": "fire",
+    "radius": 3,
+    "cooldown": 9.0,
+    "cost": 0,
+    "range": 6
+   }
+  ],
+  "desc": "某个工匠的失败作品。它还在执行一条没人记得的命令。"
+ },
+ {
+  "id": "hellhound",
+  "name": "恶魔犬",
+  "creature_type": "demon",
+  "tier": 6,
+  "hp": 180,
+  "atk": 22,
+  "defense": 4,
+  "speed": 160,
+  "xp": 45,
+  "money": 10,
+  "loot": "loot_mystic",
+  "color": [
+   0.35,
+   0.15,
+   0.2
+  ],
+  "shape": "beast",
+  "regions": [
+   "forsaken_land",
+   "abyss",
+   "bayam"
+  ],
+  "abilities": [
+   {
+    "name": "扑咬",
+    "kind": "damage",
+    "type": "active",
+    "power": 2.2,
+    "element": "blood",
+    "cooldown": 2.5,
+    "cost": 0,
+    "range": 2
+   },
+   {
+    "name": "恐惧咆哮",
+    "kind": "mind",
+    "type": "active",
+    "effect": "fear",
+    "duration": 4,
+    "radius": 4,
+    "cooldown": 15.0,
+    "cost": 0,
+    "range": 6
+   }
+  ],
+  "desc": "从裂口里爬出来的东西，闻起来像烧焦的硫磺。"
+ },
+ {
+  "id": "blood_servant",
+  "name": "血族仆从",
+  "creature_type": "undead",
+  "tier": 6,
+  "hp": 200,
+  "atk": 20,
+  "defense": 5,
+  "speed": 130,
+  "xp": 50,
+  "money": 30,
+  "loot": "loot_mystic",
+  "color": [
+   0.5,
+   0.15,
+   0.25
+  ],
+  "shape": "human",
+  "regions": [
+   "backlund",
+   "intis",
+   "feynapotter"
+  ],
+  "abilities": [
+   {
+    "name": "血爪",
+    "kind": "drain",
+    "type": "active",
+    "power": 2.0,
+    "heal_ratio": 0.5,
+    "cooldown": 4.0,
+    "cost": 0,
+    "range": 2
+   },
+   {
+    "name": "血雾",
+    "kind": "buff",
+    "type": "active",
+    "stat": "all",
+    "value": 0.3,
+    "duration": 15,
+    "cooldown": 30.0,
+    "cost": 0,
+    "range": 0
+   }
+  ],
+  "desc": "为某个古老家族服务的仆从，脖颈上有两个整齐的孔。"
+ },
+ {
+  "id": "deep_tentacle",
+  "name": "深海触手",
+  "creature_type": "beast",
+  "tier": 5,
+  "hp": 280,
+  "atk": 26,
+  "defense": 6,
+  "speed": 70,
+  "xp": 80,
+  "money": 20,
+  "loot": "loot_mystic",
+  "color": [
+   0.2,
+   0.35,
+   0.4
+  ],
+  "shape": "beast",
+  "regions": [
+   "sunia_sea",
+   "bayam"
+  ],
+  "abilities": [
+   {
+    "name": "绞缠",
+    "kind": "control",
+    "type": "active",
+    "effect": "root",
+    "duration": 4,
+    "radius": 2,
+    "cooldown": 8.0,
+    "cost": 0,
+    "range": 3
+   },
+   {
+    "name": "拍击",
+    "kind": "damage",
+    "type": "active",
+    "power": 2.4,
+    "element": "physical",
+    "radius": 3,
+    "cooldown": 4.0,
+    "cost": 0,
+    "range": 2
+   }
+  ],
+  "desc": "海面下伸上来的东西。没人见过它的全貌，见过的人也没法说。"
+ },
+ {
+  "id": "dark_wraith",
+  "name": "暗影怨灵",
+  "creature_type": "spirit",
+  "tier": 5,
+  "hp": 240,
+  "atk": 25,
+  "defense": 4,
+  "speed": 140,
+  "xp": 85,
+  "money": 18,
+  "loot": "loot_mystic",
+  "color": [
+   0.25,
+   0.25,
+   0.4
+  ],
+  "shape": "spirit",
+  "regions": [
+   "forsaken_land",
+   "spirit_world",
+   "backlund"
+  ],
+  "abilities": [
+   {
+    "name": "暗影穿刺",
+    "kind": "damage",
+    "type": "active",
+    "power": 2.3,
+    "element": "shadow",
+    "cooldown": 3.0,
+    "cost": 0,
+    "range": 6
+   },
+   {
+    "name": "吸取生命",
+    "kind": "drain",
+    "type": "active",
+    "power": 1.8,
+    "heal_ratio": 0.6,
+    "radius": 3,
+    "cooldown": 9.0,
+    "cost": 0,
+    "range": 4
+   }
+  ],
+  "desc": "它曾经也是人。它不记得了。"
+ },
+ {
+  "id": "grey_fog_spawn",
+  "name": "灰雾造物",
+  "creature_type": "construct",
+  "tier": 5,
+  "hp": 320,
+  "atk": 24,
+  "defense": 8,
+  "speed": 90,
+  "xp": 95,
+  "money": 35,
+  "loot": "loot_roguelike",
+  "color": [
+   0.6,
+   0.6,
+   0.65
+  ],
+  "shape": "construct",
+  "regions": [
+   "spirit_world",
+   "forsaken_land"
+  ],
+  "abilities": [
+   {
+    "name": "灰雾侵蚀",
+    "kind": "dot",
+    "type": "active",
+    "power": 1.6,
+    "element": "arcane",
+    "duration": 10,
+    "radius": 3,
+    "cooldown": 8.0,
+    "cost": 0,
+    "range": 6
+   },
+   {
+    "name": "雾中重击",
+    "kind": "damage",
+    "type": "active",
+    "power": 2.6,
+    "element": "arcane",
+    "cooldown": 3.5,
+    "cost": 0,
+    "range": 2
+   }
+  ],
+  "desc": "灰雾里聚起来的东西，形状像人，但它不知道人应该怎么站。"
+ },
+ {
+  "id": "secret_keeper",
+  "name": "密修者",
+  "creature_type": "human",
+  "tier": 4,
+  "hp": 520,
+  "atk": 30,
+  "defense": 9,
+  "speed": 120,
+  "xp": 220,
+  "money": 120,
+  "loot": "loot_roguelike",
+  "color": [
+   0.4,
+   0.3,
+   0.55
+  ],
+  "shape": "human",
+  "regions": [
+   "tingen",
+   "backlund",
+   "forsaken_land"
+  ],
+  "boss": true,
+  "abilities": [
+   {
+    "name": "秘术冲击",
+    "kind": "damage",
+    "type": "active",
+    "power": 2.8,
+    "element": "arcane",
+    "radius": 4,
+    "cooldown": 4.0,
+    "cost": 0,
+    "range": 8
+   },
+   {
+    "name": "封印术",
+    "kind": "control",
+    "type": "active",
+    "effect": "stun",
+    "duration": 3,
+    "cooldown": 16.0,
+    "cost": 0,
+    "range": 7
+   },
+   {
+    "name": "禁忌仪式",
+    "kind": "ritual",
+    "type": "active",
+    "power": 1.4,
+    "radius": 6,
+    "cooldown": 25.0,
+    "cost": 0,
+    "range": 0
+   }
+  ],
+  "desc": "他守着一段不该被记录的历史，并且愿意为它杀人。"
+ },
+ {
+  "id": "sequence5_hunter",
+  "name": "序列五·猎人",
+  "creature_type": "human",
+  "tier": 5,
+  "hp": 640,
+  "atk": 36,
+  "defense": 11,
+  "speed": 150,
+  "xp": 320,
+  "money": 180,
+  "loot": "loot_roguelike",
+  "color": [
+   0.5,
+   0.35,
+   0.2
+  ],
+  "shape": "human",
+  "regions": [
+   "lunburg",
+   "backlund",
+   "intis"
+  ],
+  "boss": true,
+  "abilities": [
+   {
+    "name": "精准射击",
+    "kind": "damage",
+    "type": "active",
+    "power": 3.0,
+    "element": "physical",
+    "cooldown": 2.5,
+    "cost": 0,
+    "range": 12
+   },
+   {
+    "name": "追踪",
+    "kind": "mark",
+    "type": "active",
+    "bonus": 0.35,
+    "duration": 15,
+    "cooldown": 10.0,
+    "cost": 0,
+    "range": 12
+   },
+   {
+    "name": "陷阱",
+    "kind": "control",
+    "type": "active",
+    "effect": "root",
+    "duration": 3,
+    "radius": 2,
+    "cooldown": 14.0,
+    "cost": 0,
+    "range": 8
+   }
+  ],
+  "desc": "他已经在暗处看了你很久。现在他决定动手。"
+ },
+ {
+  "id": "spirit_king",
+  "name": "灵界贵族",
+  "creature_type": "spirit",
+  "tier": 4,
+  "hp": 700,
+  "atk": 34,
+  "defense": 8,
+  "speed": 110,
+  "xp": 400,
+  "money": 200,
+  "loot": "loot_roguelike",
+  "color": [
+   0.45,
+   0.5,
+   0.85
+  ],
+  "shape": "god",
+  "regions": [
+   "spirit_world"
+  ],
+  "boss": true,
+  "abilities": [
+   {
+    "name": "灵体洪流",
+    "kind": "damage",
+    "type": "active",
+    "power": 3.2,
+    "element": "shadow",
+    "radius": 5,
+    "cooldown": 5.0,
+    "cost": 0,
+    "range": 9
+   },
+   {
+    "name": "附身",
+    "kind": "puppeteer",
+    "type": "active",
+    "duration": 5,
+    "cooldown": 20.0,
+    "cost": 0,
+    "range": 8
+   },
+   {
+    "name": "灵界之门",
+    "kind": "teleport",
+    "type": "active",
+    "mode": "random",
+    "distance": 8,
+    "cooldown": 8.0,
+    "cost": 0,
+    "range": 0
+   }
+  ],
+  "desc": "在灵界有一座塔的贵族。塔里挂着很多人的脸。"
+ },
+ {
+  "id": "ruin_warden",
+  "name": "遗迹看守者",
+  "creature_type": "construct",
+  "tier": 3,
+  "hp": 900,
+  "atk": 40,
+  "defense": 14,
+  "speed": 85,
+  "xp": 500,
+  "money": 300,
+  "loot": "loot_roguelike",
+  "color": [
+   0.55,
+   0.5,
+   0.4
+  ],
+  "shape": "god",
+  "regions": [
+   "roguelike"
+  ],
+  "boss": true,
+  "abilities": [
+   {
+    "name": "碾压",
+    "kind": "damage",
+    "type": "active",
+    "power": 3.4,
+    "element": "physical",
+    "radius": 3,
+    "cooldown": 4.0,
+    "cost": 0,
+    "range": 2
+   },
+   {
+    "name": "守卫领域",
+    "kind": "aura",
+    "type": "active",
+    "radius": 6,
+    "duration": 20,
+    "cooldown": 25.0,
+    "cost": 0,
+    "range": 0
+   },
+   {
+    "name": "重构",
+    "kind": "shield",
+    "type": "active",
+    "amount": 200,
+    "duration": 10,
+    "cooldown": 18.0,
+    "cost": 0,
+    "range": 0
+   }
+  ],
+  "desc": "遗迹本身长出来的一只手。它守着的东西，已经不在了。"
+ },
+ {
+  "id": "mist_butcher",
+  "name": "雾中屠夫",
+  "boss": true,
+  "creature_type": "human",
+  "hp": 820,
+  "atk": 34,
+  "defense": 8,
+  "speed": 110,
+  "xp": 260,
+  "money": 90,
+  "loot": "loot_roguelike",
+  "color": [
+   0.55,
+   0.2,
+   0.22
+  ],
+  "shape": "human",
+  "desc": "雨夜的肉铺老板，围裙上的污渍从来洗不干净。",
+  "abilities": [
+   {
+    "name": "剁骨",
+    "kind": "damage",
+    "type": "active",
+    "cooldown": 3.0,
+    "params": {
+     "power": 1.3,
+     "range": 2
+    }
+   },
+   {
+    "name": "血雾",
+    "kind": "dot",
+    "type": "active",
+    "cooldown": 8.0,
+    "params": {
+     "power": 0.5,
+     "duration": 6,
+     "radius": 3
+    }
+   }
+  ],
+  "phases": [
+   {
+    "at": 0.68,
+    "name": "雾中屠夫·开膛",
+    "atk": 1.25,
+    "speed": 1.1,
+    "abilities": [
+     {
+      "name": "连环剁骨",
+      "kind": "damage",
+      "type": "active",
+      "cooldown": 2.2,
+      "params": {
+       "power": 1.7,
+       "range": 2
+      }
+     },
+     {
+      "name": "血雾弥漫",
+      "kind": "dot",
+      "type": "active",
+      "cooldown": 7.0,
+      "params": {
+       "power": 0.7,
+       "duration": 8,
+       "radius": 4
+      }
+     }
+    ]
+   },
+   {
+    "at": 0.32,
+    "name": "雾中屠夫·无面",
+    "atk": 1.35,
+    "speed": 1.2,
+    "abilities": [
+     {
+      "name": "剥皮",
+      "kind": "drain",
+      "type": "active",
+      "cooldown": 4.0,
+      "params": {
+       "power": 1.9,
+       "range": 2
+      }
+     },
+     {
+      "name": "恐惧尖啸",
+      "kind": "mind",
+      "type": "active",
+      "cooldown": 9.0,
+      "params": {
+       "power": 0.8,
+       "duration": 5,
+       "radius": 4
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "blood_earl",
+  "name": "血色伯爵",
+  "boss": true,
+  "creature_type": "human",
+  "hp": 980,
+  "atk": 40,
+  "defense": 10,
+  "speed": 125,
+  "xp": 340,
+  "money": 140,
+  "loot": "loot_roguelike",
+  "color": [
+   0.62,
+   0.16,
+   0.2
+  ],
+  "shape": "human",
+  "desc": "在贝克兰德的上流沙龙里举杯，杯里从来不是葡萄酒。",
+  "abilities": [
+   {
+    "name": "血刃",
+    "kind": "damage",
+    "type": "active",
+    "cooldown": 2.8,
+    "params": {
+     "power": 1.5,
+     "range": 2
+    }
+   },
+   {
+    "name": "初拥",
+    "kind": "drain",
+    "type": "active",
+    "cooldown": 7.0,
+    "params": {
+     "power": 1.1,
+     "range": 2
+    }
+   },
+   {
+    "name": "血色护盾",
+    "kind": "shield",
+    "type": "active",
+    "cooldown": 12.0,
+    "params": {
+     "power": 1.4,
+     "duration": 8
+    }
+   }
+  ],
+  "phases": [
+   {
+    "at": 0.7,
+    "name": "血色伯爵·苏醒",
+    "atk": 1.2,
+    "speed": 1.15,
+    "abilities": [
+     {
+      "name": "血河",
+      "kind": "drain",
+      "type": "active",
+      "cooldown": 5.0,
+      "params": {
+       "power": 1.5,
+       "radius": 4
+      }
+     },
+     {
+      "name": "魅惑凝视",
+      "kind": "control",
+      "type": "active",
+      "cooldown": 9.0,
+      "params": {
+       "duration": 2.5,
+       "radius": 3
+      }
+     }
+    ]
+   },
+   {
+    "at": 0.3,
+    "name": "血色伯爵·真祖",
+    "atk": 1.4,
+    "speed": 1.3,
+    "abilities": [
+     {
+      "name": "血月降临",
+      "kind": "damage",
+      "type": "active",
+      "cooldown": 6.0,
+      "params": {
+       "power": 2.4,
+       "radius": 5
+      }
+     },
+     {
+      "name": "不死的躯壳",
+      "kind": "heal",
+      "type": "active",
+      "cooldown": 14.0,
+      "params": {
+       "power": 0.25
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "faceless_bishop",
+  "name": "无面主教",
+  "boss": true,
+  "creature_type": "human",
+  "hp": 760,
+  "atk": 38,
+  "defense": 7,
+  "speed": 120,
+  "xp": 320,
+  "money": 160,
+  "loot": "loot_roguelike",
+  "color": [
+   0.45,
+   0.35,
+   0.62
+  ],
+  "shape": "human",
+  "desc": "他的脸是一张空白的面具，声音却像你认识的每一个人。",
+  "abilities": [
+   {
+    "name": "精神刺",
+    "kind": "mind",
+    "type": "active",
+    "cooldown": 3.0,
+    "params": {
+     "power": 1.0,
+     "range": 4
+    }
+   },
+   {
+    "name": "幻梦",
+    "kind": "dream",
+    "type": "active",
+    "cooldown": 8.0,
+    "params": {
+     "power": 0.6,
+     "duration": 5,
+     "radius": 3
+    }
+   },
+   {
+    "name": "替身",
+    "kind": "clone",
+    "type": "active",
+    "cooldown": 14.0,
+    "params": {
+     "count": 1,
+     "power": 0.4
+    }
+   }
+  ],
+  "phases": [
+   {
+    "at": 0.66,
+    "name": "无面主教·千面",
+    "atk": 1.2,
+    "speed": 1.1,
+    "abilities": [
+     {
+      "name": "万相低语",
+      "kind": "mind",
+      "type": "active",
+      "cooldown": 4.5,
+      "params": {
+       "power": 1.2,
+       "radius": 4
+      }
+     },
+     {
+      "name": "梦境牢笼",
+      "kind": "control",
+      "type": "active",
+      "cooldown": 10.0,
+      "params": {
+       "duration": 3.0,
+       "radius": 3
+      }
+     }
+    ]
+   },
+   {
+    "at": 0.28,
+    "name": "无面主教·真容",
+    "atk": 1.3,
+    "speed": 1.15,
+    "abilities": [
+     {
+      "name": "精神坍塌",
+      "kind": "damage",
+      "type": "active",
+      "cooldown": 5.5,
+      "params": {
+       "power": 2.2,
+       "radius": 5
+      }
+     },
+     {
+      "name": "群体梦魇",
+      "kind": "mind",
+      "type": "active",
+      "cooldown": 12.0,
+      "params": {
+       "duration": 4.0,
+       "radius": 4,
+       "special": "nightmare"
+      }
+     }
+    ]
+   }
+  ],
+  "domain": {
+   "map": "rift_arena",
+   "name": "异空间·无面剧场",
+   "trigger": 0.55,
+   "duration": 90,
+   "sanity": 1.4,
+   "tint": [
+    1.0,
+    0.72,
+    0.66
+   ],
+   "intro": "观众席上没有脸。你被推上了舞台。"
+  }
+ },
+ {
+  "id": "deep_high_priest",
+  "name": "深潜者大祭司",
+  "boss": true,
+  "creature_type": "beast",
+  "hp": 1100,
+  "atk": 44,
+  "defense": 12,
+  "speed": 95,
+  "xp": 400,
+  "money": 200,
+  "loot": "loot_roguelike",
+  "color": [
+   0.18,
+   0.42,
+   0.45
+  ],
+  "shape": "beast",
+  "desc": "从拜亚姆港的深水里爬上来，身上还挂着不属于这个时代的贝币。",
+  "abilities": [
+   {
+    "name": "触手横扫",
+    "kind": "damage",
+    "type": "active",
+    "cooldown": 3.2,
+    "params": {
+     "power": 1.6,
+     "radius": 3
+    }
+   },
+   {
+    "name": "深海之歌",
+    "kind": "mind",
+    "type": "active",
+    "cooldown": 9.0,
+    "params": {
+     "power": 0.7,
+     "duration": 5,
+     "radius": 5
+    }
+   }
+  ],
+  "phases": [
+   {
+    "at": 0.65,
+    "name": "深潜者大祭司·增殖",
+    "atk": 1.15,
+    "speed": 1.0,
+    "abilities": [
+     {
+      "name": "触手群",
+      "kind": "summon",
+      "type": "active",
+      "cooldown": 14.0,
+      "params": {
+       "count": 2,
+       "power": 0.3
+      }
+     },
+     {
+      "name": "腐蚀之雨",
+      "kind": "dot",
+      "type": "active",
+      "cooldown": 8.0,
+      "params": {
+       "power": 0.8,
+       "duration": 6,
+       "radius": 5
+      }
+     }
+    ]
+   },
+   {
+    "at": 0.25,
+    "name": "深潜者大祭司·海神化身",
+    "atk": 1.35,
+    "speed": 1.1,
+    "abilities": [
+     {
+      "name": "怒涛",
+      "kind": "damage",
+      "type": "active",
+      "cooldown": 5.0,
+      "params": {
+       "power": 2.6,
+       "radius": 5
+      }
+     },
+     {
+      "name": "深海庇护",
+      "kind": "shield",
+      "type": "active",
+      "cooldown": 15.0,
+      "params": {
+       "power": 2.0,
+       "duration": 10
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sharon_lady",
+  "name": "雪伦夫人",
+  "boss": true,
+  "creature_type": "undead",
+  "hp": 460,
+  "atk": 24,
+  "defense": 4,
+  "speed": 96,
+  "xp": 160,
+  "money": 70,
+  "loot": "loot_roguelike",
+  "color": [
+   0.62,
+   0.24,
+   0.42
+  ],
+  "shape": "wraith",
+  "desc": "廷根社交圈里永远得体的寡妇。她的镜子里没有活人的影子。",
+  "abilities": [
+   {
+    "name": "诅咒之吻",
+    "kind": "curse",
+    "type": "active",
+    "cooldown": 5.0,
+    "params": {
+     "power": 1.2,
+     "range": 3,
+     "duration": 6
+    }
+   },
+   {
+    "name": "镜中倒影",
+    "kind": "mind",
+    "type": "active",
+    "cooldown": 9.0,
+    "params": {
+     "power": 0.7,
+     "duration": 4,
+     "radius": 3
+    }
+   }
+  ],
+  "phases": [
+   {
+    "at": 0.62,
+    "name": "雪伦夫人·镜魇",
+    "atk": 1.2,
+    "speed": 1.1,
+    "abilities": [
+     {
+      "name": "碎裂镜面",
+      "kind": "damage",
+      "type": "active",
+      "cooldown": 3.5,
+      "params": {
+       "power": 1.5,
+       "range": 4
+      }
+     },
+     {
+      "name": "怨灵尖啸",
+      "kind": "mind",
+      "type": "active",
+      "cooldown": 8.0,
+      "params": {
+       "power": 0.9,
+       "duration": 5,
+       "radius": 4
+      }
+     }
+    ]
+   },
+   {
+    "at": 0.28,
+    "name": "雪伦夫人·真容",
+    "atk": 1.35,
+    "speed": 1.2,
+    "abilities": [
+     {
+      "name": "生命汲取",
+      "kind": "drain",
+      "type": "active",
+      "cooldown": 4.0,
+      "params": {
+       "power": 1.8,
+       "range": 3
+      }
+     },
+     {
+      "name": "诅咒爆发",
+      "kind": "curse",
+      "type": "active",
+      "cooldown": 7.0,
+      "params": {
+       "power": 1.4,
+       "duration": 8
+      }
+     }
+    ]
+   }
+  ],
+  "domain": {
+   "map": "rift_arena",
+   "name": "镜中回廊",
+   "trigger": 0.48,
+   "duration": 80,
+   "sanity": 1.2,
+   "tint": [
+    0.92,
+    0.74,
+    0.98
+   ],
+   "intro": "镜子从四面合拢。每一面里都有一个你。"
+  }
+ },
+ {
+  "id": "ins_zangwill",
+  "name": "因斯·赞格威尔",
+  "boss": true,
+  "creature_type": "human",
+  "hp": 1680,
+  "atk": 42,
+  "defense": 12,
+  "speed": 118,
+  "xp": 520,
+  "money": 240,
+  "loot": "loot_roguelike",
+  "color": [
+   0.18,
+   0.16,
+   0.24
+  ],
+  "shape": "human",
+  "desc": "前黑夜教会大主教，如今披着守夜人的外衣。他走到哪里，死亡就跟到哪里。",
+  "abilities": [
+   {
+    "name": "亡者之握",
+    "kind": "damage",
+    "type": "active",
+    "cooldown": 4.0,
+    "params": {
+     "power": 1.4,
+     "range": 3
+    }
+   },
+   {
+    "name": "厄运宣告",
+    "kind": "curse",
+    "type": "active",
+    "cooldown": 8.0,
+    "params": {
+     "power": 0.8,
+     "duration": 7,
+     "range": 4
+    }
+   }
+  ],
+  "phases": [
+   {
+    "at": 0.7,
+    "name": "因斯·赞格威尔·守夜",
+    "atk": 1.2,
+    "speed": 1.1,
+    "abilities": [
+     {
+      "name": "黑暗侵袭",
+      "kind": "dot",
+      "type": "active",
+      "cooldown": 6.0,
+      "params": {
+       "power": 0.7,
+       "duration": 6,
+       "radius": 4
+      }
+     },
+     {
+      "name": "亡灵召引",
+      "kind": "summon",
+      "type": "active",
+      "cooldown": 12.0,
+      "params": {
+       "power": 1.0,
+       "count": 3
+      }
+     }
+    ]
+   },
+   {
+    "at": 0.35,
+    "name": "因斯·赞格威尔·死神",
+    "atk": 1.4,
+    "speed": 1.2,
+    "abilities": [
+     {
+      "name": "死亡凝视",
+      "kind": "drain",
+      "type": "active",
+      "cooldown": 4.5,
+      "params": {
+       "power": 2.0,
+       "range": 4
+      }
+     },
+     {
+      "name": "终末丧钟",
+      "kind": "mind",
+      "type": "active",
+      "cooldown": 9.0,
+      "params": {
+       "power": 1.2,
+       "duration": 5,
+       "radius": 5
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "divine_child",
+  "name": "邪神子嗣",
+  "boss": true,
+  "creature_type": "beast",
+  "hp": 2350,
+  "atk": 46,
+  "defense": 10,
+  "speed": 88,
+  "xp": 680,
+  "money": 320,
+  "loot": "loot_roguelike",
+  "color": [
+   0.36,
+   0.12,
+   0.14
+  ],
+  "shape": "tentacle",
+  "desc": "从血肉与祷词里长出来的东西，每一次呼吸都在把周围的现实推向失控。",
+  "abilities": [
+   {
+    "name": "污秽触须",
+    "kind": "damage",
+    "type": "active",
+    "cooldown": 3.2,
+    "params": {
+     "power": 1.5,
+     "range": 4
+    }
+   },
+   {
+    "name": "低语侵蚀",
+    "kind": "mind",
+    "type": "active",
+    "cooldown": 8.0,
+    "params": {
+     "power": 0.9,
+     "duration": 6,
+     "radius": 5
+    }
+   }
+  ],
+  "phases": [
+   {
+    "at": 0.66,
+    "name": "邪神子嗣·孵化",
+    "atk": 1.25,
+    "speed": 1.15,
+    "abilities": [
+     {
+      "name": "血肉喷涌",
+      "kind": "dot",
+      "type": "active",
+      "cooldown": 6.0,
+      "params": {
+       "power": 0.9,
+       "duration": 8,
+       "radius": 5
+      }
+     },
+     {
+      "name": "召唤信徒",
+      "kind": "summon",
+      "type": "active",
+      "cooldown": 14.0,
+      "params": {
+       "power": 1.0,
+       "count": 4
+      }
+     }
+    ]
+   },
+   {
+    "at": 0.3,
+    "name": "邪神子嗣·降临",
+    "atk": 1.5,
+    "speed": 1.25,
+    "abilities": [
+     {
+      "name": "现实崩解",
+      "kind": "damage",
+      "type": "active",
+      "cooldown": 4.0,
+      "params": {
+       "power": 2.2,
+       "range": 5
+      }
+     },
+     {
+      "name": "疯狂领域",
+      "kind": "mind",
+      "type": "active",
+      "cooldown": 8.0,
+      "params": {
+       "power": 1.4,
+       "duration": 6,
+       "radius": 6
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "river_wraith",
+  "name": "溺亡者",
+  "creature_type": "undead",
+  "hp": 95,
+  "atk": 13,
+  "defense": 2,
+  "speed": 98,
+  "xp": 28,
+  "money": 12,
+  "loot": "loot_common",
+  "color": [
+   0.28,
+   0.42,
+   0.5
+  ],
+  "shape": "wraith",
+  "desc": "从河底爬回来的东西，头发里缠着水草，嘴里不断吐出水。",
+  "abilities": [
+   {
+    "name": "溺水之握",
+    "kind": "drain",
+    "type": "active",
+    "cooldown": 5.0,
+    "params": {
+     "power": 1.2,
+     "range": 2
+    }
+   },
+   {
+    "name": "水草缠足",
+    "kind": "control",
+    "type": "active",
+    "cooldown": 9.0,
+    "params": {
+     "effect": "root",
+     "duration": 2.0,
+     "radius": 2
+    }
+   }
+  ]
+ },
+ {
+  "id": "storm_zealot",
+  "name": "风暴狂信徒",
+  "creature_type": "human",
+  "hp": 130,
+  "atk": 17,
+  "defense": 3,
+  "speed": 105,
+  "xp": 34,
+  "money": 18,
+  "loot": "loot_common",
+  "color": [
+   0.24,
+   0.38,
+   0.52
+  ],
+  "shape": "human",
+  "desc": "把雷暴当作神谕的人。嘴里念着风与海，手里握着刀。",
+  "abilities": [
+   {
+    "name": "链状闪电",
+    "kind": "damage",
+    "type": "active",
+    "cooldown": 5.5,
+    "params": {
+     "power": 1.35,
+     "range": 4,
+     "element": "lightning"
+    }
+   },
+   {
+    "name": "风暴庇护",
+    "kind": "shield",
+    "type": "active",
+    "cooldown": 12.0,
+    "params": {
+     "power": 1.0,
+     "duration": 6
+    }
+   }
+  ]
+ },
+ {
+  "id": "flesh_crawler",
+  "name": "血肉爬行者",
+  "creature_type": "beast",
+  "hp": 165,
+  "atk": 19,
+  "defense": 3,
+  "speed": 112,
+  "xp": 38,
+  "money": 20,
+  "loot": "loot_common",
+  "color": [
+   0.55,
+   0.22,
+   0.24
+  ],
+  "shape": "beast",
+  "desc": "没有皮肤的东西，用肋骨贴着地面爬。它闻得到血。",
+  "abilities": [
+   {
+    "name": "撕裂",
+    "kind": "damage",
+    "type": "active",
+    "cooldown": 4.0,
+    "params": {
+     "power": 1.4,
+     "range": 2
+    }
+   },
+   {
+    "name": "腐蚀吐息",
+    "kind": "dot",
+    "type": "active",
+    "cooldown": 8.0,
+    "params": {
+     "power": 0.55,
+     "duration": 6,
+     "radius": 3
+    }
+   }
+  ]
+ },
+ {
+  "id": "drowned_choir",
+  "name": "溺亡唱诗班",
+  "creature_type": "spirit",
+  "hp": 110,
+  "atk": 15,
+  "defense": 1,
+  "speed": 92,
+  "xp": 32,
+  "money": 16,
+  "loot": "loot_common",
+  "color": [
+   0.38,
+   0.5,
+   0.6
+  ],
+  "shape": "spirit",
+  "desc": "还保持着合唱队形的亡魂。她们只唱一首歌，听过的人会想跟着走。",
+  "abilities": [
+   {
+    "name": "安魂曲",
+    "kind": "mind",
+    "type": "active",
+    "cooldown": 8.0,
+    "params": {
+     "power": 0.8,
+     "duration": 5,
+     "radius": 4,
+     "effect": "sleep"
+    }
+   },
+   {
+    "name": "水声和声",
+    "kind": "curse",
+    "type": "active",
+    "cooldown": 6.0,
+    "params": {
+     "power": 0.7,
+     "duration": 5,
+     "radius": 3
+    }
+   }
+  ]
+ },
+ {
+  "id": "river_cardinal",
+  "name": "河底枢机",
+  "boss": true,
+  "creature_type": "undead",
+  "hp": 1950,
+  "atk": 44,
+  "defense": 12,
+  "speed": 96,
+  "xp": 620,
+  "money": 300,
+  "loot": "loot_roguelike",
+  "color": [
+   0.18,
+   0.32,
+   0.4
+  ],
+  "shape": "human",
+  "desc": "沉在河底的枢机主教。法袍被水泡成了黑色，钟舌从他的胸腔里长出来。",
+  "abilities": [
+   {
+    "name": "潮汐重压",
+    "kind": "damage",
+    "type": "active",
+    "cooldown": 4.0,
+    "params": {
+     "power": 1.5,
+     "range": 3
+    }
+   },
+   {
+    "name": "溺亡祷言",
+    "kind": "curse",
+    "type": "active",
+    "cooldown": 7.0,
+    "params": {
+     "power": 0.9,
+     "duration": 7,
+     "radius": 4
+    }
+   }
+  ],
+  "phases": [
+   {
+    "at": 0.7,
+    "name": "河底枢机·涨潮",
+    "atk": 1.2,
+    "speed": 1.1,
+    "abilities": [
+     {
+      "name": "钟波",
+      "kind": "mind",
+      "type": "active",
+      "cooldown": 7.0,
+      "params": {
+       "power": 1.0,
+       "duration": 5,
+       "radius": 5
+      }
+     },
+     {
+      "name": "水牢",
+      "kind": "control",
+      "type": "active",
+      "cooldown": 9.0,
+      "params": {
+       "effect": "root",
+       "duration": 2.5,
+       "radius": 4
+      }
+     }
+    ]
+   },
+   {
+    "at": 0.32,
+    "name": "河底枢机·溺亡圣礼",
+    "atk": 1.45,
+    "speed": 1.2,
+    "abilities": [
+     {
+      "name": "万钟齐鸣",
+      "kind": "damage",
+      "type": "active",
+      "cooldown": 4.5,
+      "params": {
+       "power": 2.1,
+       "range": 5
+      }
+     },
+     {
+      "name": "深渊回响",
+      "kind": "drain",
+      "type": "active",
+      "cooldown": 6.0,
+      "params": {
+       "power": 1.8,
+       "range": 5
+      }
+     },
+     {
+      "name": "召引溺者",
+      "kind": "summon",
+      "type": "active",
+      "cooldown": 13.0,
+      "params": {
+       "power": 1.0,
+       "count": 3
+      }
+     }
+    ]
+   }
+  ],
+  "domain": {
+   "map": "dream_arena",
+   "name": "梦境·河底钟楼",
+   "trigger": 0.62,
+   "duration": 100,
+   "sanity": 1.0,
+   "tint": [
+    0.86,
+    0.76,
+    1.0
+   ],
+   "intro": "钟声从你的胸腔里响起。河底的梦境张开了口。"
+  }
+ },
+ {
+  "id": "cathedral_watcher",
+  "name": "圣赛琳娜的守夜人",
+  "boss": true,
+  "creature_type": "undead",
+  "hp": 1750,
+  "atk": 43,
+  "defense": 13,
+  "speed": 104,
+  "xp": 580,
+  "money": 280,
+  "loot": "loot_roguelike",
+  "color": [
+   0.32,
+   0.3,
+   0.42
+  ],
+  "shape": "human",
+  "desc": "大教堂最后一任守夜人。他死在自己看守的钟楼下，却仍旧提着灯，在每一排长椅之间巡逻。灯照到谁，谁就会想起自己最不愿记起的一夜。",
+  "abilities": [
+   {
+    "name": "守夜灯",
+    "kind": "mind",
+    "type": "active",
+    "cooldown": 4.0,
+    "params": {
+     "power": 1.1,
+     "range": 4,
+     "duration": 3
+    }
+   },
+   {
+    "name": "钟摆斩",
+    "kind": "damage",
+    "type": "active",
+    "cooldown": 3.2,
+    "params": {
+     "power": 1.5,
+     "range": 2
+    }
+   },
+   {
+    "name": "静默祷言",
+    "kind": "curse",
+    "type": "active",
+    "cooldown": 8.0,
+    "params": {
+     "power": 0.8,
+     "duration": 6,
+     "radius": 4
+    }
+   }
+  ],
+  "phases": [
+   {
+    "at": 0.7,
+    "name": "守夜人·燃灯",
+    "atk": 1.2,
+    "speed": 1.12,
+    "abilities": [
+     {
+      "name": "灯火巡行",
+      "kind": "dot",
+      "type": "active",
+      "cooldown": 6.0,
+      "params": {
+       "power": 0.75,
+       "duration": 6,
+       "radius": 4
+      }
+     },
+     {
+      "name": "无人应答",
+      "kind": "summon",
+      "type": "active",
+      "cooldown": 12.0,
+      "params": {
+       "power": 1.0,
+       "count": 2
+      }
+     }
+    ]
+   },
+   {
+    "at": 0.32,
+    "name": "守夜人·无灯",
+    "atk": 1.45,
+    "speed": 1.22,
+    "abilities": [
+     {
+      "name": "最后一遍晚祷",
+      "kind": "mind",
+      "type": "active",
+      "cooldown": 4.5,
+      "params": {
+       "power": 1.6,
+       "duration": 4,
+       "radius": 5
+      }
+     },
+     {
+      "name": "钟绳",
+      "kind": "control",
+      "type": "active",
+      "cooldown": 9.0,
+      "params": {
+       "effect": "root",
+       "duration": 2.5,
+       "radius": 4
+      }
+     },
+     {
+      "name": "守夜人的审判",
+      "kind": "damage",
+      "type": "active",
+      "cooldown": 5.5,
+      "params": {
+       "power": 2.3,
+       "range": 4
+      }
+     }
+    ]
+   }
+  ],
+  "domain": {
+   "map": "rift_arena",
+   "name": "异空间·无钟之堂",
+   "trigger": 0.58,
+   "duration": 90,
+   "sanity": 1.35,
+   "tint": [
+    0.62,
+    0.58,
+    0.86
+   ],
+   "intro": "长椅一直延伸到看不见的地方。所有的钟都没有舌头，只有你的心跳在替它们报时。"
+  }
+ },
+ {
+  "id": "cult_zealot",
+  "name": "邪教狂信徒",
+  "creature_type": "human",
+  "tier": 9,
+  "pathway": "pathway_hanged",
+  "hp": 95,
+  "atk": 12,
+  "defense": 2,
+  "speed": 112,
+  "xp": 18,
+  "money": 12,
+  "loot": "loot_common",
+  "color": [
+   0.55,
+   0.32,
+   0.32
+  ],
+  "shape": "human",
+  "abilities": [
+   {
+    "name": "血祷",
+    "kind": "damage",
+    "type": "active",
+    "power": 1.6,
+    "element": "blood",
+    "radius": 2.2,
+    "range": 2.6,
+    "cooldown": 8.0
+   },
+   {
+    "name": "狂热",
+    "kind": "buff",
+    "type": "active",
+    "power": 1.0,
+    "radius": 1.0,
+    "range": 1.0,
+    "cooldown": 14.0,
+    "params": {
+     "atk_pct": 0.25,
+     "duration": 6
+    }
+   }
+  ]
+ },
+ {
+  "id": "cult_officiant",
+  "name": "邪教大主教",
+  "creature_type": "human",
+  "tier": 6,
+  "pathway": "pathway_hanged",
+  "boss": true,
+  "hp": 2200,
+  "atk": 34,
+  "defense": 9,
+  "speed": 104,
+  "xp": 1000,
+  "money": 600,
+  "loot": "loot_roguelike",
+  "color": [
+   0.6,
+   0.18,
+   0.2
+  ],
+  "shape": "human",
+  "abilities": [
+   {
+    "name": "血肉圣餐",
+    "kind": "drain",
+    "type": "active",
+    "power": 2.0,
+    "element": "blood",
+    "radius": 3.0,
+    "range": 5.0,
+    "cooldown": 10.0
+   },
+   {
+    "name": "痛苦赞歌",
+    "kind": "curse",
+    "type": "active",
+    "power": 1.4,
+    "element": "blood",
+    "radius": 4.0,
+    "range": 6.0,
+    "cooldown": 13.0
+   },
+   {
+    "name": "亵渎新星",
+    "kind": "damage",
+    "type": "active",
+    "power": 2.6,
+    "element": "blood",
+    "radius": 3.6,
+    "range": 5.0,
+    "cooldown": 9.0
+   }
+  ],
+  "phases": [
+   {
+    "at": 0.55,
+    "name": "血肉具现",
+    "atk": 1.2,
+    "speed": 1.05,
+    "abilities": [
+     {
+      "name": "千手血潮",
+      "kind": "damage",
+      "type": "active",
+      "power": 2.2,
+      "element": "blood",
+      "radius": 5.0,
+      "range": 6.0,
+      "cooldown": 8.0
+     },
+     {
+      "name": "献祭回响",
+      "kind": "drain",
+      "type": "active",
+      "power": 2.2,
+      "element": "blood",
+      "radius": 3.6,
+      "range": 5.0,
+      "cooldown": 11.0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mist_wolf",
+  "name": "雾中狼",
+  "creature_type": "beast",
+  "tier": 9,
+  "hp": 80,
+  "atk": 13,
+  "defense": 1,
+  "speed": 142,
+  "xp": 16,
+  "money": 8,
+  "loot": "loot_common",
+  "color": [
+   0.34,
+   0.38,
+   0.42
+  ],
+  "shape": "beast",
+  "abilities": [
+   {
+    "name": "雾扑",
+    "kind": "damage",
+    "type": "active",
+    "power": 1.5,
+    "element": "physical",
+    "radius": 1.6,
+    "range": 3.2,
+    "cooldown": 7.0
+   },
+   {
+    "name": "撕裂",
+    "kind": "dot",
+    "type": "active",
+    "power": 1.0,
+    "element": "physical",
+    "radius": 1.2,
+    "range": 2.2,
+    "cooldown": 10.0
+   }
+  ]
+ },
+ {
+  "id": "moor_hound",
+  "name": "荒原猎犬",
+  "creature_type": "beast",
+  "tier": 8,
+  "hp": 130,
+  "atk": 18,
+  "defense": 3,
+  "speed": 132,
+  "xp": 26,
+  "money": 14,
+  "loot": "loot_common",
+  "color": [
+   0.42,
+   0.3,
+   0.22
+  ],
+  "shape": "beast",
+  "abilities": [
+   {
+    "name": "扑咬",
+    "kind": "damage",
+    "type": "active",
+    "power": 1.8,
+    "element": "physical",
+    "radius": 1.8,
+    "range": 3.0,
+    "cooldown": 8.0
+   },
+   {
+    "name": "低吼",
+    "kind": "buff",
+    "type": "active",
+    "power": 1.0,
+    "element": "physical",
+    "radius": 1.0,
+    "range": 1.0,
+    "cooldown": 16.0,
+    "params": {
+     "atk_pct": 0.3,
+     "duration": 5
+    }
+   }
+  ]
+ },
+ {
+  "id": "inner_demon",
+  "name": "心魔",
+  "creature_type": "spirit",
+  "tier": 8,
+  "hp": 260,
+  "atk": 20,
+  "defense": 4,
+  "speed": 125,
+  "xp": 45,
+  "money": 0,
+  "loot": "loot_common",
+  "color": [
+   0.55,
+   0.2,
+   0.7
+  ],
+  "shape": "spirit",
+  "abilities": [
+   {
+    "name": "镜中低语",
+    "kind": "mind",
+    "type": "active",
+    "power": 1.2,
+    "element": "spirit",
+    "radius": 3.0,
+    "range": 3.5,
+    "cooldown": 9.0
+   },
+   {
+    "name": "自我否定",
+    "kind": "debuff",
+    "type": "active",
+    "power": 0.6,
+    "element": "spirit",
+    "radius": 2.5,
+    "range": 3.0,
+    "cooldown": 11.0
+   },
+   {
+    "name": "灰雾突刺",
+    "kind": "damage",
+    "type": "active",
+    "power": 1.6,
+    "element": "spirit",
+    "radius": 1.5,
+    "range": 3.0,
+    "cooldown": 7.0
+   }
+  ]
+ },
+ {
+  "id": "ritual_guardian",
+  "name": "仪式守门者",
+  "creature_type": "construct",
+  "tier": 6,
+  "boss": true,
+  "hp": 1800,
+  "atk": 28,
+  "defense": 8,
+  "speed": 96,
+  "xp": 700,
+  "money": 300,
+  "loot": "loot_roguelike",
+  "color": [
+   0.5,
+   0.42,
+   0.28
+  ],
+  "shape": "construct",
+  "abilities": [
+   {
+    "name": "钟摆重击",
+    "kind": "damage",
+    "type": "active",
+    "power": 2.2,
+    "element": "physical",
+    "radius": 2.5,
+    "range": 3.0,
+    "cooldown": 7.0
+   },
+   {
+    "name": "禁闭铁幕",
+    "kind": "control",
+    "type": "active",
+    "power": 1.0,
+    "element": "physical",
+    "radius": 3.2,
+    "range": 4.0,
+    "cooldown": 13.0
+   },
+   {
+    "name": "守门人怒吼",
+    "kind": "buff",
+    "type": "active",
+    "power": 1.0,
+    "element": "physical",
+    "radius": 1.0,
+    "range": 1.0,
+    "cooldown": 16.0
+   }
+  ]
+ },
+ {
+  "id": "spar_partner",
+  "name": "切磋对手",
+  "creature_type": "human",
+  "tier": 8,
+  "hp": 520,
+  "atk": 18,
+  "defense": 5,
+  "speed": 128,
+  "xp": 80,
+  "money": 0,
+  "loot": "loot_common",
+  "color": [
+   0.45,
+   0.55,
+   0.62
+  ],
+  "shape": "human",
+  "abilities": [
+   {
+    "name": "试探刺击",
+    "kind": "damage",
+    "type": "active",
+    "power": 1.2,
+    "element": "physical",
+    "radius": 1.4,
+    "range": 2.4,
+    "cooldown": 4.0
+   },
+   {
+    "name": "卸力",
+    "kind": "shield",
+    "type": "active",
+    "power": 1.2,
+    "element": "physical",
+    "radius": 1.0,
+    "range": 1.0,
+    "cooldown": 9.0
+   },
+   {
+    "name": "反击架势",
+    "kind": "buff",
+    "type": "active",
+    "power": 1.0,
+    "element": "physical",
+    "radius": 1.0,
+    "range": 1.0,
+    "cooldown": 12.0
+   }
+  ]
+ }
+]

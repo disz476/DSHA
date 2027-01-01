@@ -1,0 +1,110 @@
+[
+  {
+    "id": "aurora_order",
+    "name": "极光会",
+    "deity": "真实造物主",
+    "god_id": "true_creator",
+    "pathway": "pathway_hanged",
+    "color": [
+      0.85,
+      0.72,
+      0.3
+    ],
+    "rank": 3,
+    "doctrine": "血肉与痛苦是通往真实的阶梯。",
+    "ritual": "血肉赞歌",
+    "stronghold": "极光圣所",
+    "reward": "mat_divinity_shard",
+    "desc": "在贝克兰德与廷根的暗巷里传教，用活人修补‘真实’的躯体。"
+  },
+  {
+    "id": "witch_coven",
+    "name": "魔女教派",
+    "deity": "原初魔女",
+    "god_id": "primordial_witch",
+    "pathway": "pathway_demoness",
+    "color": [
+      0.72,
+      0.25,
+      0.5
+    ],
+    "rank": 3,
+    "doctrine": "欲望即权柄，灾难即洗礼。",
+    "ritual": "灾祸之宴",
+    "stronghold": "灰堡",
+    "reward": "mat_divinity_shard",
+    "desc": "由高阶魔女掌控的秘密结社，擅长诅咒、瘟疫与替身。"
+  },
+  {
+    "id": "rose_school",
+    "name": "玫瑰学派",
+    "deity": "被缚之神",
+    "god_id": "chained_god",
+    "pathway": "pathway_chained",
+    "color": [
+      0.55,
+      0.35,
+      0.62
+    ],
+    "rank": 3,
+    "doctrine": "放纵是枷锁，痛苦是解药。",
+    "ritual": "缚神之舞",
+    "stronghold": "荆棘庭院",
+    "reward": "mat_divinity_shard",
+    "desc": "在南大陆与海上航线活动，以欲望和束缚仪式制造失控者。"
+  },
+  {
+    "id": "demon_family",
+    "name": "恶魔家族",
+    "deity": "恶魔君王",
+    "god_id": "demon_king",
+    "pathway": "pathway_abyss",
+    "color": [
+      0.7,
+      0.18,
+      0.18
+    ],
+    "rank": 4,
+    "doctrine": "契约高于一切，灵魂只是利息。",
+    "ritual": "深渊献祭",
+    "stronghold": "血契厅",
+    "reward": "mat_divinity_shard",
+    "desc": "古老家族以血契维系的邪神势力，擅长召唤、契约与腐蚀。"
+  },
+  {
+    "id": "desire_cult",
+    "name": "欲望母树教团",
+    "deity": "欲望母树",
+    "god_id": "desire_tree",
+    "pathway": "pathway_abyss",
+    "color": [
+      0.8,
+      0.4,
+      0.6
+    ],
+    "rank": 5,
+    "doctrine": "让欲望开花，让理智枯萎。",
+    "ritual": "万欲绽放",
+    "stronghold": "母树庭院",
+    "reward": "mat_source_key",
+    "desc": "外神信仰渗入梦境与酒馆，用美梦把人养成容器。"
+  },
+  {
+    "id": "decay_church",
+    "name": "衰败教会",
+    "deity": "衰败君王",
+    "god_id": "decay_king",
+    "pathway": "",
+    "color": [
+      0.42,
+      0.48,
+      0.35
+    ],
+    "rank": 5,
+    "doctrine": "万物皆朽，唯衰败长存。",
+    "ritual": "腐朽圣餐",
+    "stronghold": "枯骨礼拜堂",
+    "reward": "mat_source_key",
+    "desc": "在墓地与旧战场传播‘安息’，把活人变成会行走的腐烂。"
+  }
+]

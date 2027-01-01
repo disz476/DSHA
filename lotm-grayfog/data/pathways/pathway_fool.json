@@ -1,0 +1,1714 @@
+{
+  "id": "pathway_fool",
+  "short": "fool",
+  "name": "愚者途径",
+  "common_name": "占卜家途径",
+  "tarot": "愚者",
+  "group": "secrets",
+  "group_name": "诡秘之主",
+  "sefirah": "源堡",
+  "sefirah_confidence": "高",
+  "god": "愚者",
+  "adjacent": [
+    "pathway_door",
+    "pathway_error"
+  ],
+  "theme": "隐匿、命运与历史的戏法。以占卜窥见走向，以秘偶与诡术改写结局，最终成为灰雾之上的主宰。",
+  "combat_style": "信息优势 + 位移 + 控制。伤害不高但极难被抓住，靠替身、错位与预判把战斗拖进自己的节奏。",
+  "profile": {
+    "hp": 0.9,
+    "atk": 0.95,
+    "spirit": 1.3,
+    "def": 0.9
+  },
+  "source": "原著序列名 + 游戏化演绎",
+  "confidence": "高",
+  "sequences": [
+    {
+      "seq": 9,
+      "name": "占卜家",
+      "tier": "低序列",
+      "effects": "服食后灵视开启，能看见灵体与残留的灵性痕迹；可进行占卜、卜杖寻物与最基础的仪式魔法。",
+      "abilities": [
+        {
+          "name": "灵视",
+          "kind": "buff",
+          "type": "active",
+          "desc": "开启灵视观察气场与灵体，洞察非凡与隐藏之物。",
+          "cooldown": 14.5,
+          "cost": 8.0,
+          "params": {},
+          "id": "fool_s9_00",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "spirit",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 9
+        },
+        {
+          "name": "占卜",
+          "kind": "divination",
+          "type": "active",
+          "desc": "卡牌、灵摆、占星与卜杖寻物，获得方向性启示。",
+          "cooldown": 14.5,
+          "cost": 8.0,
+          "params": {},
+          "id": "fool_s9_01",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "arcane",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 9
+        },
+        {
+          "name": "仪式魔法",
+          "kind": "ritual",
+          "type": "active",
+          "desc": "布置祭坛、烛火与象征符号举行仪式魔法；准备繁琐，不适合遭遇战。",
+          "cooldown": 14.5,
+          "cost": 8.0,
+          "params": {},
+          "id": "fool_s9_02",
+          "tags": [],
+          "icon": "ab_ritual",
+          "element": "arcane",
+          "radius": 0.0,
+          "fx": "ritual",
+          "range": 0.0,
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 9
+        },
+        {
+          "name": "神秘学博学",
+          "kind": "passive",
+          "type": "passive",
+          "desc": "神秘学知识比同层次非凡者更专业、更博学。",
+          "cooldown": 0.0,
+          "cost": 0.0,
+          "params": {},
+          "id": "fool_s9_03",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "arcane",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 9
+        },
+        {
+          "name": "卜杖寻物",
+          "kind": "divination",
+          "type": "active",
+          "desc": "借助卜杖寻找失物或目标的方位。",
+          "cooldown": 20,
+          "cost": 10,
+          "params": {},
+          "icon": "ab_eye",
+          "element": "arcane",
+          "radius": 0.0,
+          "range": 6.0,
+          "fx": "divination",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 9,
+          "id": "fool_s9_04"
+        },
+        {
+          "name": "占星术",
+          "kind": "divination",
+          "type": "active",
+          "desc": "通过星相与占星盘进行占卜，窥探启示。",
+          "cooldown": 22,
+          "cost": 12,
+          "params": {},
+          "icon": "ab_eye",
+          "element": "arcane",
+          "radius": 0.0,
+          "range": 6.0,
+          "fx": "divination",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 9,
+          "id": "fool_s9_05"
+        },
+        {
+          "name": "卡牌占卜",
+          "kind": "divination",
+          "type": "active",
+          "desc": "以塔罗牌进行占卜，解读象征与启示。",
+          "cooldown": 18,
+          "cost": 9,
+          "params": {},
+          "icon": "ab_eye",
+          "element": "arcane",
+          "radius": 0.0,
+          "range": 6.0,
+          "fx": "divination",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 9,
+          "id": "fool_s9_06"
+        },
+        {
+          "name": "灵摆",
+          "kind": "divination",
+          "type": "active",
+          "desc": "以灵摆摆动获取是与否的灵性回应。",
+          "cooldown": 15,
+          "cost": 6,
+          "params": {},
+          "icon": "ab_eye",
+          "element": "arcane",
+          "radius": 0.0,
+          "range": 6.0,
+          "fx": "divination",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 9,
+          "id": "fool_s9_07"
+        },
+        {
+          "name": "冥想",
+          "kind": "buff",
+          "type": "passive",
+          "desc": "通过冥想平复精神、凝聚灵性，是神秘学基础。",
+          "cooldown": 0,
+          "cost": 0,
+          "params": {},
+          "icon": "ab_shield",
+          "element": "spirit",
+          "radius": 0.0,
+          "range": 6.0,
+          "fx": "buff",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 9,
+          "id": "fool_s9_08"
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "divination",
+            "desc": "为自己或他人进行占卜，并认真解读结果",
+            "weight": 1.2
+          },
+          {
+            "tag": "observe",
+            "desc": "观察他人的言行细节、记录征兆",
+            "weight": 0.6
+          },
+          {
+            "tag": "study",
+            "desc": "研读神秘学书籍与仪式记录",
+            "weight": 0.5
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "占卜时若追问超出自身位格的存在，会真的得到回答；那回答会留在脑子里，慢慢变成别的声音。",
+      "recipe": {
+        "main": [
+          "星水晶",
+          "灵界灰雾凝露"
+        ],
+        "aux": [
+          "白蜡",
+          "银粉",
+          "苦艾"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 0,
+        "atk": 2,
+        "spirit": 6,
+        "def": 1
+      },
+      "potion": {
+        "name": "占卜家魔药",
+        "main": [
+          "星水晶",
+          "灵界灰雾凝露"
+        ],
+        "aux": [
+          "白蜡",
+          "银粉",
+          "苦艾"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 10
+      },
+      "id": "fool_s9",
+      "pathway": "pathway_fool"
+    },
+    {
+      "seq": 8,
+      "name": "小丑",
+      "tier": "低序列",
+      "effects": "身体协调性与格斗本能大幅提升，能在极不自然的姿态下发力；笑容具有感染力，也令人不安。",
+      "abilities": [
+        {
+          "name": "直觉预感",
+          "kind": "divination",
+          "type": "active",
+          "desc": "于脑海内形成画面，预判目标下一步的行为。",
+          "cooldown": 18.0,
+          "cost": 12.0,
+          "params": {},
+          "id": "fool_s8_00",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "arcane",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 8
+        },
+        {
+          "name": "化纸张为飞刀",
+          "kind": "damage",
+          "type": "active",
+          "desc": "把柔软的纸张化作飞刀飞出，属于类法术。",
+          "cooldown": 18.0,
+          "cost": 12.0,
+          "params": {},
+          "id": "fool_s8_01",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "arcane",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 6.8,
+          "power": 1.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 8
+        },
+        {
+          "name": "技巧性格斗",
+          "kind": "passive",
+          "type": "passive",
+          "desc": "超强的身体协调、平衡与控制能力，擅长技巧性格斗。",
+          "cooldown": 0.0,
+          "cost": 0.0,
+          "params": {},
+          "id": "fool_s8_02",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "arcane",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 8
+        },
+        {
+          "name": "表情掌控",
+          "kind": "utility",
+          "type": "active",
+          "desc": "有效掌控面部表情与肢体语言，谎言更容易让人确信。",
+          "cooldown": 18.0,
+          "cost": 12.0,
+          "params": {},
+          "id": "fool_s8_03",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "arcane",
+          "radius": 0.0,
+          "fx": "utility",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 8
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "perform",
+            "desc": "在人前表演滑稽戏、杂耍或讲笑话",
+            "weight": 1.2
+          },
+          {
+            "tag": "fight",
+            "desc": "以夸张、诡谲的姿态进行近身战斗",
+            "weight": 0.8
+          },
+          {
+            "tag": "social",
+            "desc": "用玩笑缓和气氛或激怒对手",
+            "weight": 0.5
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "笑容会固定在脸上。开始时是面具，后来是脸。你会在葬礼上也想笑。",
+      "recipe": {
+        "main": [
+          "滑稽戏班的面具",
+          "染色骨粉"
+        ],
+        "aux": [
+          "蜂蜜",
+          "苦杏仁",
+          "白蜡"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 9,
+        "atk": 4,
+        "spirit": 10,
+        "def": 2
+      },
+      "potion": {
+        "name": "小丑魔药",
+        "main": [
+          "滑稽戏班的面具",
+          "染色骨粉"
+        ],
+        "aux": [
+          "蜂蜜",
+          "苦杏仁",
+          "白蜡"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 12
+      },
+      "id": "fool_s8",
+      "pathway": "pathway_fool"
+    },
+    {
+      "seq": 7,
+      "name": "魔术师",
+      "tier": "中序列",
+      "effects": "双手灵巧到能完成超乎常人的精细动作，可以快速施法；纸牌、火焰与丝线都成为武器。",
+      "abilities": [
+        {
+          "name": "伤害转移",
+          "kind": "heal",
+          "type": "active",
+          "desc": "未直接死亡且双手能动时，把要害处的伤口转移至手臂等部位。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "fool_s7_00",
+          "tags": [],
+          "icon": "ab_heal",
+          "element": "arcane",
+          "radius": 0.0,
+          "fx": "heal",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "火焰跳跃",
+          "kind": "teleport",
+          "type": "active",
+          "desc": "三十米内，在自身留下的火种与已有的火焰之间闪现。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "fool_s7_01",
+          "tags": [],
+          "icon": "ab_portal",
+          "element": "arcane",
+          "radius": 0.0,
+          "fx": "teleport",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "空气弹",
+          "kind": "damage",
+          "type": "active",
+          "desc": "打响指制造威力堪比左轮子弹的空气弹。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "fool_s7_02",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "arcane",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 7.6,
+          "power": 1.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "纸人替身",
+          "kind": "clone",
+          "type": "active",
+          "desc": "把携带的纸人变成自己并与本体换位，挡下致命一击。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "fool_s7_03",
+          "tags": [],
+          "icon": "ab_clone",
+          "element": "arcane",
+          "radius": 0.0,
+          "fx": "clone",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "操纵火焰",
+          "kind": "damage",
+          "type": "active",
+          "desc": "操纵三十米范围内的火焰，或点燃范围内的物品。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "fool_s7_04",
+          "tags": [],
+          "icon": "ab_fire",
+          "element": "fire",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 7.6,
+          "power": 1.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "制造幻觉",
+          "kind": "mind",
+          "type": "active",
+          "desc": "营造带色彩、声音与气味的近乎真实的幻觉，以假乱真。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "fool_s7_05",
+          "tags": [],
+          "icon": "ab_mind",
+          "element": "arcane",
+          "radius": 2.0,
+          "fx": "mind",
+          "range": 7.6,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "抽纸为兵",
+          "kind": "damage",
+          "type": "active",
+          "desc": "把纸张化成锋利物品，或短暂变成棍棒、砖头等武器。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "fool_s7_06",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "arcane",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 7.6,
+          "power": 1.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "骨骼软化",
+          "kind": "utility",
+          "type": "active",
+          "desc": "挣脱手铐、绳索以及箱子的束缚。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "fool_s7_07",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "arcane",
+          "radius": 0.0,
+          "fx": "utility",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "perform",
+            "desc": "以魔术表演掩饰非凡能力，并从中获得满足",
+            "weight": 1.3
+          },
+          {
+            "tag": "deceive",
+            "desc": "用戏法误导他人对真相的判断",
+            "weight": 0.9
+          },
+          {
+            "tag": "craft",
+            "desc": "制作道具、纸牌与机关",
+            "weight": 0.5
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你会开始分不清表演与真实。手指会自己在袖子里数牌，数到某一张时停住。",
+      "recipe": {
+        "main": [
+          "魔术师的丝线",
+          "火蜥蜴的鳞"
+        ],
+        "aux": [
+          "硫磺",
+          "松脂",
+          "白蜡",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 22,
+        "atk": 8,
+        "spirit": 20,
+        "def": 4
+      },
+      "potion": {
+        "name": "魔术师魔药",
+        "main": [
+          "魔术师的丝线",
+          "火蜥蜴的鳞"
+        ],
+        "aux": [
+          "硫磺",
+          "松脂",
+          "白蜡",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 14
+      },
+      "id": "fool_s7",
+      "pathway": "pathway_fool"
+    },
+    {
+      "seq": 6,
+      "name": "无面人",
+      "tier": "中序列",
+      "effects": "可以改变面部与体态，模仿他人的声音与举止；但每一次变形都会让对方的一部分留在你身上。",
+      "abilities": [
+        {
+          "name": "无面",
+          "kind": "transform",
+          "type": "active",
+          "desc": "永久变化成不同容貌的人，能模拟听过的声音；体型差距有限。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "fool_s6_00",
+          "tags": [],
+          "icon": "ab_transform",
+          "element": "arcane",
+          "radius": 0.0,
+          "fx": "transform",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "火焰跳跃",
+          "kind": "teleport",
+          "type": "active",
+          "desc": "序列6层次的火焰跳跃，范围与效果增强约三成。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "fool_s6_01",
+          "tags": [],
+          "icon": "ab_portal",
+          "element": "arcane",
+          "radius": 0.0,
+          "fx": "teleport",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "空气弹",
+          "kind": "damage",
+          "type": "active",
+          "desc": "威力翻倍，堪比最新型的步枪。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "fool_s6_02",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "arcane",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 8.4,
+          "power": 1.5,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "纸人替身",
+          "kind": "clone",
+          "type": "active",
+          "desc": "灵性增长后可使用的次数相对变多。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "fool_s6_03",
+          "tags": [],
+          "icon": "ab_clone",
+          "element": "arcane",
+          "radius": 0.0,
+          "fx": "clone",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "伤害转移",
+          "kind": "heal",
+          "type": "active",
+          "desc": "可使用的次数随灵性增长而变多。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "fool_s6_04",
+          "tags": [],
+          "icon": "ab_heal",
+          "element": "arcane",
+          "radius": 0.0,
+          "fx": "heal",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "transform",
+            "desc": "以另一个身份生活、工作、与人交往",
+            "weight": 1.3
+          },
+          {
+            "tag": "social",
+            "desc": "维持伪装身份的社交关系",
+            "weight": 0.8
+          },
+          {
+            "tag": "deceive",
+            "desc": "在身份被怀疑时圆谎",
+            "weight": 0.7
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你会在镜子里看见别人的脸。更糟的是，你开始觉得那张脸才是自己的。",
+      "recipe": {
+        "main": [
+          "无面者的皮膜",
+          "镜中人的倒影"
+        ],
+        "aux": [
+          "蜡",
+          "蜂蜜",
+          "苦艾",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 45,
+        "atk": 13,
+        "spirit": 36,
+        "def": 9
+      },
+      "potion": {
+        "name": "无面人魔药",
+        "main": [
+          "无面者的皮膜",
+          "镜中人的倒影"
+        ],
+        "aux": [
+          "蜡",
+          "蜂蜜",
+          "苦艾",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 16
+      },
+      "id": "fool_s6",
+      "pathway": "pathway_fool"
+    },
+    {
+      "seq": 5,
+      "name": "秘偶大师",
+      "tier": "中序列",
+      "effects": "能将他人的灵魂与肉体制作成绝对服从的秘偶；可用无形的丝线操纵多个目标。",
+      "abilities": [
+        {
+          "name": "灵体之线",
+          "kind": "puppeteer",
+          "type": "active",
+          "desc": "发现并操纵目标灵体之线，是隐身与阴影躲藏能力的克星，令目标身体僵硬动作滞涩。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "fool_s5_00",
+          "tags": [],
+          "icon": "ab_puppet",
+          "element": "spirit",
+          "radius": 1.5,
+          "fx": "puppeteer",
+          "range": 9.2,
+          "source_note": "原著设定集/小说正文",
+          "origin_seq": 5
+        },
+        {
+          "name": "转化为秘偶",
+          "kind": "puppeteer",
+          "type": "active",
+          "desc": "掌控加深后把目标彻底变成秘偶，秘偶能使用原本的非凡能力。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "fool_s5_01",
+          "tags": [],
+          "icon": "ab_puppet",
+          "element": "arcane",
+          "radius": 1.5,
+          "fx": "puppeteer",
+          "range": 9.2,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "灵体之线探查",
+          "kind": "divination",
+          "type": "active",
+          "desc": "借灵体之线找出隐藏的目标，克制隐身与阴影躲藏。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "fool_s5_02",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "arcane",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "空气弹",
+          "kind": "damage",
+          "type": "active",
+          "desc": "威力极大提升，堪比蒸汽步枪射出的子弹。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "fool_s5_03",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "arcane",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 9.2,
+          "power": 1.8,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "秘偶操控",
+          "kind": "puppeteer",
+          "type": "active",
+          "desc": "将掌控加深后的目标转化为秘偶，躲在幕后操纵秘偶去战斗，秘偶能使用原本非凡能力。",
+          "cooldown": 28,
+          "cost": 24,
+          "params": {},
+          "icon": "ab_puppet",
+          "element": "spirit",
+          "radius": 2.0,
+          "range": 9.0,
+          "fx": "puppeteer",
+          "tags": [],
+          "source_note": "原著设定集/小说正文",
+          "power": 1.6,
+          "origin_seq": 5,
+          "id": "fool_s5_04"
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "puppeteer",
+            "desc": "操纵秘偶完成本可以自己做的小事",
+            "weight": 1.2
+          },
+          {
+            "tag": "control",
+            "desc": "在人际交往中习惯性地操控他人",
+            "weight": 0.9
+          },
+          {
+            "tag": "craft",
+            "desc": "修补、改造秘偶",
+            "weight": 0.6
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": {
+        "required": false,
+        "recommended": true,
+        "name": "秘偶大师晋升仪式",
+        "steps": [
+          "在美人鱼的歌声里服食魔药"
+        ],
+        "items": [],
+        "condition": "序列1至5的仪式用于稳定状态，存在替代方法；序列0必须完成成神仪式。",
+        "failure": "仪式不足会增加魔药失控风险。",
+        "source": "https://h5.if.qidian.com/h5/workSet/main?bookId=1010868264&albumId=131&catelogId=69153"
+      },
+      "loss_of_control": "你会忘记哪些想法是自己的。有时候你的手会先动，然后你才知道自己要做什么。",
+      "recipe": {
+        "main": [
+          "秘偶的丝线",
+          "亡者的指骨"
+        ],
+        "aux": [
+          "银粉",
+          "白蜡",
+          "苦艾",
+          "黑蜡烛"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 81,
+        "atk": 21,
+        "spirit": 58,
+        "def": 16
+      },
+      "potion": {
+        "name": "秘偶大师魔药",
+        "main": [
+          "秘偶的丝线",
+          "亡者的指骨"
+        ],
+        "aux": [
+          "银粉",
+          "白蜡",
+          "苦艾",
+          "黑蜡烛"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 18
+      },
+      "id": "fool_s5",
+      "pathway": "pathway_fool"
+    },
+    {
+      "seq": 4,
+      "name": "诡法师",
+      "tier": "圣者",
+      "effects": "掌握“嫁接”与“错误方向”的诡术：可以把伤害、诅咒甚至因果转移到别处。",
+      "abilities": [
+        {
+          "name": "灵体之线",
+          "kind": "puppeteer",
+          "type": "active",
+          "desc": "三秒完成初步控制，十五秒内把目标彻底化为傀儡，操纵范围一百五十米。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "fool_s4_00",
+          "tags": [],
+          "icon": "ab_puppet",
+          "element": "arcane",
+          "radius": 2.1,
+          "fx": "puppeteer",
+          "range": 10.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "秘偶换位",
+          "kind": "teleport",
+          "type": "active",
+          "desc": "一千米有效范围内，自由地与秘偶调换位置。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "fool_s4_01",
+          "tags": [],
+          "icon": "ab_portal",
+          "element": "arcane",
+          "radius": 0.0,
+          "fx": "teleport",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "秘偶代施",
+          "kind": "summon",
+          "type": "active",
+          "desc": "利用交互的灵体之线，让秘偶使用本体全部的非凡能力。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "fool_s4_02",
+          "tags": [],
+          "icon": "ab_summon",
+          "element": "arcane",
+          "radius": 1.4,
+          "fx": "summon",
+          "range": 10.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "空气炮弹",
+          "kind": "damage",
+          "type": "active",
+          "desc": "序列4层次的空气弹，威力逼近岸防炮。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "fool_s4_03",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "arcane",
+          "radius": 1.4,
+          "fx": "damage",
+          "range": 10.0,
+          "power": 2.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "deceive",
+            "desc": "制造误导，让他人相信错误的位置与身份",
+            "weight": 1.3
+          },
+          {
+            "tag": "perform",
+            "desc": "以诡术表演震慑对手",
+            "weight": 0.7
+          },
+          {
+            "tag": "craft",
+            "desc": "制作纸人、替身与诡术道具",
+            "weight": 0.6
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": {
+        "required": false,
+        "recommended": true,
+        "name": "诡法师晋升仪式",
+        "steps": [
+          "主要依靠自身的力量和策划，在众多观众的目睹下，导演一出盛大的戏剧，以此谋杀一位半神或同等的超凡生物，然后，在戏剧的尾声部分，服食魔药。"
+        ],
+        "items": [],
+        "condition": "序列1至5的仪式用于稳定状态，存在替代方法；序列0必须完成成神仪式。",
+        "failure": "仪式不足会增加魔药失控风险。",
+        "source": "https://h5.if.qidian.com/h5/workSet/main?bookId=1010868264&albumId=131&catelogId=69153"
+      },
+      "loss_of_control": "你不再确定疼痛属于谁。刀割在别人身上时，你也会皱眉。",
+      "recipe": {
+        "main": [
+          "诡法师的镜片",
+          "错误方向的指针"
+        ],
+        "aux": [
+          "银镜碎片",
+          "白蜡",
+          "银粉",
+          "苦艾"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 144,
+        "atk": 36,
+        "spirit": 104,
+        "def": 29
+      },
+      "potion": {
+        "name": "诡法师魔药",
+        "main": [
+          "诡法师的镜片",
+          "错误方向的指针"
+        ],
+        "aux": [
+          "银镜碎片",
+          "白蜡",
+          "银粉",
+          "苦艾"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 20
+      },
+      "id": "fool_s4",
+      "pathway": "pathway_fool"
+    },
+    {
+      "seq": 3,
+      "name": "古代学者",
+      "tier": "圣者",
+      "effects": "能召唤历史中的人与物投影，能读取古老知识，掌握侵蚀岁月的能力。",
+      "abilities": [
+        {
+          "name": "历史投影",
+          "kind": "summon",
+          "type": "active",
+          "desc": "从历史孔隙召唤影像，了解越详细越真实，同时最多维持三个。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "fool_s3_00",
+          "tags": [],
+          "icon": "ab_summon",
+          "element": "arcane",
+          "radius": 1.48,
+          "fx": "summon",
+          "range": 10.8,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 3
+        },
+        {
+          "name": "灵体之线",
+          "kind": "puppeteer",
+          "type": "active",
+          "desc": "序列3层次：两秒初步控制、十秒化为傀儡，操纵范围五百米。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "fool_s3_01",
+          "tags": [],
+          "icon": "ab_puppet",
+          "element": "arcane",
+          "radius": 2.22,
+          "fx": "puppeteer",
+          "range": 10.8,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "纸人替身",
+          "kind": "clone",
+          "type": "active",
+          "desc": "序列3层次：可把纸人的某个部位转移给目标，在他发现是假的之前像真的一样运行。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "fool_s3_02",
+          "tags": [],
+          "icon": "ab_clone",
+          "element": "arcane",
+          "radius": 0.0,
+          "fx": "clone",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "火焰跳跃",
+          "kind": "teleport",
+          "type": "active",
+          "desc": "序列3层次：跳跃距离五公里，可把身上物品转移到秘偶或本体处。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "fool_s3_03",
+          "tags": [],
+          "icon": "ab_portal",
+          "element": "arcane",
+          "radius": 0.0,
+          "fx": "teleport",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "空气炮弹",
+          "kind": "damage",
+          "type": "active",
+          "desc": "序列3层次：威力可自由控制，最高相当于岸防炮。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "fool_s3_04",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "arcane",
+          "radius": 1.48,
+          "fx": "damage",
+          "range": 10.8,
+          "power": 2.2,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "无面",
+          "kind": "transform",
+          "type": "active",
+          "desc": "序列3层次：可变形成体型差距不超过一定限度的生物。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "fool_s3_05",
+          "tags": [],
+          "icon": "ab_transform",
+          "element": "arcane",
+          "radius": 0.0,
+          "fx": "transform",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "制造雾气",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "非核心能力：制造雾气并降低温度。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "fool_s3_06",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "arcane",
+          "radius": 5.18,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 3
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "study",
+            "desc": "研究古籍、拓片与历史文献",
+            "weight": 1.3
+          },
+          {
+            "tag": "observe",
+            "desc": "从旧物与遗址中读出被掩埋的历史",
+            "weight": 0.8
+          },
+          {
+            "tag": "ritual",
+            "desc": "举行与历史对话的仪式",
+            "weight": 0.7
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": {
+        "required": false,
+        "recommended": true,
+        "name": "古代学者晋升仪式",
+        "steps": [
+          "完全脱离现实至少三百年，在自己已成为历史，不属于当前时代后服食魔药"
+        ],
+        "items": [],
+        "condition": "序列1至5的仪式用于稳定状态，存在替代方法；序列0必须完成成神仪式。",
+        "failure": "仪式不足会增加魔药失控风险。",
+        "source": "https://h5.if.qidian.com/h5/workSet/main?bookId=1010868264&albumId=131&catelogId=69153"
+      },
+      "loss_of_control": "你开始用过去的语气说话。朋友说你像变了一个人——更老的人。",
+      "recipe": {
+        "main": [
+          "历史的残页",
+          "古代学者的怀表"
+        ],
+        "aux": [
+          "灰雾结晶",
+          "黑蜡烛",
+          "银粉",
+          "苦艾"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 234,
+        "atk": 57,
+        "spirit": 169,
+        "def": 50
+      },
+      "potion": {
+        "name": "古代学者魔药",
+        "main": [
+          "历史的残页",
+          "古代学者的怀表"
+        ],
+        "aux": [
+          "灰雾结晶",
+          "黑蜡烛",
+          "银粉",
+          "苦艾"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 22
+      },
+      "id": "fool_s3",
+      "pathway": "pathway_fool"
+    },
+    {
+      "seq": 2,
+      "name": "奇迹师",
+      "tier": "天使",
+      "effects": "能够实现“奇迹”：让死者短暂归来、让愿望以扭曲的方式达成、让空间折叠。",
+      "abilities": [
+        {
+          "name": "历史投影",
+          "kind": "summon",
+          "type": "active",
+          "desc": "序列2层次：可召唤熟悉的场景，物品加场景总量九个，天使层次仍为三个。",
+          "cooldown": 50.0,
+          "cost": 55.0,
+          "params": {},
+          "id": "fool_s2_00",
+          "tags": [],
+          "icon": "ab_summon",
+          "element": "arcane",
+          "radius": 1.56,
+          "fx": "summon",
+          "range": 11.6,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 3
+        },
+        {
+          "name": "愿望",
+          "kind": "luck",
+          "type": "active",
+          "desc": "只有先满足别人的愿望才能满足自身的愿望，积累后才能在战斗时向自己许愿。",
+          "cooldown": 50.0,
+          "cost": 55.0,
+          "params": {},
+          "id": "fool_s2_01",
+          "tags": [],
+          "icon": "ab_luck",
+          "element": "arcane",
+          "radius": 0.0,
+          "fx": "luck",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 2
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "ritual",
+            "desc": "主持或参与实现他人愿望的仪式",
+            "weight": 1.2
+          },
+          {
+            "tag": "mercy",
+            "desc": "在不该仁慈的时候选择仁慈",
+            "weight": 0.9
+          },
+          {
+            "tag": "explore",
+            "desc": "寻找值得被实现的愿望",
+            "weight": 0.6
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": {
+        "required": false,
+        "recommended": true,
+        "name": "奇迹师晋升仪式",
+        "steps": [
+          "让一段遗落的历史重回当前时代"
+        ],
+        "items": [],
+        "condition": "序列1至5的仪式用于稳定状态，存在替代方法；序列0必须完成成神仪式。",
+        "failure": "仪式不足会增加魔药失控风险。",
+        "source": "https://h5.if.qidian.com/h5/workSet/main?bookId=1010868264&albumId=131&catelogId=69153"
+      },
+      "loss_of_control": "你会听见所有人的愿望。它们像蚊子一样围着你的耳朵转，直到你分不清哪个是自己的。",
+      "recipe": {
+        "main": [
+          "奇迹的余烬",
+          "未实现之愿"
+        ],
+        "aux": [
+          "灰雾结晶",
+          "月光水",
+          "银粉",
+          "白蜡"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 378,
+        "atk": 90,
+        "spirit": 273,
+        "def": 81
+      },
+      "potion": {
+        "name": "奇迹师魔药",
+        "main": [
+          "奇迹的余烬",
+          "未实现之愿"
+        ],
+        "aux": [
+          "灰雾结晶",
+          "月光水",
+          "银粉",
+          "白蜡"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 24
+      },
+      "id": "fool_s2",
+      "pathway": "pathway_fool"
+    },
+    {
+      "seq": 1,
+      "name": "诡秘侍者",
+      "tier": "天使",
+      "effects": "侍奉“诡秘”的天使。能在隐秘中行走，戏弄命运，进入他人的梦境。",
+      "abilities": [
+        {
+          "name": "再生",
+          "kind": "puppeteer",
+          "type": "active",
+          "desc": "唤起物品材料的灵体之线，让物品成为秘偶，并使与之深联的生灵也转变为秘偶。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "fool_s1_00",
+          "tags": [],
+          "icon": "ab_puppet",
+          "element": "arcane",
+          "radius": 2.46,
+          "fx": "puppeteer",
+          "range": 12.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 1
+        },
+        {
+          "name": "重组",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "也叫篡改：把实体事物或抽象概念重新组合，篡改定义、逻辑、指向或规则。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "fool_s1_01",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "arcane",
+          "radius": 5.74,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 1
+        },
+        {
+          "name": "诡秘之境",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "创造神国雏形，并带来一定的隐秘效果。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "fool_s1_02",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "arcane",
+          "radius": 5.74,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 1
+        },
+        {
+          "name": "复活重置",
+          "kind": "revive",
+          "type": "active",
+          "desc": "侍奉诡秘的天使，复活次数被重置为四次。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "fool_s1_03",
+          "tags": [],
+          "icon": "ab_revive",
+          "element": "arcane",
+          "radius": 0.0,
+          "fx": "revive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 1
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "stealth",
+            "desc": "在无人知晓的情况下完成一件事",
+            "weight": 1.2
+          },
+          {
+            "tag": "dream",
+            "desc": "进入并观察他人的梦境",
+            "weight": 1.0
+          },
+          {
+            "tag": "ritual",
+            "desc": "举行隐秘的仪式，不留下痕迹",
+            "weight": 0.8
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": {
+        "required": false,
+        "recommended": true,
+        "name": "诡秘侍者晋升仪式",
+        "steps": [
+          "建立一个纯粹由秘偶组成的城镇，并为每一个秘偶设计自身的命运轨迹，让它们通过彼此的互动，演绎一副足够真实的生活画卷，于灵界诞生对应的区域。这个城镇的规模越大，秘偶越多，日常越精细，不同的命运越生动真实，延绵漫长，仪式的效果越好。"
+        ],
+        "items": [],
+        "condition": "序列1至5的仪式用于稳定状态，存在替代方法；序列0必须完成成神仪式。",
+        "failure": "仪式不足会增加魔药失控风险。",
+        "source": "https://h5.if.qidian.com/h5/workSet/main?bookId=1010868264&albumId=131&catelogId=69153"
+      },
+      "loss_of_control": "你会在人群里突然发现自己没有被任何人看见。那不是隐身，是存在本身变淡了。",
+      "recipe": {
+        "main": [
+          "诡秘的灰烬",
+          "无影灯芯"
+        ],
+        "aux": [
+          "灰雾结晶",
+          "灵界凝露",
+          "黑蜡烛",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 630,
+        "atk": 142,
+        "spirit": 442,
+        "def": 135
+      },
+      "potion": {
+        "name": "诡秘侍者魔药",
+        "main": [
+          "诡秘的灰烬",
+          "无影灯芯"
+        ],
+        "aux": [
+          "灰雾结晶",
+          "灵界凝露",
+          "黑蜡烛",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 26
+      },
+      "id": "fool_s1",
+      "pathway": "pathway_fool"
+    },
+    {
+      "seq": 0,
+      "name": "愚者",
+      "tier": "真神",
+      "effects": "愚者。执掌隐秘、历史与命运，是灰雾之上的主宰。",
+      "abilities": [
+        {
+          "name": "愚弄",
+          "kind": "mind",
+          "type": "active",
+          "desc": "降低敌人智商；可愚弄时间使能力滞后，可愚弄历史分割前后一秒的自己。",
+          "cooldown": 180.0,
+          "cost": 160.0,
+          "params": {},
+          "id": "fool_s0_00",
+          "tags": [],
+          "icon": "ab_mind",
+          "element": "arcane",
+          "radius": 3.44,
+          "fx": "mind",
+          "range": 13.2,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 0
+        },
+        {
+          "name": "重组",
+          "kind": "damage",
+          "type": "active",
+          "desc": "将自己与星空之中某颗恒星的概念嫁接在一起。",
+          "cooldown": 180.0,
+          "cost": 160.0,
+          "params": {},
+          "id": "fool_s0_01",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "arcane",
+          "radius": 1.72,
+          "fx": "damage",
+          "range": 13.2,
+          "power": 7.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 1
+        },
+        {
+          "name": "诡秘之境",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "真正的、完整的神国。",
+          "cooldown": 180.0,
+          "cost": 160.0,
+          "params": {},
+          "id": "fool_s0_02",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "arcane",
+          "radius": 6.02,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 1
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "ritual",
+            "desc": "主持涉及命运与历史的重大仪式",
+            "weight": 1.5
+          },
+          {
+            "tag": "mercy",
+            "desc": "在拥有绝对力量时选择克制",
+            "weight": 1.0
+          },
+          {
+            "tag": "observe",
+            "desc": "观察世界的走向而不干预",
+            "weight": 1.0
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": {
+        "required": true,
+        "recommended": true,
+        "name": "愚者晋升仪式",
+        "steps": [
+          "愚弄一次时间、历史或者命运"
+        ],
+        "items": [],
+        "condition": "序列1至5的仪式用于稳定状态，存在替代方法；序列0必须完成成神仪式。",
+        "failure": "仪式不足会增加魔药失控风险。",
+        "source": "https://h5.if.qidian.com/h5/workSet/main?bookId=1010868264&albumId=131&catelogId=69153"
+      },
+      "loss_of_control": "你会忘记自己曾经是谁。这不是失控，这是成为“愚者”的代价。",
+      "recipe": {
+        "main": [
+          "愚者的灰雾",
+          "命运道标的碎片"
+        ],
+        "aux": [
+          "源堡的尘埃",
+          "灰雾结晶",
+          "历史残页",
+          "无影之灯"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 1080,
+        "atk": 247,
+        "spirit": 780,
+        "def": 234
+      },
+      "potion": {
+        "name": "愚者魔药",
+        "main": [
+          "愚者的灰雾",
+          "命运道标的碎片"
+        ],
+        "aux": [
+          "源堡的尘埃",
+          "灰雾结晶",
+          "历史残页",
+          "无影之灯"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 28
+      },
+      "id": "fool_s0",
+      "pathway": "pathway_fool"
+    }
+  ],
+  "uniqueness": {
+    "id": "item_unique_fool",
+    "name": "愚者途径的唯一性",
+    "desc": "灰雾之上的那张高背椅始终空着，只有坐上去的人才知道它有多冷。",
+    "note": "原著未逐条给出唯一性的外形与能力细节，此处为游戏化呈现。"
+  }
+}

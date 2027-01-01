@@ -1,0 +1,1266 @@
+{
+  "id": "pathway_justiciar",
+  "short": "justiciar",
+  "name": "审判者途径",
+  "common_name": "仲裁人途径",
+  "tarot": "审判者",
+  "group": "chaos",
+  "group_name": "混沌之子",
+  "sefirah": "失序之国",
+  "sefirah_confidence": "高",
+  "god": "审判者（混沌之子）",
+  "adjacent": [
+    "pathway_emperor"
+  ],
+  "theme": "秩序、裁决与追捕。以法律为武器，以天平为尺度。",
+  "combat_style": "控制 + 反制 + 精准打击。对混乱阵营有额外克制，团队中担任指挥。",
+  "profile": {
+    "hp": 1.1,
+    "atk": 1.15,
+    "spirit": 1.05,
+    "def": 1.15
+  },
+  "source": "原著序列名 + 游戏化演绎",
+  "confidence": "高",
+  "sequences": [
+    {
+      "seq": 9,
+      "name": "仲裁人",
+      "tier": "低序列",
+      "effects": "有天然的权威感，能让人不自觉地服从；也擅长应对突发的暴力。",
+      "abilities": [
+        {
+          "name": "仲裁人",
+          "kind": "buff",
+          "type": "active",
+          "desc": "拥有让人信服的魅力和足够的权威。",
+          "cooldown": 14.5,
+          "cost": 8.0,
+          "params": {},
+          "id": "justiciar_s9_00",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "order",
+          "radius": 0.0,
+          "fx": "buff",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 9
+        },
+        {
+          "name": "出色格斗",
+          "kind": "buff",
+          "type": "active",
+          "desc": "主动激发：应对意外的出色格斗能力。",
+          "cooldown": 18.0,
+          "cost": 10.0,
+          "params": {},
+          "id": "justiciar_s9_01",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "order",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "原著设定集 / 小说正文及诡秘 Wiki 能力条目（官方设定集未单列编号）（原著身体/感知特质做成可主动激发）",
+          "origin_seq": 9
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "social",
+            "desc": "调解纠纷、主持公道",
+            "weight": 1.3
+          },
+          {
+            "tag": "fight",
+            "desc": "制止暴力",
+            "weight": 1.0
+          },
+          {
+            "tag": "observe",
+            "desc": "观察谁在说谎",
+            "weight": 0.8
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你会不自觉地评判每个人。你甚至开始评判自己。",
+      "recipe": {
+        "main": [
+          "仲裁人的徽章",
+          "天平"
+        ],
+        "aux": [
+          "铁粉",
+          "白蜡",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 0,
+        "atk": 2,
+        "spirit": 5,
+        "def": 1
+      },
+      "potion": {
+        "name": "仲裁人魔药",
+        "main": [
+          "仲裁人的徽章",
+          "天平"
+        ],
+        "aux": [
+          "铁粉",
+          "白蜡",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 10
+      },
+      "id": "justiciar_s9",
+      "pathway": "pathway_justiciar"
+    },
+    {
+      "seq": 8,
+      "name": "治安官",
+      "tier": "低序列",
+      "effects": "能记住任何见过的人，并对其产生超凡感应。",
+      "abilities": [
+        {
+          "name": "过目不忘",
+          "kind": "divination",
+          "type": "active",
+          "desc": "见过真人、照片或素描就能牢牢记住目标样子，并获得超凡感应。",
+          "cooldown": 18.0,
+          "cost": 12.0,
+          "params": {},
+          "id": "justiciar_s8_00",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "order",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 8
+        },
+        {
+          "name": "辖区",
+          "kind": "passive",
+          "type": "passive",
+          "desc": "与辖区联系在一起，越熟悉的地方越能发挥。",
+          "cooldown": 0.0,
+          "cost": 0.0,
+          "params": {},
+          "id": "justiciar_s8_01",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "order",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 8
+        },
+        {
+          "name": "监控直觉",
+          "kind": "divination",
+          "type": "active",
+          "desc": "在监控和被监控方面有着敏锐直觉，能侦察邪恶、混乱与疯狂。",
+          "cooldown": 18.0,
+          "cost": 12.0,
+          "params": {},
+          "id": "justiciar_s8_02",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "order",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 8
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "protect",
+            "desc": "巡逻、维护治安",
+            "weight": 1.3
+          },
+          {
+            "tag": "hunt",
+            "desc": "追捕罪犯",
+            "weight": 1.1
+          },
+          {
+            "tag": "observe",
+            "desc": "记住每个人的脸",
+            "weight": 0.7
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你记住太多脸。有时候闭上眼，他们全都看着你。",
+      "recipe": {
+        "main": [
+          "治安官的哨",
+          "通缉令"
+        ],
+        "aux": [
+          "铁粉",
+          "白蜡",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 11,
+        "atk": 5,
+        "spirit": 8,
+        "def": 2
+      },
+      "potion": {
+        "name": "治安官魔药",
+        "main": [
+          "治安官的哨",
+          "通缉令"
+        ],
+        "aux": [
+          "铁粉",
+          "白蜡",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 12
+      },
+      "id": "justiciar_s8",
+      "pathway": "pathway_justiciar"
+    },
+    {
+      "seq": 7,
+      "name": "审讯者",
+      "tier": "中序列",
+      "effects": "擅长从人嘴里撬出真相。",
+      "abilities": [
+        {
+          "name": "精神刺穿",
+          "kind": "damage",
+          "type": "active",
+          "desc": "直接攻击精神体，凝聚精神穿刺目标灵体。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "justiciar_s7_00",
+          "tags": [],
+          "icon": "ab_seal",
+          "element": "order",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 7.6,
+          "power": 1.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "痛苦之鞭",
+          "kind": "dot",
+          "type": "active",
+          "desc": "让目标精神内似有带刺鞭子不断抽打灵魂，又痛又麻。",
+          "cooldown": 20.0,
+          "cost": 16.0,
+          "params": {},
+          "id": "justiciar_s7_01",
+          "tags": [],
+          "icon": "ab_seal",
+          "element": "order",
+          "radius": 1.0,
+          "fx": "dot",
+          "range": 7.6,
+          "power": 1.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        },
+        {
+          "name": "爆破专家",
+          "kind": "passive",
+          "type": "passive",
+          "desc": "精通各种武器使用，成为爆破专家，体质提升。",
+          "cooldown": 0.0,
+          "cost": 0.0,
+          "params": {},
+          "id": "justiciar_s7_02",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "order",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 7
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "intimidate",
+            "desc": "审讯、逼供",
+            "weight": 1.3
+          },
+          {
+            "tag": "observe",
+            "desc": "观察目标的微表情",
+            "weight": 1.0
+          },
+          {
+            "tag": "study",
+            "desc": "研究审讯技巧",
+            "weight": 0.6
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你开始享受别人在你面前崩溃的样子。这很危险。",
+      "recipe": {
+        "main": [
+          "审讯者的工具",
+          "供词"
+        ],
+        "aux": [
+          "铁粉",
+          "银粉",
+          "黑蜡烛"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 28,
+        "atk": 9,
+        "spirit": 16,
+        "def": 6
+      },
+      "potion": {
+        "name": "审讯者魔药",
+        "main": [
+          "审讯者的工具",
+          "供词"
+        ],
+        "aux": [
+          "铁粉",
+          "银粉",
+          "黑蜡烛"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 14
+      },
+      "id": "justiciar_s7",
+      "pathway": "pathway_justiciar"
+    },
+    {
+      "seq": 6,
+      "name": "法官",
+      "tier": "中序列",
+      "effects": "能宣判。判决一旦生效，就具有神秘学约束力。",
+      "abilities": [
+        {
+          "name": "禁止",
+          "kind": "control",
+          "type": "active",
+          "desc": "用古赫密斯语制定禁止某种行为或非凡能力的规则，强迫范围内所有人遵守。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "justiciar_s6_00",
+          "tags": [],
+          "icon": "ab_chains",
+          "element": "order",
+          "radius": 1.5,
+          "fx": "control",
+          "range": 8.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "囚禁",
+          "kind": "control",
+          "type": "active",
+          "desc": "制造层层透明墙壁与粘稠液体，把目标凝固在原地。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "justiciar_s6_01",
+          "tags": [],
+          "icon": "ab_chains",
+          "element": "order",
+          "radius": 1.5,
+          "fx": "control",
+          "range": 8.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "鞭打",
+          "kind": "damage",
+          "type": "active",
+          "desc": "使目标似被无形软鞭抽中，皮肉绽开。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "justiciar_s6_02",
+          "tags": [],
+          "icon": "ab_seal",
+          "element": "order",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 8.4,
+          "power": 1.5,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "流放",
+          "kind": "control",
+          "type": "active",
+          "desc": "制造无形磅礴力量，连灵体也能吹飞。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "justiciar_s6_03",
+          "tags": [],
+          "icon": "ab_chains",
+          "element": "order",
+          "radius": 1.5,
+          "fx": "control",
+          "range": 8.4,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "死亡",
+          "kind": "damage",
+          "type": "active",
+          "desc": "宣判目标死亡，拳头以无法抵抗的姿态命中头部。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "justiciar_s6_04",
+          "tags": [],
+          "icon": "ab_seal",
+          "element": "order",
+          "radius": 1.0,
+          "fx": "damage",
+          "range": 8.4,
+          "power": 1.5,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "social",
+            "desc": "主持审判",
+            "weight": 1.4
+          },
+          {
+            "tag": "study",
+            "desc": "研读法典",
+            "weight": 1.1
+          },
+          {
+            "tag": "observe",
+            "desc": "判断真伪",
+            "weight": 0.8
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你说话越来越像判决书。连开玩笑都像在宣判。",
+      "recipe": {
+        "main": [
+          "法官的法槌",
+          "判决书"
+        ],
+        "aux": [
+          "白蜡",
+          "银粉",
+          "铁粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 55,
+        "atk": 16,
+        "spirit": 29,
+        "def": 12
+      },
+      "potion": {
+        "name": "法官魔药",
+        "main": [
+          "法官的法槌",
+          "判决书"
+        ],
+        "aux": [
+          "白蜡",
+          "银粉",
+          "铁粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 16
+      },
+      "id": "justiciar_s6",
+      "pathway": "pathway_justiciar"
+    },
+    {
+      "seq": 5,
+      "name": "惩戒骑士",
+      "tier": "中序列",
+      "effects": "以惩戒之刃执行判决，以铁律护身。",
+      "abilities": [
+        {
+          "name": "惩戒",
+          "kind": "buff",
+          "type": "active",
+          "desc": "制定惩戒目标后体表浮现晨曦般光华，增强对惩戒对象的攻击威力。",
+          "cooldown": 30.0,
+          "cost": 28.0,
+          "params": {},
+          "id": "justiciar_s5_00",
+          "tags": [],
+          "icon": "ab_shield",
+          "element": "order",
+          "radius": 0.0,
+          "fx": "buff",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "必定命中",
+          "kind": "passive",
+          "type": "passive",
+          "desc": "对违背规则者的攻击受未知力量加强，且必定命中。",
+          "cooldown": 0.0,
+          "cost": 0.0,
+          "params": {},
+          "id": "justiciar_s5_01",
+          "tags": [],
+          "icon": "ab_star",
+          "element": "order",
+          "radius": 0.0,
+          "fx": "passive",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 5
+        },
+        {
+          "name": "禁止",
+          "kind": "control",
+          "type": "active",
+          "desc": "序列5层面强化：用古赫密斯语制定禁止某种行为或非凡能力的规则，强迫范围内所有人遵守。",
+          "cooldown": 25.0,
+          "cost": 22.0,
+          "params": {},
+          "id": "justiciar_s5_02",
+          "tags": [],
+          "icon": "ab_chains",
+          "element": "order",
+          "radius": 1.65,
+          "fx": "control",
+          "range": 8.4,
+          "source_note": "原著规则：晋升后原能力随序列层面增强（本序列层面强化）",
+          "tier_boost": true,
+          "origin_seq": 6
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "fight",
+            "desc": "执行判决",
+            "weight": 1.3
+          },
+          {
+            "tag": "protect",
+            "desc": "守护秩序",
+            "weight": 1.1
+          },
+          {
+            "tag": "hunt",
+            "desc": "追捕逃犯",
+            "weight": 0.9
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你的剑越来越重。它记得每一次挥下。",
+      "recipe": {
+        "main": [
+          "惩戒骑士的剑",
+          "铁律的锁"
+        ],
+        "aux": [
+          "铁粉",
+          "白蜡",
+          "银粉",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 99,
+        "atk": 25,
+        "spirit": 47,
+        "def": 21
+      },
+      "potion": {
+        "name": "惩戒骑士魔药",
+        "main": [
+          "惩戒骑士的剑",
+          "铁律的锁"
+        ],
+        "aux": [
+          "铁粉",
+          "白蜡",
+          "银粉",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 18
+      },
+      "id": "justiciar_s5",
+      "pathway": "pathway_justiciar"
+    },
+    {
+      "seq": 4,
+      "name": "律令法师",
+      "tier": "圣者",
+      "effects": "以律令为法术。说出的每一条规则都会成为现实。",
+      "abilities": [
+        {
+          "name": "剥夺",
+          "kind": "dispel",
+          "type": "active",
+          "desc": "剥夺目标的某种非凡能力。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "justiciar_s4_00",
+          "tags": [],
+          "icon": "ab_dispel",
+          "element": "order",
+          "radius": 4.2,
+          "fx": "dispel",
+          "range": 10.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "禁锢",
+          "kind": "control",
+          "type": "active",
+          "desc": "左手虚握，能禁锢目标。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "justiciar_s4_01",
+          "tags": [],
+          "icon": "ab_chains",
+          "element": "order",
+          "radius": 2.1,
+          "fx": "control",
+          "range": 10.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "震慑",
+          "kind": "control",
+          "type": "active",
+          "desc": "将目标震慑在原地。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "justiciar_s4_02",
+          "tags": [],
+          "icon": "ab_chains",
+          "element": "order",
+          "radius": 2.1,
+          "fx": "control",
+          "range": 10.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "流放",
+          "kind": "teleport",
+          "type": "active",
+          "desc": "将目标丢入虚空，不知扔向了哪里。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "justiciar_s4_03",
+          "tags": [],
+          "icon": "ab_portal",
+          "element": "order",
+          "radius": 0.0,
+          "fx": "teleport",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 6
+        },
+        {
+          "name": "处决",
+          "kind": "damage",
+          "type": "active",
+          "desc": "右手握成拳头猛地下挥，能杀死目标。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {
+            "eye_kill": true
+          },
+          "id": "justiciar_s4_04",
+          "tags": [],
+          "icon": "ab_seal",
+          "element": "order",
+          "radius": 1.4,
+          "fx": "damage",
+          "range": 10.0,
+          "power": 2.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "律令",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "神秘减弱、现实增强：极大削弱区域内所有非凡与神秘。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "justiciar_s4_05",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "order",
+          "radius": 4.9,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "study",
+            "desc": "研究并书写律令",
+            "weight": 1.4
+          },
+          {
+            "tag": "social",
+            "desc": "颁布并执行规则",
+            "weight": 1.2
+          },
+          {
+            "tag": "ritual",
+            "desc": "举行立律仪式",
+            "weight": 1.0
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你说法就是法。这句话开始变得不像玩笑。",
+      "recipe": {
+        "main": [
+          "律令法师的法典",
+          "禁制的锁"
+        ],
+        "aux": [
+          "白蜡",
+          "银粉",
+          "灰雾结晶",
+          "铁粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 176,
+        "atk": 44,
+        "spirit": 84,
+        "def": 37
+      },
+      "potion": {
+        "name": "律令法师魔药",
+        "main": [
+          "律令法师的法典",
+          "禁制的锁"
+        ],
+        "aux": [
+          "白蜡",
+          "银粉",
+          "灰雾结晶",
+          "铁粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 20
+      },
+      "id": "justiciar_s4",
+      "pathway": "pathway_justiciar"
+    },
+    {
+      "seq": 3,
+      "name": "混乱猎手",
+      "tier": "圣者",
+      "effects": "专门猎杀混乱与失控的存在。",
+      "abilities": [
+        {
+          "name": "剥夺",
+          "kind": "dispel",
+          "type": "active",
+          "desc": "序列3层次：能够剥夺的非凡能力数量极大提升。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "justiciar_s3_00",
+          "tags": [],
+          "icon": "ab_dispel",
+          "element": "order",
+          "radius": 4.44,
+          "fx": "dispel",
+          "range": 10.8,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 4
+        },
+        {
+          "name": "禁锢",
+          "kind": "control",
+          "type": "active",
+          "desc": "序列3层面强化：左手虚握，能禁锢目标。",
+          "cooldown": 45.0,
+          "cost": 35.0,
+          "params": {},
+          "id": "justiciar_s3_01",
+          "tags": [],
+          "icon": "ab_chains",
+          "element": "order",
+          "radius": 2.31,
+          "fx": "control",
+          "range": 10.0,
+          "source_note": "原著规则：晋升后原能力随序列层面增强（本序列层面强化）",
+          "tier_boost": true,
+          "origin_seq": 4
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "hunt",
+            "desc": "猎杀失控者",
+            "weight": 1.4
+          },
+          {
+            "tag": "protect",
+            "desc": "维护秩序",
+            "weight": 1.2
+          },
+          {
+            "tag": "observe",
+            "desc": "辨别混乱的痕迹",
+            "weight": 1.0
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你能闻到混乱的味道。它像烧焦的糖。",
+      "recipe": {
+        "main": [
+          "混乱猎手的锁链",
+          "秩序之眼"
+        ],
+        "aux": [
+          "白蜡",
+          "铁粉",
+          "灰雾结晶",
+          "无影之灯"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 286,
+        "atk": 69,
+        "spirit": 136,
+        "def": 63
+      },
+      "potion": {
+        "name": "混乱猎手魔药",
+        "main": [
+          "混乱猎手的锁链",
+          "秩序之眼"
+        ],
+        "aux": [
+          "白蜡",
+          "铁粉",
+          "灰雾结晶",
+          "无影之灯"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 22
+      },
+      "id": "justiciar_s3",
+      "pathway": "pathway_justiciar"
+    },
+    {
+      "seq": 2,
+      "name": "平衡者",
+      "tier": "天使",
+      "effects": "维持天平。能抹平极端，也能让双方同归于尽。",
+      "abilities": [
+        {
+          "name": "平衡者",
+          "kind": "divination",
+          "type": "active",
+          "desc": "能感应周围区域的不平衡，发现处在隐秘状态的目标。",
+          "cooldown": 50.0,
+          "cost": 55.0,
+          "params": {},
+          "id": "justiciar_s2_00",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "order",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 2
+        },
+        {
+          "name": "剥夺",
+          "kind": "dispel",
+          "type": "active",
+          "desc": "序列2层面强化：序列3层次：能够剥夺的非凡能力数量极大提升。",
+          "cooldown": 40.0,
+          "cost": 40.0,
+          "params": {},
+          "id": "justiciar_s2_01",
+          "tags": [],
+          "icon": "ab_dispel",
+          "element": "order",
+          "radius": 4.884,
+          "fx": "dispel",
+          "range": 10.8,
+          "source_note": "原著规则：晋升后原能力随序列层面增强（本序列层面强化）",
+          "tier_boost": true,
+          "origin_seq": 4
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "ritual",
+            "desc": "主持平衡仪式",
+            "weight": 1.4
+          },
+          {
+            "tag": "social",
+            "desc": "调解极端冲突",
+            "weight": 1.2
+          },
+          {
+            "tag": "observe",
+            "desc": "判断失衡之处",
+            "weight": 1.0
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你不再有偏好。喜欢与讨厌都变得一样重。",
+      "recipe": {
+        "main": [
+          "平衡者的天平",
+          "均衡的砝码"
+        ],
+        "aux": [
+          "白蜡",
+          "银粉",
+          "无影之灯",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 462,
+        "atk": 109,
+        "spirit": 220,
+        "def": 103
+      },
+      "potion": {
+        "name": "平衡者魔药",
+        "main": [
+          "平衡者的天平",
+          "均衡的砝码"
+        ],
+        "aux": [
+          "白蜡",
+          "银粉",
+          "无影之灯",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 24
+      },
+      "id": "justiciar_s2",
+      "pathway": "pathway_justiciar"
+    },
+    {
+      "seq": 1,
+      "name": "秩序之手",
+      "tier": "天使",
+      "effects": "秩序的手。能把任何混乱强行拧回秩序。",
+      "abilities": [
+        {
+          "name": "秩序之手",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "中止混乱奇异，把战斗的己方分割在不同战场。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "justiciar_s1_00",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "order",
+          "radius": 5.74,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 1
+        },
+        {
+          "name": "感应秩序",
+          "kind": "divination",
+          "type": "active",
+          "desc": "本身处于独立位置，控制着影响，能感应秩序的变化。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "justiciar_s1_01",
+          "tags": [],
+          "icon": "ab_eye",
+          "element": "order",
+          "radius": 0.0,
+          "fx": "divination",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 1
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "protect",
+            "desc": "建立并维持秩序",
+            "weight": 1.5
+          },
+          {
+            "tag": "ritual",
+            "desc": "主持秩序的仪式",
+            "weight": 1.3
+          },
+          {
+            "tag": "command",
+            "desc": "指挥他人",
+            "weight": 1.2
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你走到哪里，哪里就变得井然有序。也哪里都变得死气沉沉。",
+      "recipe": {
+        "main": [
+          "秩序之手",
+          "不可动摇的尺"
+        ],
+        "aux": [
+          "白蜡",
+          "灰雾结晶",
+          "无影之灯",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 770,
+        "atk": 172,
+        "spirit": 357,
+        "def": 172
+      },
+      "potion": {
+        "name": "秩序之手魔药",
+        "main": [
+          "秩序之手",
+          "不可动摇的尺"
+        ],
+        "aux": [
+          "白蜡",
+          "灰雾结晶",
+          "无影之灯",
+          "银粉"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 26
+      },
+      "id": "justiciar_s1",
+      "pathway": "pathway_justiciar"
+    },
+    {
+      "seq": 0,
+      "name": "审判者",
+      "tier": "真神",
+      "effects": "审判者。秩序、裁决与终审的化身。",
+      "abilities": [
+        {
+          "name": "修改规则",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "能在一定程度上修改世界底层的规则。",
+          "cooldown": 180.0,
+          "cost": 160.0,
+          "params": {},
+          "id": "justiciar_s0_00",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "order",
+          "radius": 6.02,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "起点官方《诡秘之主》设定集",
+          "origin_seq": 0
+        },
+        {
+          "name": "秩序之手",
+          "kind": "terrain",
+          "type": "active",
+          "desc": "序列0层面强化：中止混乱奇异，把战斗的己方分割在不同战场。",
+          "cooldown": 60.0,
+          "cost": 65.0,
+          "params": {},
+          "id": "justiciar_s0_01",
+          "tags": [],
+          "icon": "ab_terrain",
+          "element": "order",
+          "radius": 6.314,
+          "fx": "terrain",
+          "range": 0.0,
+          "source_note": "原著规则：晋升后原能力随序列层面增强（本序列层面强化）",
+          "tier_boost": true,
+          "origin_seq": 1
+        }
+      ],
+      "acting": {
+        "rules": [
+          {
+            "tag": "protect",
+            "desc": "建立永恒的秩序",
+            "weight": 1.5
+          },
+          {
+            "tag": "ritual",
+            "desc": "主持终审",
+            "weight": 1.5
+          },
+          {
+            "tag": "command",
+            "desc": "统治众生",
+            "weight": 1.3
+          }
+        ],
+        "daily_cap": 14.0,
+        "note": "扮演需与序列名相符的行为，单纯的战斗或任务提交不能替代扮演。"
+      },
+      "ritual": null,
+      "loss_of_control": "你成了审判本身。所有人都在你面前低头，而你没有赦免的权力。",
+      "recipe": {
+        "main": [
+          "审判者的唯一性",
+          "终审的天平"
+        ],
+        "aux": [
+          "源堡的尘埃",
+          "白蜡",
+          "无影之灯",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。"
+      },
+      "confidence": "高",
+      "source_note": "能力取自《诡秘之主》起点官方设定集对应序列条目",
+      "combat_profile": {
+        "hp": 1320,
+        "atk": 299,
+        "spirit": 630,
+        "def": 299
+      },
+      "potion": {
+        "name": "审判者魔药",
+        "main": [
+          "审判者的唯一性",
+          "终审的天平"
+        ],
+        "aux": [
+          "源堡的尘埃",
+          "白蜡",
+          "无影之灯",
+          "灰雾结晶"
+        ],
+        "condition": "在安静、无干扰的环境中按配方顺序调配。",
+        "brew_difficulty": 28
+      },
+      "id": "justiciar_s0",
+      "pathway": "pathway_justiciar"
+    }
+  ],
+  "uniqueness": {
+    "id": "item_unique_justiciar",
+    "name": "审判者途径的唯一性",
+    "desc": "一柄没有重量的天平，倾斜的方向取决于谁在看它。",
+    "note": "原著未逐条给出唯一性的外形与能力细节，此处为游戏化呈现。"
+  }
+}

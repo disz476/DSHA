@@ -1,0 +1,431 @@
+{
+ "id": "st_selena_cathedral",
+ "name": "贝克兰德·圣赛琳娜大教堂",
+ "region": "loen",
+ "tile_size": 32,
+ "width": 56,
+ "height": 40,
+ "legend": {
+  ".": {
+   "kind": "grass",
+   "solid": false,
+   "color": "#2b2b2b"
+  },
+  ",": {
+   "kind": "road",
+   "solid": false,
+   "color": "#6b6157"
+  },
+  "#": {
+   "kind": "wall",
+   "solid": true,
+   "color": "#22252c"
+  },
+  "B": {
+   "kind": "floor",
+   "solid": false,
+   "color": "#4a4540"
+  },
+  "A": {
+   "kind": "altar",
+   "solid": false,
+   "color": "#c9a96a"
+  },
+  "S": {
+   "kind": "stairs",
+   "solid": false,
+   "color": "#6b6257"
+  },
+  "D": {
+   "kind": "door",
+   "solid": false,
+   "color": "#8a6a45"
+  }
+ },
+ "spawn": [
+  27,
+  37
+ ],
+ "districts": [
+  {
+   "name": "中殿",
+   "rect": [
+    20,
+    9,
+    16,
+    29
+   ]
+  },
+  {
+   "name": "左翼礼拜堂",
+   "rect": [
+    4,
+    10,
+    7,
+    21
+   ]
+  },
+  {
+   "name": "右翼礼拜堂",
+   "rect": [
+    45,
+    10,
+    7,
+    21
+   ]
+  },
+  {
+   "name": "地下墓室入口",
+   "rect": [
+    4,
+    18,
+    7,
+    5
+   ]
+  }
+ ],
+ "pois": [
+  {
+   "id": "selena_altar",
+   "name": "圣赛琳娜祭坛",
+   "kind": "deity",
+   "pos": [
+    27,
+    6
+   ],
+   "desc": "黑曜石祭坛上点着七支白烛。烛火不摇，像在等谁开口。"
+  },
+  {
+   "id": "cathedral_church",
+   "name": "大教堂本堂",
+   "kind": "church",
+   "pos": [
+    31,
+    7
+   ],
+   "desc": "值夜者在侧廊低声交接卷宗。这里的钟从不响，但每个人都说听见过。"
+  },
+  {
+   "id": "cathedral_crypt",
+   "name": "地下墓室入口",
+   "kind": "quest",
+   "pos": [
+    6,
+    20
+   ],
+   "desc": "向下的石阶被铁栅封住，栅栏上有新鲜的抓痕。"
+  },
+  {
+   "id": "cathedral_oracle",
+   "name": "告解室",
+   "kind": "oracle",
+   "pos": [
+    27,
+    4
+   ],
+   "desc": "告解室的帘子后面没有神父，只有一片比黑夜更深的安静。"
+  },
+  {
+   "id": "st_selena_cathedral_auto_5",
+   "name": "贝克兰德·圣赛琳娜大教堂主保教堂",
+   "kind": "church",
+   "pos": [
+    31,
+    20
+   ],
+   "desc": "贝克兰德·圣赛琳娜大教堂主保教堂。"
+  },
+  {
+   "id": "st_selena_cathedral_auto_8",
+   "name": "餐厅与熟食铺",
+   "kind": "shop",
+   "pos": [
+    26,
+    18
+   ],
+   "desc": "餐厅与熟食铺。",
+   "shop_type": "food"
+  },
+  {
+   "id": "st_selena_cathedral_auto_9",
+   "name": "草药与药剂店",
+   "kind": "shop",
+   "pos": [
+    30,
+    17
+   ],
+   "desc": "草药与药剂店。",
+   "shop_type": "potion"
+  },
+  {
+   "id": "st_selena_cathedral_auto_10",
+   "name": "旧书店与报亭",
+   "kind": "shop",
+   "pos": [
+    33,
+    22
+   ],
+   "desc": "旧书店与报亭。",
+   "shop_type": "book"
+  },
+  {
+   "id": "st_selena_cathedral_auto_11",
+   "name": "警务所与委托处",
+   "kind": "service",
+   "pos": [
+    22,
+    22
+   ],
+   "desc": "警务所与委托处。"
+  },
+  {
+   "id": "st_selena_sacred_0",
+   "name": "告解与忏悔圣室",
+   "kind": "poi",
+   "pos": [
+    18,
+    22
+   ],
+   "desc": "告解与忏悔圣室",
+   "enter_kind": "church"
+  },
+  {
+   "id": "st_selena_sacred_1",
+   "name": "圣典藏书室",
+   "kind": "poi",
+   "pos": [
+    21,
+    20
+   ],
+   "desc": "圣典藏书室",
+   "enter_kind": "library"
+  },
+  {
+   "id": "st_selena_sacred_2",
+   "name": "烛火祈祷长椅区",
+   "kind": "church",
+   "pos": [
+    23,
+    18
+   ],
+   "desc": "烛火祈祷长椅区"
+  },
+  {
+   "id": "st_selena_sacred_3",
+   "name": "圣徒灵柩与圣水泉",
+   "kind": "deity",
+   "pos": [
+    27,
+    16
+   ],
+   "desc": "圣徒灵柩与圣水泉"
+  }
+ ],
+ "exits": [
+  {
+   "to": "backlund_west",
+   "pos": [
+    27,
+    39
+   ],
+   "name": "返回贝克兰德西区"
+  },
+  {
+   "to": "overworld",
+   "pos": [
+    1,
+    20
+   ],
+   "name": "从侧门出城"
+  }
+ ],
+ "buildings": [
+  {
+   "kind": "church",
+   "pos": [
+    27,
+    3
+   ],
+   "width": 360
+  },
+  {
+   "kind": "clocktower",
+   "pos": [
+    8,
+    7
+   ],
+   "width": 150
+  },
+  {
+   "kind": "warehouse",
+   "pos": [
+    48,
+    7
+   ],
+   "width": 130
+  },
+  {
+   "kind": "church",
+   "pos": [
+    5.5,
+    8.0
+   ],
+   "width": 118,
+   "tint": [
+    0.94,
+    0.94,
+    1.0
+   ],
+   "decor_only": true
+  },
+  {
+   "kind": "ruin",
+   "pos": [
+    50.5,
+    8.0
+   ],
+   "width": 118,
+   "tint": [
+    0.94,
+    0.94,
+    1.0
+   ],
+   "decor_only": true
+  },
+  {
+   "kind": "cemetery",
+   "pos": [
+    5.5,
+    33.0
+   ],
+   "width": 118,
+   "tint": [
+    0.94,
+    0.94,
+    1.0
+   ],
+   "decor_only": true
+  },
+  {
+   "kind": "bookshop",
+   "pos": [
+    50.5,
+    33.0
+   ],
+   "width": 118,
+   "tint": [
+    0.94,
+    0.94,
+    1.0
+   ],
+   "decor_only": true
+  },
+  {
+   "kind": "clocktower",
+   "pos": [
+    27.5,
+    21.0
+   ],
+   "width": 118,
+   "tint": [
+    0.94,
+    0.94,
+    1.0
+   ],
+   "decor_only": true
+  }
+ ],
+ "enemies": [],
+ "rows": [
+  "########################################################",
+  "#BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBBBBB################BBBBBBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBBBBB#BBBBBBBBBBBBBB#BBBBBBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBBBBB#BBBAAAAAAAABBB#BBBBBBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBBBBB#BBBBBBBBBBBBBB#BBBBBBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBBBBB#BBBBBBBBBBBBBB#BBBBBBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBBBBB######BBBB######BBBBBBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBBBBBBBBBB,,,,,,BBBBBBBBBBBBBBBBBBBBBBBB#",
+  "#BBB#BBBBB#BBBBBBBBBBBBBB,,,,,,BBBBBHBBBBBBBB#BBBBB#BBB#",
+  "#BBB#BBBBB#BB##BBB##BBBBB,,,,,,BBBBBD##BBB##B#BBBBB#BBB#",
+  "#BBB#BAABB#B#####BBBBBBBB,,,,,,BBBBBB#######B#BBAAB#BBB#",
+  "#BBB#BBBBB#BBBBBBBBBBBBBB,,,,,,BBBBBBBBBBBBBB#BBBBB#BBB#",
+  "#BBB#BBBBB#BBBBBBBBBBBBBB,,,,,,BBBBBBBBBBBBBB#BBBBB#BBB#",
+  "#BBB#BBBBB#B#####BBBBBBBB,,,,,,BBBBBB#######B#BBBBB#BBB#",
+  "#BBB#BBBBB#BBBBBBBBBBBBBB,,,,,,BBBBBBBBBBBBBB#BBBBB#BBB#",
+  "#BBH#BBBBB#BB##BBB##BBBBB,,,,,,BBBBBB##BBB##B#BBBBB#BBB#",
+  "#BBD#SSSSS#B#####BBBBBBBB,,,,,,BBBBBB#######B#BBBBB#BBB#",
+  "#BBB#SSSSS#BBBBBBBBBBBBBB,,,,,,BBBBBBBBBBBBBB#BBBBB#BBB#",
+  "#BBBDSSSSSDBBBBBBBBBBBBBB,,,,,,BBBBBBBBBBBBBBDBBBBB#BBB#",
+  "#BBB#SSSSS#B#####BBBBBBBB,,,,,,BBBBBB#######B#BBBBB#BBB#",
+  "#BBB#SSSSS#BBBBBBBBBBBBBB,BBB,,BBBBBBBBBBBBBB#BBBBB#BBB#",
+  "#BBB#BBBBB#BB##BBB##BBBBB,BBB,,BBBBBB##BBB##B#BBBBB#BBB#",
+  "#BBB#BBBBB#B#####HHHBBBBB,,,,,,BBBBBB#######B#BBBBB#BBB#",
+  "#BBB#BBBBB#BBHHHBHBBBBBBB,,,,,,BBBBBBBBBBBBBB#BBBBB#BBB#",
+  "#BBB#BBBBB#BBHDHBBBBBBBBB,,,,,,BBBBBBBBBBBBBB#BBBBB#BBB#",
+  "#BBB#BBBBB#B#####BBBBBBBB,,,,,,BBBBBB#######B#BBBBH#BBB#",
+  "#BBB#BBBBB#HHBBBBBBBBBBBB,,,,,,BBBBBBBBBBBBBB#BBBBD#BBB#",
+  "#BBB#BBBBB#HD##BBB##BBBBB,,,,,,BBBBBB##BBB##B#BBBBB#BBB#",
+  "#BBB#BBBBB#B#####BBBBBBBB,,,,,,BBBBBH#######B#BBBBB#BBB#",
+  "#BBBBBBBBBBBBBBBBBBBBBBBB,,,,,,BBBBBHBBBBBBBBBBBBBBHHBB#",
+  "#BBBBBBBBBBBBBBBBBBBBBBBB,,,,,,BBBBBBBBBBBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBB#####BBBBBBBB,,,,,,BBBBBB#######BBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBBBBBBBBBB,,,,,,BBBBBBBBBBBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBBB##BBB##BBBBB,,,,,,BBBBBB##BBB##BBBBBBBBBBB#",
+  "#BBBBBBBBBBBB##BBB##BBBBB,,,,,,BBBBBB##BBB##BBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBBBBBBBBBB,,,,,,BBBBBBBBBBBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBBBBBBBBBB,,,,,,BBBBBBBBBBBBBBBBBBBBBBBB#",
+  "##########################DBBD##########################"
+ ],
+ "interior": true,
+ "no_ambient": true,
+ "style_name": "贝克兰德·圣赛琳娜大教堂（黑夜女神圣殿）",
+ "style_tint": [
+  0.9,
+  0.92,
+  1.04
+ ],
+ "threat_packs": [
+  {
+   "template": "cultist",
+   "pos": [
+    14,
+    25
+   ]
+  },
+  {
+   "template": "cultist",
+   "pos": [
+    41,
+    25
+   ]
+  },
+  {
+   "template": "wraith",
+   "pos": [
+    18,
+    32
+   ]
+  },
+  {
+   "template": "wraith",
+   "pos": [
+    37,
+    32
+   ]
+  }
+ ],
+ "threat_bosses": [
+  {
+   "template": "cathedral_watcher",
+   "pos": [
+    27,
+    14
+   ]
+  }
+ ],
+ "open_expanded": false,
+ "public_transit_off": false,
+ "no_civic_estate": true
+}

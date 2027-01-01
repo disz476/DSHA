@@ -1,0 +1,178 @@
+{
+ "id": "rift_arena",
+ "name": "异空间·无面剧场",
+ "region": "dream",
+ "tile_size": 32,
+ "width": 48,
+ "height": 34,
+ "rows": [
+  "################################################",
+  "#BBBBBBBBBBBBBBBBBBBBB,,,,,BBBBBBBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBBBBBBB,,,,,BBBBBBBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBBBBBBB,,,,,BBBBBBBBBBBBBBBBBBBB#",
+  "#B######BBBBBBBBBBBBBB,,,,,BBBBBBBBBBBBB######B#",
+  "#B#~~~~#BBBBBBBBBBBBBB,,,,,BBBBBBBBBBBBB#~~~~#B#",
+  "#B#~~~~#BBBBBBBBBBBBBB,,,,,BBBBBBBBBBBBB#~~~~#B#",
+  "#B#~~~~#BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB#~~~~#B#",
+  "#B#~~~~#BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB#~~~~#B#",
+  "#B#~~~~#BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB#~~~~#B#",
+  "#B######BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB######B#",
+  "#BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBBBBBBB,,,,,BBBBBBBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBBBBBBB,,,,,BBBBBBBBBBBBBBBBBBBB#",
+  "#BBBBBBB#BBBBB#BBBBBBB,,,,,BBBBBB#BBBBB#BBBBBBB#",
+  "#BBBBBBBBBBBBBBBBBBBBB,,,,,BBBBBBBBBBBBBBBBBBBB#",
+  "#DBBBBBBBBBBBBBBBBBBBB,,,,,BBBBBBBBBBBBBBBBBBBD#",
+  "#BBBBBBBBBBBBBBBBBBBBB,,,,,BBBBBBBBBBBBBBBBBBBB#",
+  "#BBBBBBB#BBBBB#BBBBBBB,,,,,BBBBBB#BBBBB#BBBBBBB#",
+  "#BBBBBBBBBBBBBBBBBBBBB,,,,,BBBBBBBBBBBBBBBBBBBB#",
+  "#DBBBBBBBBBBBBBBBBBBBB,,,,,BBBBBBBBBBBBBBBBBBBD#",
+  "#BBBBBBBBBBBBBBBBBBBBB,,,,,BBBBBBBBBBBBBBBBBBBB#",
+  "#B#######BBBBB#BBBBBBB,,,,,BBBBBB#BBBBB#######B#",
+  "#B#~~~~#BBBBBBBBBBBBBB,,,,,BBBBBBBBBBBBB#~~~~#B#",
+  "#B#~~~~#BBBBBBBBBBBBBB,,,,,BBBBBBBBBBBBB#~~~~#B#",
+  "#B#~~~~#BBBBBBBBBBBBBB,,,,,BBBBBBBBBBBBB#~~~~#B#",
+  "#B#~~~~##BBBBB#BBBBBBB,,,,,BBBBBB#BBBBB##~~~~#B#",
+  "#B#~~~~#BBBBBBBBBBBBBB,,,,,BBBBBBBBBBBBB#~~~~#B#",
+  "#B######BBBBBBBBBBBBBB,,,,,BBBBBBBBBBBBB######B#",
+  "#BBBBBBBBBBBBBBBBBBBBB,,,,,BBBBBBBBBBBBBBBBBBBB#",
+  "#BBBBBBB#BBBBB#BBBBBBB,,,,,BBBBBB#BBBBB#BBBBBBB#",
+  "#BBBBBBBBBBBBBBBBBBBBSSSSSSSBBBBBBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBBBBBBB,,,,,BBBBBBBBBBBBBBBBBBBB#",
+  "################################################"
+ ],
+ "legend": {
+  ".": {
+   "kind": "grass",
+   "solid": false,
+   "color": "#2a1419"
+  },
+  ",": {
+   "kind": "road",
+   "solid": false,
+   "color": "#9a4a54"
+  },
+  "#": {
+   "kind": "wall",
+   "solid": true,
+   "color": "#221016"
+  },
+  "B": {
+   "kind": "floor",
+   "solid": false,
+   "color": "#5a2d37"
+  },
+  "~": {
+   "kind": "water",
+   "solid": true,
+   "color": "#7a1e2b"
+  },
+  "T": {
+   "kind": "tree",
+   "solid": true,
+   "color": "#1e0d12"
+  },
+  "D": {
+   "kind": "door",
+   "solid": false,
+   "color": "#a4454f"
+  },
+  "S": {
+   "kind": "stairs",
+   "solid": false,
+   "color": "#7a3a44"
+  },
+  "A": {
+   "kind": "altar",
+   "solid": false,
+   "color": "#ffa07a"
+  }
+ },
+ "spawn": [
+  24,
+  31
+ ],
+ "districts": [
+  {
+   "name": "梦境核心",
+   "rect": [
+    10,
+    10,
+    28,
+    16
+   ]
+  }
+ ],
+ "pois": [
+  {
+   "id": "domain_anchor",
+   "name": "梦境锚点",
+   "kind": "domain_exit",
+   "pos": [
+    24,
+    29
+   ]
+  }
+ ],
+ "exits": [],
+ "buildings": [
+  {
+   "kind": "theatre",
+   "pos": [
+    15,
+    28
+   ],
+   "width": 190
+  },
+  {
+   "kind": "ruin",
+   "pos": [
+    33,
+    28
+   ],
+   "width": 170
+  },
+  {
+   "kind": "theatre",
+   "pos": [
+    24,
+    4
+   ],
+   "width": 260
+  }
+ ],
+ "domain_arena": true,
+ "enemies": [
+  {
+   "template": "cultist",
+   "pos": [
+    14,
+    17
+   ]
+  },
+  {
+   "template": "cultist",
+   "pos": [
+    33,
+    17
+   ]
+  },
+  {
+   "template": "mad_beyonder",
+   "pos": [
+    18,
+    22
+   ]
+  },
+  {
+   "template": "mad_beyonder",
+   "pos": [
+    29,
+    22
+   ]
+  }
+ ],
+ "no_ambient": true,
+ "arena": true,
+ "public_transit_off": true
+}

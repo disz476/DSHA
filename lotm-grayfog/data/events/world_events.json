@@ -1,0 +1,156 @@
+[
+ {
+  "id": "event_fog",
+  "name": "浓雾降临",
+  "weight": 20,
+  "regions": [
+   "backlund",
+   "loen"
+  ],
+  "desc": "灰色的雾从河面升起，能见度下降到几步之内。",
+  "duration_hours": 8,
+  "effects": {
+   "visibility": -0.5,
+   "encounter_rate": 1.4,
+   "madness_per_hour": 0.5
+  }
+ },
+ {
+  "id": "event_riot",
+  "name": "东区骚乱",
+  "weight": 10,
+  "regions": [
+   "backlund"
+  ],
+  "desc": "面包涨价了。人群开始砸窗户。",
+  "duration_hours": 12,
+  "effects": {
+   "price_food": 1.5,
+   "danger": 2,
+   "faction_police": -5
+  }
+ },
+ {
+  "id": "event_ritual",
+  "name": "隐秘仪式",
+  "weight": 8,
+  "regions": [
+   "backlund",
+   "tingen",
+   "bayam"
+  ],
+  "desc": "有人在夜里画了一个圆。空气里有铁锈和蜡的味道。",
+  "duration_hours": 4,
+  "effects": {
+   "spawn_cultist": 3,
+   "madness_per_hour": 1.0
+  }
+ },
+ {
+  "id": "event_market",
+  "name": "黑市集市",
+  "weight": 12,
+  "regions": [
+   "backlund",
+   "bayam",
+   "lunburg"
+  ],
+  "desc": "地下市场今晚开放，摊主们不欢迎提问。",
+  "duration_hours": 10,
+  "effects": {
+   "rare_stock": 1.0,
+   "price_mystic": 0.8
+  }
+ },
+ {
+  "id": "event_storm",
+  "name": "风暴来袭",
+  "weight": 14,
+  "regions": [
+   "sunia_sea",
+   "bayam",
+   "feysac"
+  ],
+  "desc": "海面像被谁掀了起来。船不一定回得来。",
+  "duration_hours": 6,
+  "effects": {
+   "sailing_risk": 1.6,
+   "lightning": true
+  }
+ },
+ {
+  "id": "event_plague",
+  "name": "疫病蔓延",
+  "weight": 6,
+  "regions": [
+   "loen",
+   "intis"
+  ],
+  "desc": "医生说是水质问题。但死者脸上都带着笑。",
+  "duration_hours": 72,
+  "effects": {
+   "health_drain": 1,
+   "price_medicine": 2.0
+  }
+ },
+ {
+  "id": "event_aurora",
+  "name": "极光会的布道",
+  "weight": 7,
+  "regions": [
+   "backlund",
+   "intis",
+   "feynapotter"
+  ],
+  "desc": "一个温和的声音在街角宣讲：世界本就该翻转。",
+  "duration_hours": 5,
+  "effects": {
+   "spawn_cultist": 2,
+   "faction_aurora": 3
+  }
+ },
+ {
+  "id": "event_festival",
+  "name": "丰收节",
+  "weight": 9,
+  "regions": [
+   "loen",
+   "feynapotter",
+   "intis"
+  ],
+  "desc": "麦酒、烤猪与廉价的烟花。人们暂时忘记黑暗。",
+  "duration_hours": 12,
+  "effects": {
+   "price_food": 0.7,
+   "sanity_recover": 10
+  }
+ },
+ {
+  "id": "event_ghost_tide",
+  "name": "灵潮",
+  "weight": 5,
+  "regions": [
+   "any"
+  ],
+  "desc": "灵界与现实的边界变薄了。死去的东西开始走动。",
+  "duration_hours": 6,
+  "effects": {
+   "spawn_undead": 4,
+   "spirit_regen": 0.5
+  }
+ },
+ {
+  "id": "event_black_market_mystic",
+  "name": "神秘学拍卖",
+  "weight": 4,
+  "regions": [
+   "backlund",
+   "lunburg"
+  ],
+  "desc": "一场只对非凡者开放的拍卖会。",
+  "duration_hours": 3,
+  "effects": {
+   "auction": true
+  }
+ }
+]

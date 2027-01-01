@@ -1,0 +1,268 @@
+{
+ "id": "cult_ritual",
+ "name": "邪教祭坛",
+ "region": "loen",
+ "tile_size": 32,
+ "width": 56,
+ "height": 40,
+ "interior": true,
+ "rows": [
+  "########################################################",
+  "#BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBB#BBBBBBBBBBBBBBBBBBBB#BBBBBBBBBBBBBBBB#",
+  "#BBBBBBB#BBBBBBBB#BBBBSSSSSSSSSSSSBBBB#BBBBBBB#BBBBBBBB#",
+  "#BBBBBBBBBBBBBBBB#BBBB#SSSSSSSSSS#BBBB#BBBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBB#BBBBSCCCCCCCCCCSBBBB#BBBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBB#BBBBSCSSSSSSSSCSBBBB#BBBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBBBBBBBSCSSSAAASSCSBBBBBBBBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBBBBBBBSCSSSSSSSSCSBBBBBBBBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBB#BBBBSCSSSSSSSSCSBBBB#BBBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBB#BBBBSCSSSSSSSSCSBBBB#BBBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBB#BBBBSCSSSSSSSSCSBBBB#BBBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBB#BBBB#CCCCCCCCCC#BBBB#BBBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBB#BBBBSSSSSSSSSSSSBBBB#BBBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBB#BBBBBBBBBBBBBBBBBBBB#BBBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBBBBBBBBBBBBBCCBBBBBBBBBBBBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBBBBBBBBBBBBBCCBBBBBBBBBBBBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBB#BBBBBBBBBBCCBBBBBBBB#BBBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBB#BBBBBBBBBBCCBBBBBBBB#BBBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBB#BBBB#BBBBBCCBBBBB#BB#BBBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBB#BBBBBBBBBBCCBBBBBBBB#BBBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBBBBBBBBBBBBBCCBBBBBBBBBBBBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBBB#B#BBBBBBBCCBBBBBB#BB#BBBBBBBBBBBBBBB#",
+  "#BBBBBBB#BBBBBBBBB#BBBBBBBBBCCBBBBBBBBB#BBBBBB#BBBBBBBB#",
+  "#BBBBBBBBBBBBBBBBB#BBBBBBBBBCCBBBBBBBBB#BBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBBB#BBBBBBBBBCCBBBBBBBBB#BBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBBB#BBBBBBBBBCCBBBBBBBBB#BBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBBB#BBBBBBBBBCCBBBBBBBBB#BBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBBB#B#BBBBBBBCCBBBBBB#BB#BBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBBBBBBBBBBBBBCCBBBBBBBBBBBBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBBBBBBBBBBBBB.BBBBBBBBBBBBBBBBBBBBBBBBBB#",
+  "#B.BBBBBBBBBBBBBBBBBBBBBBBBB.BBBBBBBBBBBBBBBBBBBBBBBBBB#",
+  "#B.BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB#",
+  "#BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB#",
+  "########################################################"
+ ],
+ "legend": {
+  ".": {
+   "kind": "stone",
+   "solid": false,
+   "color": "#3a3830"
+  },
+  "#": {
+   "kind": "wall",
+   "solid": true,
+   "color": "#211d1b"
+  },
+  "B": {
+   "kind": "floor",
+   "solid": false,
+   "color": "#4a4038"
+  },
+  "A": {
+   "kind": "altar",
+   "solid": false,
+   "color": "#5a4a6a"
+  },
+  "C": {
+   "kind": "road",
+   "solid": false,
+   "color": "#4a1e22"
+  },
+  "S": {
+   "kind": "floor",
+   "solid": false,
+   "color": "#5b4a5e"
+  }
+ },
+ "spawn": [
+  28,
+  36
+ ],
+ "districts": [
+  {
+   "name": "祭坛前厅",
+   "rect": [
+    1,
+    25,
+    55,
+    39
+   ]
+  },
+  {
+   "name": "仪式核心",
+   "rect": [
+    20,
+    6,
+    36,
+    18
+   ]
+  }
+ ],
+ "pois": [
+  {
+   "id": "cult_altar",
+   "name": "亵渎祭坛",
+   "pos": [
+    28,
+    13
+   ],
+   "kind": "poi",
+   "desc": "石台上还留着温热的血。"
+  }
+ ],
+ "npcs": [],
+ "exits": [
+  {
+   "to": "back",
+   "pos": [
+    2,
+    37
+   ],
+   "name": "离开祭坛"
+  }
+ ],
+ "buildings": [],
+ "enemies": [
+  {
+   "template": "cult_zealot",
+   "pos": [
+    18,
+    30
+   ]
+  },
+  {
+   "template": "cult_zealot",
+   "pos": [
+    38,
+    30
+   ]
+  },
+  {
+   "template": "cult_zealot",
+   "pos": [
+    20,
+    20
+   ]
+  },
+  {
+   "template": "cult_zealot",
+   "pos": [
+    36,
+    20
+   ]
+  },
+  {
+   "template": "cult_zealot",
+   "pos": [
+    12,
+    12
+   ]
+  },
+  {
+   "template": "cult_zealot",
+   "pos": [
+    44,
+    12
+   ]
+  },
+  {
+   "template": "mad_beyonder",
+   "pos": [
+    16,
+    10
+   ]
+  },
+  {
+   "template": "mad_beyonder",
+   "pos": [
+    40,
+    10
+   ]
+  },
+  {
+   "template": "cult_officiant",
+   "pos": [
+    28,
+    8
+   ],
+   "boss": true,
+   "affix": "坚韧"
+  }
+ ],
+ "decor": [
+  {
+   "kind": "statue",
+   "pos": [
+    24.0,
+    11.0
+   ],
+   "scale": 0.9
+  },
+  {
+   "kind": "statue",
+   "pos": [
+    32.0,
+    11.0
+   ],
+   "scale": 0.9
+  },
+  {
+   "kind": "rubble",
+   "pos": [
+    14.0,
+    16.0
+   ],
+   "scale": 1.1
+  },
+  {
+   "kind": "rubble",
+   "pos": [
+    43.0,
+    18.0
+   ],
+   "scale": 1.0
+  },
+  {
+   "kind": "fence",
+   "pos": [
+    10.0,
+    31.0
+   ],
+   "scale": 1.0
+  },
+  {
+   "kind": "fence",
+   "pos": [
+    45.0,
+    31.0
+   ],
+   "scale": 1.0
+  },
+  {
+   "kind": "rubble",
+   "pos": [
+    23.0,
+    19.0
+   ],
+   "scale": 0.8
+  },
+  {
+   "kind": "rubble",
+   "pos": [
+    33.0,
+    19.0
+   ],
+   "scale": 0.8
+  }
+ ],
+ "no_scatter": true,
+ "no_ambient": true,
+ "arena": true,
+ "public_transit_off": true
+}

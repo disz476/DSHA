@@ -1,0 +1,9 @@
+# Godot 本地缓存与构建产物（不进入版本库与源码包）
+.godot/
+build/
+export/*.keystore.tmp
+# 参考服务器运行时 SQLite 数据库
+server_reference/data/
+*.pyc
+__pycache__/
+*.log
